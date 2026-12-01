@@ -213,6 +213,7 @@ class PP_Capabilities_Test_User
             $is_role = in_array($capability, $user->roles, true);
             if ($granted
                 && (!$is_role || 'administrator' === $capability || strpos($capability, 'manage_capabilities') === 0)
+                && user_can($user, $capability)
                 && !current_user_can($capability)
             ) {
                 return false;
