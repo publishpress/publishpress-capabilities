@@ -192,19 +192,39 @@ class PP_Capabilities_Test_User
     /**
      * Check if current user can test user
      */
-    protected static function canTestUser($user)
+    public static function canTestUser($user)
     {
         $excluded_roles = (array) get_option('cme_test_user_excluded_roles', []);
 
-        $can_test_user  = false;
-        if (current_user_can('manage_capabilities_user_testing')
-            && current_user_can('edit_user', $user->ID)
-            && $user->ID !== get_current_user_id()
-            && !array_intersect($excluded_roles, $user->roles)
+        if (!current_user_can('manage_capabilities_user_testing')
+            || !current_user_can('edit_user', $user->ID)
+            || (int) $user->ID === get_current_user_id()
+            || array_intersect($excluded_roles, $user->roles)
+            || (is_multisite() && !is_user_member_of_blog($user->ID))
         ) {
-            $can_test_user = true;
+            return false;
         }
 
-        return $can_test_user;
+        if (is_multisite() && is_super_admin()) {
+            return true;
+        }
+
+        // An administrator can already grant any ordinary capability, so only privileged capabilities block them.
+        $current_user = wp_get_current_user();
+        $tester_is_admin = !empty($current_user->roles) && in_array('administrator', (array) $current_user->roles, true);
+
+        foreach ($user->allcaps as $capability => $granted) {
+            $is_role = in_array($capability, $user->roles, true);
+            $is_privileged = 'administrator' === $capability || strpos($capability, 'manage_capabilities') === 0;
+            if ($granted
+                && (!$is_role || $is_privileged)
+                && (!$tester_is_admin || $is_privileged)
+                && !current_user_can($capability)
+            ) {
+                return false;
+            }
+        }
+
+        return true;
     }
 }
