@@ -44,13 +44,14 @@ $notice_type_display = !empty($selected_role_settings['notice_type_display']) ? 
                         <td class="content">
 
                             <div class="publishpress-filters">
-                                <select name="ppc-admin-notices-role" class="ppc-admin-notices-role">
+                                <select name="ppc-admin-notices-role" class="ppc-admin-notices-role" aria-label="<?php esc_attr_e('Role to configure', 'capability-manager-enhanced'); ?>">
                                     <?php foreach ($roles as $role => $detail) : ?>
                                         <option value="<?php echo esc_attr($role); ?>" <?php selected($selected_role, $role); ?>>
                                             <?php echo esc_html(translate_user_role($detail['name'])); ?>
                                         </option>
                                     <?php endforeach; ?>
-                                </select> &nbsp;
+                                </select>
+                                <button type="button" class="button ppc-switch-role ppc-admin-notices-role-switch"><?php esc_html_e('Switch Role', 'capability-manager-enhanced'); ?></button> &nbsp;
 
                                     <img class="loading" src="<?php echo esc_url_raw(plugin_dir_url(CME_FILE) . 'images/wpspin_light.gif'); ?>" alt="" aria-hidden="true" style="display: none">
                             </div>
@@ -95,6 +96,8 @@ $notice_type_display = !empty($selected_role_settings['notice_type_display']) ? 
                                                     <tr>
                                                         <th scope="row"><?php esc_html_e('Notifications to remove from WordPress admin pages', 'capability-manager-enhanced'); ?></th>
                                                         <td>
+                                                            <fieldset>
+                                                            <legend class="screen-reader-text"><?php esc_html_e('Notifications to remove from WordPress admin pages', 'capability-manager-enhanced'); ?></legend>
                                                             <?php foreach ($notice_type_options as $option_key => $option_label) : ?>
                                                                 <label>
                                                                     <input
@@ -108,6 +111,7 @@ $notice_type_display = !empty($selected_role_settings['notice_type_display']) ? 
                                                                 </label>
                                                                 <br><br>
                                                             <?php endforeach; ?>
+                                                            </fieldset>
 
                                                             <span class="description">
                                                                 <?php printf(esc_html__('Select the notification types that should be hidden when a user in the %1$s role is viewing WordPress admin screens.', 'capability-manager-enhanced'), esc_html($selected_role_name)); ?> <a target="_blank" href="https://publishpress.com/knowledge-base/notice-types"><?php esc_html_e('Click here for more on notice types.', 'capability-manager-enhanced'); ?></a>
@@ -118,6 +122,8 @@ $notice_type_display = !empty($selected_role_settings['notice_type_display']) ? 
                                                     <tr>
                                                         <th scope="row"><?php esc_html_e('Notifications to display in the Admin Notices area.', 'capability-manager-enhanced'); ?></th>
                                                         <td>
+                                                            <fieldset>
+                                                            <legend class="screen-reader-text"><?php esc_html_e('Notifications to display in the Admin Notices area.', 'capability-manager-enhanced'); ?></legend>
                                                             <?php foreach ($notice_type_options as $option_key => $option_label) : ?>
                                                                 <label>
                                                                     <input
@@ -131,6 +137,7 @@ $notice_type_display = !empty($selected_role_settings['notice_type_display']) ? 
                                                                 </label>
                                                                 <br><br>
                                                             <?php endforeach; ?>
+                                                            </fieldset>
 
                                                             <span class="description">
                                                                 <?php esc_html_e('Select the notification types that should be displayed in the Admin Notices area after been removed from the WordPress admin screens.', 'capability-manager-enhanced'); ?> <a target="_blank" href="https://publishpress.com/knowledge-base/notice-types"><?php esc_html_e('Click here for more on notice types.', 'capability-manager-enhanced'); ?></a>
@@ -186,14 +193,24 @@ $notice_type_display = !empty($selected_role_settings['notice_type_display']) ? 
 
     <script>
     jQuery(document).ready(function ($) {
-        $(document).on('change', '.pp-capability-menus-wrapper .ppc-admin-notices-role', function () {
+        $(document).on('click', '.pp-capability-menus-wrapper .ppc-admin-notices-role-switch', function () {
+            var role = $('.pp-capability-menus-wrapper .ppc-admin-notices-role').val();
+
+            $(this).attr('disabled', true);
             $('.pp-capability-menus-wrapper .ppc-admin-notices-role').attr('disabled', true);
             $('.pp-capabilities-submit-top').hide();
             $('.editor-features-footer-meta').hide();
             $('#pp-capability-menu-wrapper').hide();
             $('div.publishpress-caps-manage img.loading').show();
 
-            window.location = '<?php echo esc_url_raw(admin_url('admin.php?page=pp-capabilities-admin-notices&role=')); ?>' + $(this).val();
+            window.location = '<?php echo esc_url_raw(admin_url('admin.php?page=pp-capabilities-admin-notices&role=')); ?>' + role;
+        });
+
+        // Save always applies to the loaded role, even if the role selector was changed without switching.
+        $(document).on('submit', 'form', function () {
+            $(this).find('select.ppc-admin-notices-role option').prop('selected', function () {
+                return this.defaultSelected;
+            });
         });
     });
     </script>

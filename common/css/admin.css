@@ -386,12 +386,52 @@ div.pp-caps-backup-button {
   margin-top: 10px;
 }
 
-div.cme-restore-button {
-  margin-top: 25px;
+#akmin .cme-restore-button {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-top: 25px;
 }
 
-#akmin div.cme-restore-button input.button-primary {
-  margin-right: 10px;
+#akmin .cme-restore-button input[name="restore_backup"] {
+    margin: 0;
+}
+
+#akmin .cme-backup-delete-all,
+#akmin .cme-selected-backup-caption {
+    flex-basis: 100%;
+}
+
+#akmin .cme-selected-backup-caption:empty {
+    display: none;
+}
+
+#akmin .cme-backup-delete .tool-tip-text button.button-link {
+    background: none;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    font: inherit;
+    margin: 0;
+    min-height: 0;
+    padding: 0;
+    text-decoration: none;
+    vertical-align: baseline;
+}
+
+#akmin .cme-backup-delete .tool-tip-text button.button-link-delete {
+    color: #a00;
+}
+
+#akmin .cme-backup-delete .tool-tip-text button.button-link:hover,
+#akmin .cme-backup-delete .tool-tip-text button.button-link:focus-visible {
+    text-decoration: underline;
+}
+
+#akmin .cme-backup-delete .tool-tip-text button.button-link:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
 }
 
 div.publishpress-caps-backup td.cme-backup-list,
@@ -413,7 +453,7 @@ div.publishpress-caps-backup td.cme-backup-info li.cme-change {
 
 div.publishpress-caps-backup td.cme-backup-info .cme-plus {
   font-weight: bold;
-  color: #5ECD89;
+  color: #008a20;
 }
 
 .cme-backup-info ul.pp-restore-caps {
@@ -462,7 +502,7 @@ div.publishpress-caps-backup td.cme-backup-info .cme-negate {
 }
 
 .publishpress-caps-backup span.pp-caps-warning {
-  color:red;
+  color: #d63638;
 }
 
 table#akmin tr td input[type=checkbox] {
@@ -724,6 +764,11 @@ margin-bottom: 10px !important;
 #ppc-capabilities-wrapper .ppc-capabilities-tabs > ul > li.ppc-capabilities-tab-active {
 	background: #fff;
 	border-right-color: #fff;
+}
+
+#ppc-capabilities-wrapper .ppc-capabilities-tabs > ul > li[role="tab"]:focus-visible {
+	outline: 2px solid #2271b1;
+	outline-offset: -2px;
 }
 
 #ppc-capabilities-wrapper .ppc-capabilities-content > div {
@@ -1193,6 +1238,23 @@ body.toplevel_page_pp-capabilitie .pp-columns-wrapper.pp-enable-sidebar .pp-colu
     outline: none;
 }
 
+.pp-capability-menus-wrapper .fse-nav-menu .ppc-nav-menu-toggle {
+    padding: 0;
+    margin: 0;
+    border: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+    vertical-align: top;
+}
+
+.pp-capability-menus-wrapper .fse-nav-menu .ppc-nav-menu-toggle:focus-visible {
+    outline: 2px solid #2271b1;
+    outline-offset: 1px;
+}
+
 tr.opened .ppc-nav-menu-expand svg {
     transform: rotate(90deg);
     transition: transform .2s ease;
@@ -1270,7 +1332,7 @@ ul.pp-capabilities-description {
 
 .frontend-features-save-button-warning {
     display: none;
-    color: red;
+    color: #b32d2e;
     padding-left: 10px;
 }
 
@@ -1285,12 +1347,17 @@ ul.pp-capabilities-description {
 }
 
 .frontend-feature-entry-pages {
-    color: #5ECD89;
+    color: #007a3d;
 }
 
 .frontend-feature-red,
 .feature-red {
-    color: red !important;
+    color: #b32d2e !important;
+}
+
+.frontend-features-form .required,
+.frontendelements-form .required {
+    color: #b32d2e;
 }
 
 .custom-item-display {
@@ -1348,8 +1415,8 @@ ul.pp-capabilities-description {
 }
 
 .ppc-button-group label.selected {
-  border-color: #00d084;
-  background: #00d084;
+  border-color: #007a3d;
+  background: #007a3d;
   color: #fff;
   font-weight: bold;
   z-index: 2;
@@ -1360,8 +1427,26 @@ ul.pp-capabilities-description {
   border-radius: 3px 0 0 0;
 }
 
-.ppc-button-group input {
-  display: none !important;
+.ppc-button-group input,
+.ppc-button-group input[type="radio"] {
+  position: absolute !important;
+  top: 0;
+  left: 0;
+  width: 1px;
+  min-width: 0;
+  height: 1px;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  opacity: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.ppc-button-group label:focus-within {
+  outline: 2px solid #2271b1;
+  outline-offset: 1px;
+  z-index: 3;
 }
 
 .frontend-element-new-element,
@@ -1441,8 +1526,8 @@ ul.pp-capabilities-description {
 }
 
 .pp-capability-menus-wrapper.frontend-features .restrict-column input[type=checkbox]:checked:focus {
-  border-color: inherit;
-  box-shadow: inherit;
+  border-color: #2271b1;
+  box-shadow: 0 0 0 1px #2271b1;
 }
 
 .pp-capability-menus-wrapper.frontend-features .restrict-column input[type=checkbox]:checked::before {
@@ -1450,11 +1535,11 @@ ul.pp-capabilities-description {
 }
 
 .pp-capability-menus-wrapper.frontend-features .pp-capability-menus .menu-item-link.restricted:active {
-    color: #5ECD89;
+    color: #007a3d;
 }
 
 .pp-capability-menus-wrapper.frontend-features .pp-capability-menus .menu-item-link.restricted {
- color: #5ECD89 !important;
+ color: #007a3d !important;
 }
 
 .custom-item-output:not(.show),
@@ -1467,12 +1552,12 @@ ul.pp-capabilities-description {
 }
 
 .editing-custom-item span.title {
-    color: #5ECD89;
+    color: #007a3d;
 }
 
 .cancel-custom-item-edit,
 .cancel-custom-features-item-edit {
-    color: red !important;
+    color: #b32d2e !important;
     cursor: pointer;
     visibility: hidden;
 }
@@ -1565,6 +1650,11 @@ ul.ppc-redirects-tab li a {
   text-decoration: none;
   line-height: 20px!important;
   border-bottom: 1px solid #eee;
+}
+
+ul.ppc-redirects-tab li a:focus {
+  box-shadow: 0 0 0 2px #2271b1;
+  outline: 2px solid transparent;
 }
 
 ul.ppc-redirects-tab li a span {
@@ -1815,7 +1905,19 @@ ul.ppc-redirects-tab li.active a {
 }
 
 .ppc-switch-button .switch input {
-    display: none
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    opacity: 0;
+    pointer-events: none
+}
+
+.ppc-switch-button .switch input:focus-visible+.slider {
+    box-shadow: 0 0 0 2px #fff, 0 0 0 4px #2271b1;
+    outline: 2px solid transparent
 }
 
 .ppc-switch-button .switch .slider {
@@ -1825,7 +1927,7 @@ ul.ppc-redirects-tab li.active a {
     left: 0;
     right: 0;
     bottom: 0;
-    background-color: #ccc;
+    background-color: #8c8f94;
     -webkit-transition: 0.4s;
     -moz-transition: 0.4s;
     -ms-transition: 0.4s;
@@ -2001,7 +2103,7 @@ ul.ppc-redirects-tab li.active a {
     color: #00d084;
 }
 .ppc-floating-status.ppc-floating-status--error {
-    color: #d63638;
+    color: #f86368;
 }
 
 .ppc-hide-menu-item {
