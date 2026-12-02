@@ -3,18 +3,16 @@
  * Plugin Name: PublishPress Capabilities
  * Plugin URI: https://publishpress.com/capability-manager/
  * Description: PublishPress Capabilities is the access control plugin for WordPress. You can manage all your WordPress user roles, from Administrators to Subscribers.
- * Version: 2.52.0
+ * Version: 2.55.0
  * Author: PublishPress
  * Author URI: https://publishpress.com/
  * Text Domain: capability-manager-enhanced
  * Domain Path: /languages/
  * Requires at least: 5.5
- * Requires PHP: 7.2.5
+ * Requires PHP: 8.2
  * License: GPLv3
  *
-
  * Copyright (c) 2024 PublishPress
-	if ($pro_active) return;
  * Author: Jordi Canals
  * Copyright (c) 2009, 2010 Jordi Canals
  * ------------------------------------------------------------------------------
@@ -28,19 +26,28 @@
 
 global $wp_version;
 
-$min_php_version = '7.2.5';
+$min_php_version = '8.2';
 $min_wp_version  = '5.5';
 
-$invalid_php_version = version_compare(phpversion(), $min_php_version, '<');
-$invalid_wp_version = version_compare($wp_version, $min_wp_version, '<');
+if (version_compare(PHP_VERSION, $min_php_version, '<')) {
+	return;
+}
 
-if ($invalid_php_version || $invalid_wp_version) {
+if (version_compare($wp_version, $min_wp_version, '<')) {
 	return;
 }
 
 if (!defined('PP_CAPABILITIES_LIB_VENDOR_PATH')) {
 	define('PP_CAPABILITIES_LIB_VENDOR_PATH', __DIR__ . '/lib/vendor');
 }
+
+$bundledTranslationsInclude = PP_CAPABILITIES_LIB_VENDOR_PATH . '/publishpress/bundled-translations/core/include.php';
+if (is_readable($bundledTranslationsInclude)) {
+	require_once $bundledTranslationsInclude;
+}
+
+require_once __DIR__ . '/includes/language-packs.php';
+add_action('plugins_loaded', 'pp_capabilities_init_translations');
 
 $instanceProtectionIncPath = PP_CAPABILITIES_LIB_VENDOR_PATH . '/publishpress/instance-protection/include.php';
 if (is_file($instanceProtectionIncPath) && is_readable($instanceProtectionIncPath)) {
@@ -68,7 +75,7 @@ if (
 add_action('plugins_loaded', function () {
 
 	if (!defined('CAPSMAN_VERSION')) {
-		define('CAPSMAN_VERSION', '2.52.0');
+		define('CAPSMAN_VERSION', '2.55.0');
 		define('CAPSMAN_ENH_VERSION', CAPSMAN_VERSION);
 		define('PUBLISHPRESS_CAPS_VERSION', CAPSMAN_VERSION);
 	}
@@ -128,6 +135,13 @@ add_action('plugins_loaded', function () {
 	}
 
 	require_once(dirname(__FILE__) . '/includes/functions.php');
+	require_once __DIR__ . '/includes/mcp-abilities.php';
+
+	if (defined('WP_CLI') && WP_CLI) {
+		require_once __DIR__ . '/includes/functions-admin.php';
+		require_once __DIR__ . '/includes/recovery.php';
+		require_once __DIR__ . '/includes/cli-recovery.php';
+	}
 
 	// ============================================ START PROCEDURE ==========
 

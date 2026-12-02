@@ -277,9 +277,12 @@ jQuery(document).ready(function ($) {
       applyCapabilityState($(this), next_state);
     });
 
-    syncBulkCapabilityControls(table, next_state);
-    syncGlobalCapabilityControl();
-    $(document).trigger('pp-capabilities-state-updated');
+    // Defer: the browser restores the canceled checkbox's checked state after this handler.
+    setTimeout(function () {
+      syncBulkCapabilityControls(table, next_state);
+      syncGlobalCapabilityControl();
+      $(document).trigger('pp-capabilities-state-updated');
+    }, 0);
   });
 
   $('#ppc-global-capabilities-toggle').click(function (e) {
@@ -292,7 +295,10 @@ jQuery(document).ready(function ($) {
       ? 'unchecked'
       : (current_state === 'unchecked' ? 'negated' : 'checked');
 
-    applyGlobalCapabilityState(next_state);
+    // Defer: the browser restores the canceled checkbox's checked state after this handler.
+    setTimeout(function () {
+      applyGlobalCapabilityState(next_state);
+    }, 0);
   });
 
   $(document).on(
@@ -311,6 +317,12 @@ jQuery(document).ready(function ($) {
 
   syncGlobalCapabilityControl();
   refreshCapabilityAccessibility();
+
+  // Lets scripts outside this closure (e.g. the inline type-caps toggle) refresh accessible state.
+  $(document).on('pp-capabilities-refresh-accessibility', function () {
+    refreshCapabilityAccessibility();
+    syncGlobalCapabilityControl();
+  });
 
   $('table.cme-typecaps a.neg-type-caps').click(function (e) {
     $(this).closest('tr').find('td[class!="cap-neg"]').filter('td[class!="cap-unreg"]').each(function () {
@@ -339,8 +351,9 @@ jQuery(document).ready(function ($) {
     var chks = $(this).closest("table")
       .find("tr td" + class_sel + ":nth-child(" + (columnNo + 1) + ') input[type="checkbox"]:visible');
 
+    // applyCapabilityState also clears negation and refreshes each checkbox's accessible state.
     $(chks).each(function (i, e) {
-      $('input[name="' + $(this).attr('name') + '"]').prop('checked', check_val);
+      applyCapabilityState($(this), check_val ? 'checked' : 'unchecked');
     });
 
     $(this).prop('checked_all', check_val);
@@ -395,10 +408,22 @@ jQuery(document).ready(function ($) {
   // Reset text filters on load
   $('.ppc-filter-text').val('');
 
+  // The no-results live region stays in the DOM; only its text changes so it is announced.
+  function setFilterNoResults(region, show) {
+    region.each(function () {
+      var $region = $(this);
+      var message = show ? ($region.attr('data-message') || '') : '';
+
+      if ($region.text() !== message) {
+        $region.text(message);
+      }
+    });
+  }
+
   $('.ppc-filter-text-reset').click(function () {
     $(this).prev('.ppc-filter-text').val('');
     $(this).parent().siblings('table').find('tr').show(); // Show all the table rows
-    $(this).parent().siblings('.ppc-filter-no-results').hide(); // Hide "no results" message
+    setFilterNoResults($(this).parent().siblings('.ppc-filter-no-results'), false); // Clear "no results" message
   });
 
   $('.ppc-filter-text').keyup(function () {
@@ -412,10 +437,27 @@ jQuery(document).ready(function ($) {
     }
     // Show / Hide the no-results message
     if ($(this).parent().siblings('table').find('tr:visible').length === 0) {
-      $(this).parent().siblings('.ppc-filter-no-results').show(); // Show "no results" message
+      setFilterNoResults($(this).parent().siblings('.ppc-filter-no-results'), true); // Show "no results" message
     } else {
-      $(this).parent().siblings('.ppc-filter-no-results').hide(); // Hide "no results" message
+      setFilterNoResults($(this).parent().siblings('.ppc-filter-no-results'), false); // Clear "no results" message
     }
+  });
+
+  /**
+     * Tooltip Escape dismiss (WCAG 1.4.13): hide hovered/focused tooltips until pointer/focus leaves.
+     */
+  $(document).on('keydown', function (event) {
+    if (event.key !== 'Escape' && event.keyCode !== 27) {
+      return;
+    }
+
+    $('.ppc-tool-tip').filter(function () {
+      return this.matches(':hover') || this.contains(document.activeElement);
+    }).addClass('is-dismissed');
+  });
+
+  $(document).on('mouseleave focusout', '.ppc-tool-tip', function () {
+    $(this).removeClass('is-dismissed');
   });
 
   /**
@@ -436,8 +478,10 @@ jQuery(document).ready(function ($) {
 
     //remove active class from all tabs
     $('.ppc-roles-tab li').removeClass('active');
+    $('.ppc-roles-tab li a[role="tab"]').attr('aria-selected', 'false');
     //add active class to current tab
     $(this).addClass('active');
+    $(this).find('a[role="tab"]').attr('aria-selected', 'true');
 
     //hide all tabs contents
     $('.pp-roles-tab-tr').hide();
@@ -551,7 +595,7 @@ jQuery(document).ready(function ($) {
 
     $('.roles-capabilities-load-more').hide();
 
-    $('.roles-capabilities-load-less').show();
+    $('.roles-capabilities-load-less').show().trigger('focus');
 
     $('ul.pp-roles-capabilities li').show();
   });
@@ -704,7 +748,13 @@ jQuery(document).ready(function ($) {
     }
 
     var row_state = checked_fields ? 'checked' : (unchecked_fields ? 'unchecked' : 'negated');
-    clicked_box.attr('aria-checked', row_state === 'negated' ? 'mixed' : (row_state === 'checked' ? 'true' : 'false'));
+    // Native checkbox: reflect the row state via checked/indeterminate. Deferred because
+    // the browser restores the canceled checkbox's checked state after this handler.
+    setTimeout(function () {
+      clicked_box
+        .prop('checked', row_state === 'checked')
+        .prop('indeterminate', row_state === 'negated');
+    }, 0);
     refreshCapabilityAccessibility();
 
     clicked_box.addClass('interacted');
@@ -820,8 +870,7 @@ jQuery(document).ready(function ($) {
   // -------------------------------------------------------------
   //   Custom styles new entry
   // -------------------------------------------------------------
-  $(document).on("click", ".ppc-button-group label", function () {
-    var current_button = $(this);
+  function ppcSelectButtonGroupLabel(current_button) {
     var target_value = current_button.find('input').val();
     var button_group = current_button.closest('.ppc-button-group');
     var hide_selector = button_group.attr('data-hide-selector');
@@ -836,6 +885,18 @@ jQuery(document).ready(function ($) {
     current_button.addClass('selected');
     if (target_value === '.frontend-element-styles') {
       $(".ppc-code-editor-refresh-editor").trigger("click");
+    }
+  }
+
+  $(document).on("click", ".ppc-button-group label", function () {
+    ppcSelectButtonGroupLabel($(this));
+  });
+
+  // Keyboard selection (arrow keys) changes the radio without a label click
+  $(document).on("change", ".ppc-button-group input[type='radio']", function () {
+    var current_button = $(this).closest('label');
+    if ($(this).is(':checked') && !current_button.hasClass('selected')) {
+      ppcSelectButtonGroupLabel(current_button);
     }
   });
 
@@ -973,7 +1034,9 @@ jQuery(document).ready(function ($) {
   // -------------------------------------------------------------
   $(document).on("click", ".view-custom-item", function (event) {
     event.preventDefault();
-    $(this).closest('.custom-item-row').find('.custom-item-output').toggleClass('show');
+    var item_output = $(this).closest('.custom-item-row').find('.custom-item-output');
+    item_output.toggleClass('show');
+    $(this).attr('aria-expanded', item_output.hasClass('show') ? 'true' : 'false');
   });
 
   // -------------------------------------------------------------
@@ -1233,15 +1296,11 @@ jQuery(document).ready(function ($) {
     window.open('https://publishpress.com/links/capabilities-menu');
   });
 
-  $(".dashboard-settings-control .slider").bind("click", function (e) {
+  // Bound to the checkbox change (fired by mouse via the wrapping label and by keyboard) so the switch works without a pointer.
+  $(".dashboard-settings-control input[type=checkbox][data-feature]").bind("change", function (e) {
     try {
-      e.preventDefault();
-      if ($(this).hasClass("slider--disabled")) {
-        return false;
-      }
-      var checkbox = $(this).parent().find("input");
-      var isChecked = checkbox.is(":checked") ? 1 : 0;
-      var newState = isChecked == 1 ? 0 : 1;
+      var checkbox = $(this);
+      var newState = checkbox.is(":checked") ? 1 : 0;
       var feature = checkbox.data("feature");
       var slider = checkbox.parent().find(".slider");
       var networkSync = $("#ppc_dashboard_network_sync").is(":checked") ? 1 : 0;
@@ -1253,7 +1312,6 @@ jQuery(document).ready(function ($) {
           slider.css("opacity", 0.5);
         },
         success: function (response) {
-          newState == 1 ? checkbox.prop("checked", true) : checkbox.prop("checked", false);
           slider.css("opacity", 1);
           switch (feature) {
             case "capabilities":
@@ -1267,6 +1325,9 @@ jQuery(document).ready(function ($) {
         },
         error: function (jqXHR, textStatus, errorThrown) {
           console.error(jqXHR.responseText);
+          // Save failed: restore the previous state, as the old click handler never changed it.
+          checkbox.prop("checked", newState != 1);
+          slider.css("opacity", 1);
           statusMsgNotification = ppcTimerStatus("error");
         },
       });
@@ -1284,7 +1345,8 @@ jQuery(document).ready(function ($) {
       }
 
       var instances = $(".ppc-floating-status").length;
-      $("#wpbody-content").after('<span class="ppc-floating-status ppc-floating-status--' + type + " " + uniqueClass + '">' + message + "</span>");
+      var role = type === "error" ? "alert" : "status";
+      $("#wpbody-content").after('<span role="' + role + '" class="ppc-floating-status ppc-floating-status--' + type + " " + uniqueClass + '">' + message + "</span>");
       $("." + uniqueClass)
         .css("bottom", instances * 45)
         .fadeIn(1e3)
