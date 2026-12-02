@@ -6,6 +6,8 @@ $site_member = true;
 function current_user_can($capability, ...$arguments) { return in_array($capability, $GLOBALS['held'], true); }
 function user_can($user, $capability, ...$arguments) { return 'manage_links' !== $capability && !empty($user->allcaps[$capability]); }
 function get_current_user_id() { return 1; }
+$current_roles = ['editor'];
+function wp_get_current_user() { return (object) ['ID' => 1, 'roles' => $GLOBALS['current_roles']]; }
 function get_option($key, $default) { return $default; }
 function is_multisite() { return $GLOBALS['multisite']; }
 function is_super_admin() { return false; }
@@ -28,6 +30,16 @@ $check(true);
 $target->allcaps['manage_links'] = true;
 $check(true);
 unset($target->allcaps['manage_links']);
+
+// A status capability the tester lacks blocks a non-administrator tester only.
+$target->allcaps['approve_posts'] = true;
+$check(false);
+$current_roles = ['administrator'];
+$check(true);
+// Privileged capabilities still block an administrator tester who lacks them.
+$target->allcaps['manage_capabilities_admin_menus'] = true;
+$check(false);
+unset($target->allcaps['approve_posts'], $target->allcaps['manage_capabilities_admin_menus']);
 $target->roles = ['administrator'];
 $target->allcaps = ['administrator' => true, 'read' => true];
 $check(false);

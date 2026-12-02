@@ -13,8 +13,81 @@ function pp_capabilities_admin_menu_access($slug)
     $arguments['taxonomy'] = $taxnow ?: 'post_tag';
 
     if (pp_capabilities_admin_menu_matches_screen($slug, (string) $pagenow, (string) $plugin_page, $arguments)) {
+        // WordPress opens the Dashboard after login and User Testing, so send users to a screen they can use.
+        if ('index.php' === $pagenow && '' === (string) $plugin_page) {
+            add_action('load-index.php', 'pp_capabilities_admin_menu_dashboard_redirect');
+            return;
+        }
+
         pp_capabilities_admin_menu_access_denied();
     }
+}
+
+/**
+ * Redirect away from a restricted Dashboard to the first admin menu screen the user can open.
+ *
+ * Runs on load-index.php, after Admin Menus removed the restricted items.
+ */
+function pp_capabilities_admin_menu_dashboard_redirect()
+{
+    $target = pp_capabilities_admin_menu_first_screen_url();
+
+    if (!$target) {
+        pp_capabilities_admin_menu_access_denied();
+    }
+
+    wp_safe_redirect($target);
+    exit;
+}
+
+function pp_capabilities_admin_menu_first_screen_url()
+{
+    global $menu, $submenu;
+
+    foreach ((array) $menu as $item) {
+        if (empty($item[1]) || empty($item[2]) || !current_user_can($item[1])) {
+            continue;
+        }
+
+        if (!empty($item[4]) && false !== strpos($item[4], 'wp-menu-separator')) {
+            continue;
+        }
+
+        $parent = $item[2];
+        $slug = $parent;
+
+        if (!empty($submenu[$parent])) {
+            $first = null;
+            foreach ($submenu[$parent] as $subitem) {
+                if (!empty($subitem[1]) && !empty($subitem[2]) && current_user_can($subitem[1])) {
+                    $first = $subitem;
+                    break;
+                }
+            }
+
+            if (!$first) {
+                continue;
+            }
+
+            $slug = $first[2];
+        }
+
+        if ('index.php' === $parent || 'index.php' === $slug || preg_match('#^[a-z][a-z0-9+.-]*://#i', $slug)) {
+            continue;
+        }
+
+        if (false !== strpos($slug, '.php')) {
+            return admin_url($slug);
+        }
+
+        if ($slug !== $parent && false !== strpos($parent, '.php') && 0 !== strpos($parent, 'admin.php')) {
+            return add_query_arg('page', $slug, admin_url($parent));
+        }
+
+        return add_query_arg('page', $slug, admin_url('admin.php'));
+    }
+
+    return current_user_can('read') ? admin_url('profile.php') : '';
 }
 
 function pp_capabilities_admin_menu_matches_screen($slug, $script, $plugin_page, array $arguments)
