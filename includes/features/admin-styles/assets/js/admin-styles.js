@@ -39,20 +39,24 @@
       return null;
     }
 
-    // If URL API is available, ensure protocol is http/https or relative.
+    // Parse and normalize URL; only allow http/https.
     try {
-      if (typeof URL === 'function') {
-        var parsed = new URL(trimmed, window.location.origin);
-        var protocol = parsed.protocol.toLowerCase();
-        if (protocol !== 'http:' && protocol !== 'https:') {
-          return null;
-        }
+      if (typeof URL !== 'function') {
+        return null;
       }
-    } catch (e) {
-      // If parsing fails, fall back to basic checks and continue.
-    }
 
-    return trimmed;
+      var parsed = new URL(trimmed, window.location.origin);
+      var protocol = parsed.protocol.toLowerCase();
+      if (protocol !== 'http:' && protocol !== 'https:') {
+        return null;
+      }
+
+      // Return canonical URL string instead of raw DOM text.
+      return parsed.href;
+    } catch (e) {
+      // Fail closed when parsing fails.
+      return null;
+    }
   }
 
   var PP_Admin_Styles = {
@@ -112,7 +116,7 @@
 
       if (!customStyle && !scheme) return;
 
-      $('#custom-style-error').hide().html('');
+      PP_Admin_Styles.clearCustomStyleError();
 
       $('#custom_style_name').val(styleName);
       $('#custom_style_slug').val(styleSlug);
@@ -272,6 +276,15 @@
     bindEvents: function () {
       // Custom style form tab navigation
       $(document).on('click', '.custom-style-tab', this.handleCustomStyleTabClick);
+      $(document).on('keydown', '.custom-style-tab, .ppc-font-family-tab', this.handleTabKeydown);
+
+      // Delete confirmation popover: sync aria-expanded after the shared tooltip toggle runs.
+      $(document).on('click', '#custom-style-delete-button', function () {
+        var $wrap = $(this);
+        setTimeout(function () {
+          $wrap.find('.ppc-button-delete').attr('aria-expanded', $wrap.hasClass('is-active') ? 'true' : 'false');
+        }, 0);
+      });
 
       // Image upload
       $(document).on('click', '.pp-capabilities-upload-button', this.handleImageUpload);
@@ -279,8 +292,8 @@
       // Remove image
       $(document).on('click', '.pp-capabilities-remove-button', this.handleRemoveImage);
 
-      // Role change
-      $(document).on('change', '.ppc-admin-styles-role', this.handleRoleChange);
+      // Role switch
+      $(document).on('click', '.ppc-admin-styles-role-switch', this.handleRoleChange);
 
       // Color scheme selection
       $(document).on('click', '.color-option', this.handleSchemeSelection);
@@ -350,6 +363,11 @@
       });
 
       $(document).on('submit', '#ppc-admin-styles-form', function () {
+        // Save always applies to the loaded role, even if the role selector was changed without switching.
+        $(this).find('select.ppc-admin-styles-role option').prop('selected', function () {
+          return this.defaultSelected;
+        });
+
         var $overlay = $('#ppc-admin-styles-overlay');
         if ($overlay.length) {
           $overlay.addClass('is-active').attr('aria-hidden', 'false');
@@ -361,8 +379,10 @@
      * Initialize font family pickers with textarea as the source of truth.
      */
     initFontFamilyPickers: function () {
-      $('.ppc-font-family-picker').each(function () {
+      $('.ppc-font-family-picker').each(function (pickerIndex) {
         var $picker = $(this);
+        PP_Admin_Styles.initFontFamilyTabsAria($picker, pickerIndex);
+
         var $textarea = $picker.find('.ppc-font-family-textarea');
         var $select = $picker.find('.ppc-font-family-select');
 
@@ -395,7 +415,127 @@
           $picker.find('.ppc-font-family-panel').removeClass('is-active').hide();
           $picker.find('.ppc-font-family-panel-custom').addClass('is-active').show();
         }
+
+        PP_Admin_Styles.syncFontFamilyTabsAria($picker);
       });
+    },
+
+    /**
+     * Expose font family Preset/Custom tabs as an ARIA tab set.
+     */
+    initFontFamilyTabsAria: function ($picker, pickerIndex) {
+      var idPrefix = 'ppc-font-family-picker-' + pickerIndex;
+
+      $picker.find('.ppc-font-family-tabs').attr('role', 'tablist');
+
+      $picker.find('.ppc-font-family-tab').each(function () {
+        var $tab = $(this);
+        var panel = $tab.data('panel');
+        var tabId = idPrefix + '-tab-' + panel;
+        var panelId = idPrefix + '-panel-' + panel;
+
+        $tab.attr({
+          id: tabId,
+          role: 'tab',
+          'aria-controls': panelId
+        });
+
+        $picker.find('.ppc-font-family-panel-' + panel).attr({
+          id: panelId,
+          role: 'tabpanel',
+          'aria-labelledby': tabId
+        });
+      });
+    },
+
+    /**
+     * Sync aria-selected on font family tabs with the active tab class.
+     */
+    syncFontFamilyTabsAria: function ($picker) {
+      $picker.find('.ppc-font-family-tab').each(function () {
+        $(this).attr('aria-selected', $(this).hasClass('nav-tab-active') ? 'true' : 'false');
+      });
+    },
+
+    /**
+     * Keyboard support for tabs: Space activates, Left/Right arrows move between tabs.
+     */
+    handleTabKeydown: function (e) {
+      var $tab = $(this);
+      var key = e.key || e.keyCode;
+
+      if (key === ' ' || key === 'Spacebar' || key === 32) {
+        e.preventDefault();
+        $tab.trigger('click');
+        return;
+      }
+
+      var isNext = (key === 'ArrowRight' || key === 'Right' || key === 39);
+      var isPrev = (key === 'ArrowLeft' || key === 'Left' || key === 37);
+
+      if (!isNext && !isPrev) {
+        return;
+      }
+
+      var $tabs = $tab.closest('[role="tablist"]').find('[role="tab"]:visible');
+      var index = $tabs.index($tab);
+
+      if (index < 0 || !$tabs.length) {
+        return;
+      }
+
+      e.preventDefault();
+      var nextIndex = isNext ? (index + 1) % $tabs.length : (index - 1 + $tabs.length) % $tabs.length;
+      $tabs.eq(nextIndex).trigger('focus').trigger('click');
+    },
+
+    /**
+     * Keep the "Add Custom Style" disclosure button state in sync with the form.
+     */
+    setCustomStyleFormExpanded: function (expanded) {
+      $('.custom-styles-button').attr('aria-expanded', expanded ? 'true' : 'false');
+    },
+
+    /**
+     * Show a custom style form validation error and flag the offending field.
+     */
+    showCustomStyleError: function (message, $field) {
+      PP_Admin_Styles.clearCustomStyleError();
+      $('#custom-style-error').html(message).show();
+
+      if (!$field || !$field.length) {
+        return;
+      }
+
+      // Make sure the tab containing the field is visible.
+      var $pane = $field.closest('.custom-style-tab-content');
+      if ($pane.length && !$pane.hasClass('active')) {
+        $('.custom-style-tab[data-tab="' + $pane.attr('id') + '"]').trigger('click');
+      }
+
+      $field.attr({
+        'aria-invalid': 'true',
+        'aria-describedby': 'custom-style-error'
+      });
+
+      // Color inputs stay hidden until the picker opens, so focus the picker button instead.
+      var $focusTarget = $field;
+      var $pickerButton = $field.closest('.wp-picker-container').find('.wp-color-result');
+      if ($pickerButton.length) {
+        $pickerButton.attr('aria-describedby', 'custom-style-error');
+        $focusTarget = $pickerButton;
+      }
+
+      $focusTarget.trigger('focus');
+    },
+
+    /**
+     * Clear the custom style form validation error and field error state.
+     */
+    clearCustomStyleError: function () {
+      $('#custom-style-error').hide().html('');
+      $('#custom-style-form [aria-invalid="true"]').removeAttr('aria-invalid');
+      $('#custom-style-form [aria-describedby="custom-style-error"]').removeAttr('aria-describedby');
     },
 
     handleFontFamilyTabClick: function (e) {
@@ -411,6 +551,7 @@
 
       $picker.find('.ppc-font-family-tab').removeClass('nav-tab-active');
       $tab.addClass('nav-tab-active');
+      PP_Admin_Styles.syncFontFamilyTabsAria($picker);
 
       $picker.find('.ppc-font-family-panel').removeClass('is-active').hide();
       $picker.find('.ppc-font-family-panel-' + targetPanel).addClass('is-active').show();
@@ -664,8 +805,8 @@
       var tabTarget = $tab.data('tab');
 
       // Update active tab
-      $('.custom-style-tab').removeClass('nav-tab-active');
-      $tab.addClass('nav-tab-active');
+      $('.custom-style-tab').removeClass('nav-tab-active').attr('aria-selected', 'false');
+      $tab.addClass('nav-tab-active').attr('aria-selected', 'true');
 
       // Show target content, hide others
       $('.custom-style-tab-content').removeClass('active').hide();
@@ -729,12 +870,12 @@
     showLogoPreview: function (url, target) {
       if (target === 'admin_logo') {
         // Add new preview
-        var $preview = $('<img src="' + url + '" style="max-width: 20px; max-height: 20px; vertical-align: middle; margin-right: 5px;"/>');
+        var $preview = $('<img src="' + url + '" alt="' + ppCapabilitiesAdminStyles.labels.adminLogoPreview + '" style="max-width: 20px; max-height: 20px; vertical-align: middle; margin-right: 5px;"/>');
         $('.logo-preview').empty();
         $('.logo-preview').append($preview);
       } else if (target === 'admin_favicon') {
         // Add new preview
-        var $preview = $('<img src="' + url + '" style="max-width: 20px; max-height: 20px; vertical-align: middle; margin-right: 5px;"/>');
+        var $preview = $('<img src="' + url + '" alt="' + ppCapabilitiesAdminStyles.labels.adminFaviconPreview + '" style="max-width: 20px; max-height: 20px; vertical-align: middle; margin-right: 5px;"/>');
         $('.favicon-preview').empty();
         $('.favicon-preview').append($preview);
       }
@@ -767,7 +908,7 @@
       }
 
       // Clear error message
-      $('#custom-style-error').hide().html('');
+      PP_Admin_Styles.clearCustomStyleError();
 
       // Reset form for new style
       $('#custom_style_name').val('');
@@ -875,6 +1016,22 @@
     /**
      * Build full template colors (general + element colors)
      */
+    /**
+     * Match the selectors used by the saved CSS generator.
+     */
+    buttonSelectors: function (variant, states) {
+      var buttons = variant === 'primary'
+        ? ['.wp-core-ui .button-primary', 'input[type=submit].button-primary', '.components-button.is-primary']
+        : ['.wp-core-ui .button:not(.button-primary)', 'input[type=submit].button:not(.button-primary)', '.components-button.is-secondary:not(.is-primary)'];
+      var selectors = [];
+      buttons.forEach(function (button) {
+        states.forEach(function (state) {
+          selectors.push(button + state + ':not(.wp-picker-container *):not(:disabled):not([aria-disabled=true]):not(.disabled)');
+        });
+      });
+      return selectors.join(', ');
+    },
+
     buildTemplateColors: function (template) {
       if (!template || !template.palette) {
         return null;
@@ -941,13 +1098,13 @@
           adminbar_hover_text: 'text'
         },
         dashboard_widgets: {
-          widget_bg: '',
-          widget_border: '',
-          widget_header_bg: '',
-          widget_title_text: '',
-          widget_body_text: '',
-          widget_link: '',
-          widget_link_hover: ''
+          widget_bg: 'surface',
+          widget_border: 'border',
+          widget_header_bg: 'surface_alt',
+          widget_title_text: 'text',
+          widget_body_text: 'text',
+          widget_link: 'accent',
+          widget_link_hover: 'highlight'
         }
       };
 
@@ -960,8 +1117,8 @@
       });
 
       if (elementColors.buttons) {
-        elementColors.buttons.button_primary_text = this.getReadableTextColor(elementColors.buttons.button_primary_bg);
-        elementColors.buttons.button_secondary_text = this.getReadableTextColor(elementColors.buttons.button_secondary_bg);
+        elementColors.buttons.button_primary_text = this.getReadableTextColor(elementColors.buttons.button_primary_bg, elementColors.buttons.button_primary_hover_bg);
+        elementColors.buttons.button_secondary_text = this.getReadableTextColor(elementColors.buttons.button_secondary_bg, elementColors.buttons.button_secondary_hover_bg);
       }
 
       if (elementColors.forms) {
@@ -969,8 +1126,19 @@
         elementColors.forms.input_placeholder = this.getMutedTextColor(elementColors.forms.input_background);
       }
 
+      if (elementColors.links) {
+        // Darken template link colours until they meet WCAG AA (4.5:1) on page background and surface.
+        var linkBackgrounds = [palette.background, palette.surface];
+        var self = this;
+        $.each(elementColors.links, function (key, value) {
+          elementColors.links[key] = self.ensureMinContrast(value, linkBackgrounds, 4.5);
+        });
+      }
+
       if (elementColors.tables) {
         elementColors.tables.table_header_text = this.getReadableTextColor(elementColors.tables.table_header_bg);
+        elementColors.tables.table_row_color = this.getReadableTextColor(elementColors.tables.table_row_bg);
+        elementColors.tables.table_alt_row_color = this.getReadableTextColor(elementColors.tables.table_alt_row_bg);
       }
 
       if (elementColors.admin_menu) {
@@ -986,6 +1154,7 @@
         var adminBarText = this.getReadableTextColor(elementColors.admin_bar.adminbar_bg);
         elementColors.admin_bar.adminbar_text = adminBarText;
         elementColors.admin_bar.adminbar_icon = adminBarText;
+        elementColors.admin_bar.adminbar_hover_text = this.getReadableTextColor(elementColors.admin_bar.adminbar_hover_bg);
       }
 
       if (elementColors.dashboard_widgets) {
@@ -1044,9 +1213,10 @@
 
       // Hide form
       $('#custom-style-form').slideUp();
+      PP_Admin_Styles.setCustomStyleFormExpanded(false);
 
       // Clear error message
-      $('#custom-style-error').hide().html('');
+      PP_Admin_Styles.clearCustomStyleError();
 
       // Reset form
       $('#custom_style_name').val('');
@@ -1070,11 +1240,11 @@
         var tabTarget = $firstTab.data('tab');
 
         // Remove active from all tabs and content
-        $('.custom-style-tab').removeClass('nav-tab-active');
+        $('.custom-style-tab').removeClass('nav-tab-active').attr('aria-selected', 'false');
         $('.custom-style-tab-content').removeClass('active').hide();
 
         // Add active to first tab and show its content
-        $firstTab.addClass('nav-tab-active');
+        $firstTab.addClass('nav-tab-active').attr('aria-selected', 'true');
         if (tabTarget) {
           $('#' + tabTarget).addClass('active').show();
         }
@@ -1103,6 +1273,7 @@
 
       // Show form
       $('#custom-style-form').slideDown();
+      PP_Admin_Styles.setCustomStyleFormExpanded(true);
 
       // Update form title
       var $formTitle = $('#custom-style-form h4');
@@ -1254,25 +1425,22 @@
 
       var styleName = $('#custom_style_name').val().trim();
       var styleSlug = $('#custom_style_slug').val();
-      var $errorDiv = $('#custom-style-error');
       var baseColor = $('#custom_style_custom_scheme_base').val().trim();
 
       // Validate style name
       if (!styleName) {
-        $errorDiv.html(ppCapabilitiesAdminStyles.labels.styleNameRequired).show();
-        $('#custom_style_name').focus();
+        PP_Admin_Styles.showCustomStyleError(ppCapabilitiesAdminStyles.labels.styleNameRequired, $('#custom_style_name'));
         return false;
       }
 
       // Validate Main Admin Color (required)
       if (!baseColor) {
-        $errorDiv.html(ppCapabilitiesAdminStyles.labels.mainAdminColorRequired).show();
-        $('#custom_style_custom_scheme_base').focus();
+        PP_Admin_Styles.showCustomStyleError(ppCapabilitiesAdminStyles.labels.mainAdminColorRequired, $('#custom_style_custom_scheme_base'));
         return false;
       }
 
       // Clear error message if validation passes
-      $errorDiv.hide().html('');
+      PP_Admin_Styles.clearCustomStyleError();
 
       // Set the color scheme to this custom style if it's new
       if (styleSlug === 'new' || !styleSlug) {
@@ -1299,15 +1467,16 @@
      * Handle role change
      */
     handleRoleChange: function () {
-      var $select = $(this);
+      var $select = $('.ppc-admin-styles-role');
       var selectedRole = $select.val();
 
       if (!selectedRole) {
         return;
       }
 
-      // Disable select during navigation
+      // Disable select and button during navigation
       $select.prop('disabled', true);
+      $(this).prop('disabled', true);
 
       // Show loading
       $('#pp-capability-menu-wrapper').hide();
@@ -1332,6 +1501,7 @@
       // Hide custom style form if showing and selecting non-custom style
       if ($('#custom-style-form').is(':visible') && !isUserCustomStyle) {
         $('#custom-style-form').slideUp();
+        PP_Admin_Styles.setCustomStyleFormExpanded(false);
       }
 
       // If already selected, do nothing (except show form for custom styles)
@@ -1403,6 +1573,7 @@
         // Hide editor for non-custom styles
         if ($('#custom-style-form').is(':visible')) {
           $('#custom-style-form').slideUp();
+          PP_Admin_Styles.setCustomStyleFormExpanded(false);
         }
       }
 
@@ -1657,7 +1828,7 @@
 
       // Primary buttons
       if (colors.base || colors.text) {
-        var btnCss = '.wp-core-ui .button-primary {';
+        var btnCss = this.buttonSelectors('primary', ['']) + ' {';
         if (colors.base) {
           btnCss += `\n        background: ${colors.base} !important;`;
           var darkerBase = this.darkenColor(colors.base, 15);
@@ -1674,7 +1845,7 @@
 
       // Primary buttons hover
       if (colors.highlight || colors.text) {
-        var btnHoverCss = '.wp-core-ui .button-primary:hover,\n      .wp-core-ui .button-primary:focus {';
+        var btnHoverCss = this.buttonSelectors('primary', [':hover', ':focus', ':active']) + ' {';
         if (colors.highlight) {
           btnHoverCss += `\n        background: ${colors.highlight} !important;`;
           btnHoverCss += `\n        border-color: ${colors.highlight} !important;`;
@@ -1731,10 +1902,10 @@
       // Links colors
       if (elementColors.links && Object.keys(elementColors.links).length > 0) {
         if (elementColors.links.link_default) {
-          css += `a { color: ${elementColors.links.link_default} !important; }\n`;
+          css += `a:not(.button):not(.components-button):not(.wp-picker-container a) { color: ${elementColors.links.link_default} !important; }\n`;
         }
         if (elementColors.links.link_hover) {
-          css += `a:hover, a:focus { color: ${elementColors.links.link_hover} !important; }\n`;
+          css += `a:not(.button):not(.components-button):not(.wp-picker-container a):hover, a:not(.button):not(.components-button):not(.wp-picker-container a):focus { color: ${elementColors.links.link_hover} !important; }\n`;
         }
         if (elementColors.links.link_delete) {
           css += `.delete { color: ${elementColors.links.link_delete} !important; }\n`;
@@ -1762,10 +1933,10 @@
           css += `${tableScope} table tbody tr { background-color: ${elementColors.tables.table_row_bg} !important; }\n`;
         }
         if (elementColors.tables.table_row_color) {
-          css += `${tableScope} table tbody tr td { color: ${elementColors.tables.table_row_color} !important; }\n`;
+          css += `${tableScope} table tbody tr td, ${tableScope} table tbody tr th { color: ${elementColors.tables.table_row_color} !important; }\n`;
         }
         if (elementColors.tables.table_row_hover_bg) {
-          css += `${tableScope} table tbody tr:hover { background-color: ${elementColors.tables.table_row_hover_bg} !important; }\n`;
+          css += `${tableScope} table tbody tr:hover, ${tableScope} table tbody tr:nth-child(odd):hover { background-color: ${elementColors.tables.table_row_hover_bg} !important; }\n`;
         }
         if (elementColors.tables.table_border) {
           css += `${tableScope} table { border-color: ${elementColors.tables.table_border} !important; } ${tableScope} table td, ${tableScope} table th { border-color: ${elementColors.tables.table_border} !important; }\n`;
@@ -1774,7 +1945,7 @@
           css += `${tableScope} table tbody tr:nth-child(odd) { background-color: ${elementColors.tables.table_alt_row_bg} !important; }\n`;
         }
         if (elementColors.tables.table_alt_row_color) {
-          css += `${tableScope} table tbody tr:nth-child(odd) td { color: ${elementColors.tables.table_alt_row_color} !important; }\n`;
+          css += `${tableScope} table tbody tr:nth-child(odd) td, ${tableScope} table tbody tr:nth-child(odd) th { color: ${elementColors.tables.table_alt_row_color} !important; }\n`;
         }
       }
 
@@ -1793,29 +1964,44 @@
           css += `input[type="text"], input[type="email"], input[type="password"], input[type="number"], input[type="url"], input[type="tel"], input[type="search"], input[type="date"], input[type="time"], input[type="datetime-local"], input[type="month"], input[type="week"], input[type="file"], textarea, select, .wp-core-ui select { color: ${elementColors.forms.input_text} !important; }\n`;
         }
         if (elementColors.forms.input_placeholder) {
-          css += `input::placeholder, textarea::placeholder, .wp-core-ui select { color: ${elementColors.forms.input_placeholder} !important; }\n`;
+          css += `input::placeholder, textarea::placeholder { color: ${elementColors.forms.input_placeholder} !important; }\n`;
         }
       }
+
+      var primary_normal = this.buttonSelectors('primary', ['']);
+      var primary_states = this.buttonSelectors('primary', [':hover', ':focus', ':active']);
+      var primary_text = this.buttonSelectors('primary', ['', ':hover', ':focus', ':active']);
+      var primary_focus = this.buttonSelectors('primary', [':focus']);
+      var secondary_normal = this.buttonSelectors('secondary', ['']);
+      var secondary_states = this.buttonSelectors('secondary', [':hover', ':focus', ':active']);
+      var secondary_text = this.buttonSelectors('secondary', ['', ':hover', ':focus', ':active']);
+      var secondary_focus = this.buttonSelectors('secondary', [':focus']);
 
       // Buttons colors
       if (elementColors.buttons && Object.keys(elementColors.buttons).length > 0) {
         if (elementColors.buttons.button_primary_bg) {
-          css += `.wp-core-ui .button-primary:not(.wp-picker-container .button-primary), input[type="submit"].button-primary:not(.wp-picker-container input) { background-color: ${elementColors.buttons.button_primary_bg} !important; }\n`;
+          css += `${primary_normal} { background-color: ${elementColors.buttons.button_primary_bg} !important; border-color: ${elementColors.buttons.button_primary_bg} !important; }\n`;
         }
         if (elementColors.buttons.button_primary_text) {
-          css += `.wp-core-ui .button-primary:not(.wp-picker-container .button-primary), input[type="submit"].button-primary:not(.wp-picker-container input) { color: ${elementColors.buttons.button_primary_text} !important; }\n`;
+          css += `${primary_text} { color: ${elementColors.buttons.button_primary_text} !important; }\n`;
         }
         if (elementColors.buttons.button_primary_hover_bg) {
-          css += `.wp-core-ui .button-primary:hover:not(.wp-picker-container .button-primary), input[type="submit"].button-primary:hover:not(.wp-picker-container input) { background-color: ${elementColors.buttons.button_primary_hover_bg} !important; }\n`;
+          css += `${primary_states} { background-color: ${elementColors.buttons.button_primary_hover_bg} !important; border-color: ${elementColors.buttons.button_primary_hover_bg} !important; }\n`;
+        }
+        if (elementColors.buttons.button_primary_bg) {
+          css += `${primary_focus} { box-shadow: 0 0 0 1px #fff, 0 0 0 3px ${elementColors.buttons.button_primary_bg} !important; }\n`;
         }
         if (elementColors.buttons.button_secondary_bg) {
-          css += `.wp-core-ui .button:not(.wp-picker-container .button), input[type="submit"]:not(.wp-picker-container input) { background-color: ${elementColors.buttons.button_secondary_bg} !important; }\n`;
+          css += `${secondary_normal} { background-color: ${elementColors.buttons.button_secondary_bg} !important; border-color: ${elementColors.buttons.button_secondary_bg} !important; }\n`;
         }
         if (elementColors.buttons.button_secondary_text) {
-          css += `.wp-core-ui .button:not(.wp-picker-container .button), input[type="submit"]:not(.wp-picker-container input) { color: ${elementColors.buttons.button_secondary_text} !important; }\n`;
+          css += `${secondary_text} { color: ${elementColors.buttons.button_secondary_text} !important; }\n`;
         }
         if (elementColors.buttons.button_secondary_hover_bg) {
-          css += `.wp-core-ui .button:hover:not(.wp-picker-container .button), input[type="submit"]:hover:not(.wp-picker-container input) { background-color: ${elementColors.buttons.button_secondary_hover_bg} !important; }\n`;
+          css += `${secondary_states} { background-color: ${elementColors.buttons.button_secondary_hover_bg} !important; border-color: ${elementColors.buttons.button_secondary_hover_bg} !important; }\n`;
+        }
+        if (elementColors.buttons.button_secondary_text) {
+          css += `${secondary_focus} { box-shadow: 0 0 0 1px #fff, 0 0 0 3px ${elementColors.buttons.button_secondary_text} !important; }\n`;
         }
       }
 
@@ -1825,7 +2011,7 @@
           css += `#adminmenu, #adminmenuback, #adminmenuwrap { background-color: ${elementColors.admin_menu.menu_bg} !important; }\n`;
         }
         if (elementColors.admin_menu.menu_text) {
-          css += `#adminmenu a { color: ${elementColors.admin_menu.menu_text} !important; }\n`;
+          css += `#adminmenu a:not(.button):not(.components-button):not(.wp-picker-container a) { color: ${elementColors.admin_menu.menu_text} !important; }\n`;
         }
         if (elementColors.admin_menu.menu_icon) {
           css += `#adminmenu .dashicons, #adminmenu .dashicons-before:before { color: ${elementColors.admin_menu.menu_icon} !important; }\n`;
@@ -1835,7 +2021,7 @@
           css += `#adminmenu li:hover > a, #adminmenu li.menu-top:hover { background-color: ${elementColors.admin_menu.menu_hover_bg} !important; }\n`;
         }
         if (elementColors.admin_menu.menu_hover_text) {
-          css += `#adminmenu li:hover > a { color: ${elementColors.admin_menu.menu_hover_text} !important; }\n`;
+          css += `#adminmenu li:hover > a:not(.button):not(.components-button):not(.wp-picker-container a) { color: ${elementColors.admin_menu.menu_hover_text} !important; }\n`;
         }
         if (elementColors.admin_menu.menu_current_bg) {
           css += `#adminmenu li.current a.menu-top, #adminmenu li.wp-has-current-submenu > a.wp-has-current-submenu { background-color: ${elementColors.admin_menu.menu_current_bg} !important; }\n`;
@@ -1857,13 +2043,16 @@
           css += `#wpadminbar { background-color: ${elementColors.admin_bar.adminbar_bg} !important; }\n`;
         }
         if (elementColors.admin_bar.adminbar_text) {
-          css += `#wpadminbar .ab-item, #wpadminbar a.ab-item, #wpadminbar > #wp-toolbar a, #wpadminbar > #wp-toolbar span, #wpadminbar > #wp-toolbar span.ab-label, #wpadminbar .ab-submenu .ab-item, #wpadminbar .quicklinks .ab-submenu a, #wpadminbar .quicklinks .menupop ul li a { color: ${elementColors.admin_bar.adminbar_text} !important; }\n`;
+          css += `#wpadminbar .ab-item:not(button):not(.button):not(.components-button), #wpadminbar .ab-item:not(button):not(.button):not(.components-button) > .ab-label, #wpadminbar .ab-submenu a:not(.button):not(.components-button) { color: ${elementColors.admin_bar.adminbar_text} !important; }\n`;
         }
         if (elementColors.admin_bar.adminbar_icon) {
           css += `#wpadminbar .ab-icon:before, #wpadminbar .ab-item:before, #wpadminbar .dashicons { color: ${elementColors.admin_bar.adminbar_icon} !important; }\n`;
         }
         if (elementColors.admin_bar.adminbar_hover_bg) {
           css += `#wpadminbar .ab-top-menu > li:hover > .ab-item { background-color: ${elementColors.admin_bar.adminbar_hover_bg} !important; }\n`;
+        }
+        if (elementColors.admin_bar.adminbar_hover_text) {
+          css += `#wpadminbar > #wp-toolbar .ab-top-menu > li:hover > .ab-item, #wpadminbar > #wp-toolbar .ab-top-menu > li.hover > .ab-item, #wpadminbar > #wp-toolbar .ab-top-menu > li:hover > .ab-item span, #wpadminbar > #wp-toolbar .ab-top-menu > li.hover > .ab-item span, #wpadminbar .ab-top-menu > li:hover > .ab-item .ab-icon:before, #wpadminbar .ab-top-menu > li.hover > .ab-item .ab-icon:before, #wpadminbar .ab-top-menu > li:hover > .ab-item:before, #wpadminbar .ab-top-menu > li.hover > .ab-item:before { color: ${elementColors.admin_bar.adminbar_hover_text} !important; }\n`;
         }
       }
 
@@ -1885,10 +2074,10 @@
           css += `#dashboard-widgets .postbox .inside, #dashboard-widgets .postbox .inside p, #dashboard-widgets .postbox .inside li { color: ${elementColors.dashboard_widgets.widget_body_text} !important; }\n`;
         }
         if (elementColors.dashboard_widgets.widget_link) {
-          css += `#dashboard-widgets .postbox .inside a { color: ${elementColors.dashboard_widgets.widget_link} !important; }\n`;
+          css += `#dashboard-widgets .postbox .inside a:not(.button):not(.components-button):not(.wp-picker-container a) { color: ${elementColors.dashboard_widgets.widget_link} !important; }\n`;
         }
         if (elementColors.dashboard_widgets.widget_link_hover) {
-          css += `#dashboard-widgets .postbox .inside a:hover, #dashboard-widgets .postbox .inside a:focus { color: ${elementColors.dashboard_widgets.widget_link_hover} !important; }\n`;
+          css += `#dashboard-widgets .postbox .inside a:not(.button):not(.components-button):hover, #dashboard-widgets .postbox .inside a:not(.button):not(.components-button):focus { color: ${elementColors.dashboard_widgets.widget_link_hover} !important; }\n`;
         }
       }
 
@@ -2046,22 +2235,131 @@
     /**
      * Pick readable text color based on background
      */
-    getReadableTextColor: function (color) {
-      if (!color || typeof color !== 'string') {
+    getReadableTextColor: function (color, alternateColor) {
+      var background = this.getRelativeLuminance(this.rgbToHex(color || '#ffffff'));
+      if (background === null) {
         return '#111827';
+      }
+
+      var backgrounds = [background];
+      if (alternateColor) {
+        var alternate = this.getRelativeLuminance(this.rgbToHex(alternateColor));
+        if (alternate !== null) {
+          backgrounds.push(alternate);
+        }
+      }
+
+      var self = this;
+      function minimumContrast(textColor) {
+        var foreground = self.getRelativeLuminance(textColor);
+        return Math.min.apply(Math, backgrounds.map(function (surface) {
+          return self.getContrastRatio(foreground, surface);
+        }));
+      }
+
+      var darkContrast = minimumContrast('#111827');
+      var lightContrast = minimumContrast('#f9fafb');
+      var bestColor = darkContrast >= lightContrast ? '#111827' : '#f9fafb';
+      var bestContrast = Math.max(darkContrast, lightContrast);
+
+      if (bestContrast < 4.5) {
+        ['#000000', '#ffffff'].forEach(function (candidate) {
+          var ratio = minimumContrast(candidate);
+          if (ratio > bestContrast) {
+            bestColor = candidate;
+            bestContrast = ratio;
+          }
+        });
+      }
+
+      return bestColor;
+    },
+
+    /**
+     * WCAG 2.x relative luminance of a #rrggbb colour (null if invalid)
+     */
+    getRelativeLuminance: function (hex) {
+      if (!hex || typeof hex !== 'string' || !/^#[0-9a-fA-F]{6}$/.test(hex)) {
+        return null;
+      }
+
+      var channels = [hex.slice(1, 3), hex.slice(3, 5), hex.slice(5, 7)].map(function (part) {
+        var c = parseInt(part, 16) / 255;
+        return c <= 0.04045 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4);
+      });
+
+      return 0.2126 * channels[0] + 0.7152 * channels[1] + 0.0722 * channels[2];
+    },
+
+    /**
+     * WCAG contrast ratio between two relative luminance values
+     */
+    getContrastRatio: function (l1, l2) {
+      return (Math.max(l1, l2) + 0.05) / (Math.min(l1, l2) + 0.05);
+    },
+
+    /**
+     * Darken (or lighten, on dark backgrounds) a colour in small steps until it
+     * reaches minRatio contrast against every given background. Keeps the hue.
+     */
+    ensureMinContrast: function (color, backgrounds, minRatio) {
+      if (!color || typeof color !== 'string') {
+        return color;
       }
 
       var hex = this.rgbToHex(color);
-      if (!hex || hex.indexOf('#') !== 0 || hex.length < 7) {
-        return '#111827';
+      if (hex && /^#[0-9a-fA-F]{3}$/.test(hex)) {
+        hex = '#' + hex[1] + hex[1] + hex[2] + hex[2] + hex[3] + hex[3];
+      }
+      if (this.getRelativeLuminance(hex) === null) {
+        return color;
       }
 
-      var r = parseInt(hex.slice(1, 3), 16);
-      var g = parseInt(hex.slice(3, 5), 16);
-      var b = parseInt(hex.slice(5, 7), 16);
-      var luminance = (0.299 * r + 0.587 * g + 0.114 * b) / 255;
+      var self = this;
+      var bgLuminances = [];
+      $.each(backgrounds || [], function (i, bg) {
+        var l = self.getRelativeLuminance(bg);
+        if (l !== null) {
+          bgLuminances.push(l);
+        }
+      });
+      if (!bgLuminances.length) {
+        return color;
+      }
 
-      return luminance > 0.6 ? '#111827' : '#f9fafb';
+      var meetsRatio = function (candidate) {
+        var l = self.getRelativeLuminance(candidate);
+        for (var i = 0; i < bgLuminances.length; i++) {
+          if (self.getContrastRatio(l, bgLuminances[i]) < minRatio) {
+            return false;
+          }
+        }
+        return true;
+      };
+
+      if (meetsRatio(hex)) {
+        return color;
+      }
+
+      // Mix toward black on light backgrounds, toward white on dark ones.
+      var darkText = ['#111827', '#000000'].indexOf(this.getReadableTextColor(backgrounds[0])) !== -1;
+      var target = darkText ? 0 : 255;
+      var rgb = [parseInt(hex.slice(1, 3), 16), parseInt(hex.slice(3, 5), 16), parseInt(hex.slice(5, 7), 16)];
+      var candidate = hex;
+
+      for (var step = 1; step <= 20; step++) {
+        var amount = step * 0.05;
+        candidate = '#' + rgb.map(function (c) {
+          var mixed = Math.round(c + (target - c) * amount);
+          return ('0' + mixed.toString(16)).slice(-2);
+        }).join('');
+
+        if (meetsRatio(candidate)) {
+          break;
+        }
+      }
+
+      return candidate;
     },
 
     /**
@@ -2069,7 +2367,7 @@
      */
     getMutedTextColor: function (color) {
       var readable = this.getReadableTextColor(color);
-      return readable === '#111827' ? '#6b7280' : '#cbd5e1';
+      return (readable === '#111827' || readable === '#000000') ? '#6b7280' : '#cbd5e1';
     },
 
     /**
