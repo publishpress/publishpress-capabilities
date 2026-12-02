@@ -1,5 +1,18 @@
 The format is based on [Keep a Changelog](http://keepachangelog.com/) and this project adheres to [Semantic Versioning](http://semver.org/).
 
+[2.55.1] - 2 December, 2026
+
+- Fixed : Redirect users to the first admin screen they can access when the Dashboard is restricted, #1966
+- Fixed : Let administrators test users with custom capabilities from PublishPress Statuses and Permissions, #1963
+- Fixed : Restore User Testing for Editors when the WordPress Link Manager is disabled, #1961
+- Fixed : Reorder Profile Features using the keyboard, #1853
+- Fixed : Improve screen reader labels, status announcements, and text contrast on feature restriction screens, #1854
+- Fixed : Improve keyboard access to controls on feature restriction screens, #1855
+- Fixed : Improve keyboard navigation, screen reader announcements, and contrast in Admin Notices, #1856
+- Fixed : Improve keyboard navigation, focus, and contrast on the Roles list and role editor, #1857
+- Fixed : Improve keyboard and screen reader access in the Capabilities editor, #1858
+- Fixed : Improve focus, field labels, error feedback, and tab accessibility in Admin Styles, #1859
+
 [2.55.0] - 30 November, 2026
 
 - Added : Delete automatic backups from the Backup screen, #1952
