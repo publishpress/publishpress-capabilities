@@ -219,6 +219,7 @@ class PP_Capabilities_Test_User
             if ($granted
                 && (!$is_role || $is_privileged)
                 && (!$tester_is_admin || $is_privileged)
+                && user_can($user, $capability)
                 && !current_user_can($capability)
             ) {
                 return false;
