@@ -13,8 +13,81 @@ function pp_capabilities_admin_menu_access($slug)
     $arguments['taxonomy'] = $taxnow ?: 'post_tag';
 
     if (pp_capabilities_admin_menu_matches_screen($slug, (string) $pagenow, (string) $plugin_page, $arguments)) {
+        // WordPress opens the Dashboard after login and User Testing, so send users to a screen they can use.
+        if ('index.php' === $pagenow && '' === (string) $plugin_page) {
+            add_action('load-index.php', 'pp_capabilities_admin_menu_dashboard_redirect');
+            return;
+        }
+
         pp_capabilities_admin_menu_access_denied();
     }
+}
+
+/**
+ * Redirect away from a restricted Dashboard to the first admin menu screen the user can open.
+ *
+ * Runs on load-index.php, after Admin Menus removed the restricted items.
+ */
+function pp_capabilities_admin_menu_dashboard_redirect()
+{
+    $target = pp_capabilities_admin_menu_first_screen_url();
+
+    if (!$target) {
+        pp_capabilities_admin_menu_access_denied();
+    }
+
+    wp_safe_redirect($target);
+    exit;
+}
+
+function pp_capabilities_admin_menu_first_screen_url()
+{
+    global $menu, $submenu;
+
+    foreach ((array) $menu as $item) {
+        if (empty($item[1]) || empty($item[2]) || !current_user_can($item[1])) {
+            continue;
+        }
+
+        if (!empty($item[4]) && false !== strpos($item[4], 'wp-menu-separator')) {
+            continue;
+        }
+
+        $parent = $item[2];
+        $slug = $parent;
+
+        if (!empty($submenu[$parent])) {
+            $first = null;
+            foreach ($submenu[$parent] as $subitem) {
+                if (!empty($subitem[1]) && !empty($subitem[2]) && current_user_can($subitem[1])) {
+                    $first = $subitem;
+                    break;
+                }
+            }
+
+            if (!$first) {
+                continue;
+            }
+
+            $slug = $first[2];
+        }
+
+        if ('index.php' === $parent || 'index.php' === $slug || preg_match('#^[a-z][a-z0-9+.-]*://#i', $slug)) {
+            continue;
+        }
+
+        if (false !== strpos($slug, '.php')) {
+            return admin_url($slug);
+        }
+
+        if ($slug !== $parent && false !== strpos($parent, '.php') && 0 !== strpos($parent, 'admin.php')) {
+            return add_query_arg('page', $slug, admin_url($parent));
+        }
+
+        return add_query_arg('page', $slug, admin_url('admin.php'));
+    }
+
+    return current_user_can('read') ? admin_url('profile.php') : '';
 }
 
 function pp_capabilities_admin_menu_matches_screen($slug, $script, $plugin_page, array $arguments)
@@ -126,7 +199,7 @@ function pp_capabilities_admin_menu_has_css_class($menu_item, $css_class)
 function ppc_add_menu_page( $page_title, $menu_title, $capability, $menu_slug, $callback = '', $icon_url = '', $position = null, $menu_data = [] ) {
 	global $menu, $admin_page_hooks, $_registered_pages, $_parent_pages;
 
-	$menu_slug = plugin_basename( $menu_slug );
+	$menu_slug = preg_match('~^https?://~i', $menu_slug) ? $menu_slug : plugin_basename( $menu_slug );
 
 	$admin_page_hooks[ $menu_slug ] = sanitize_title( $menu_title );
 
@@ -237,8 +310,8 @@ function ppc_add_submenu_page( $parent_slug, $page_title, $menu_title, $capabili
 	global $submenu, $menu, $_wp_real_parent_file, $_wp_submenu_nopriv,
 		$_registered_pages, $_parent_pages;
 
-	$menu_slug   = plugin_basename( $menu_slug );
-	$parent_slug = plugin_basename( $parent_slug );
+	$menu_slug = preg_match('~^https?://~i', $menu_slug) ? $menu_slug : plugin_basename( $menu_slug );
+	$parent_slug = preg_match('~^https?://~i', $parent_slug) ? $parent_slug : plugin_basename( $parent_slug );
 
 	if ( isset( $_wp_real_parent_file[ $parent_slug ] ) ) {
 		$parent_slug = $_wp_real_parent_file[ $parent_slug ];
@@ -334,6 +407,46 @@ function ppc_add_submenu_page( $parent_slug, $page_title, $menu_title, $capabili
 	$_parent_pages[ $menu_slug ] = $parent_slug;
 
 	return $hookname;
+}
+
+function pp_capabilities_custom_admin_menu_url_prefixes(): array
+{
+    $admin_url = admin_url('');
+    $admin_path = wp_parse_url($admin_url, PHP_URL_PATH);
+    $prefixes = ['/wp-admin/', 'wp-admin/'];
+
+    if (is_string($admin_path) && $admin_path !== '' && $admin_path !== '/') {
+        array_unshift($prefixes, $admin_url, $admin_path);
+    }
+
+    return array_unique($prefixes);
+}
+
+function pp_capabilities_normalize_custom_admin_menu_url(string $url): string
+{
+    foreach (pp_capabilities_custom_admin_menu_url_prefixes() as $prefix) {
+        if (strpos($url, $prefix) === 0 && strlen($url) > strlen($prefix)) {
+            return substr($url, strlen($prefix));
+        }
+    }
+
+    return $url;
+}
+
+function pp_capabilities_find_custom_admin_menu_key(string $url, array $items): ?string
+{
+    if (array_key_exists($url, $items)) {
+        return $url;
+    }
+
+    $normalized_url = pp_capabilities_normalize_custom_admin_menu_url($url);
+    foreach (array_keys($items) as $key) {
+        if (pp_capabilities_normalize_custom_admin_menu_url((string) $key) === $normalized_url) {
+            return (string) $key;
+        }
+    }
+
+    return null;
 }
 
 function pp_capabilities_admin_menu_path($menu_slug) {

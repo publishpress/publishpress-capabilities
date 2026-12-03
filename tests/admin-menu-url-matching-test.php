@@ -8,6 +8,10 @@ function is_multisite() { return false; }
 function esc_attr__($text, $domain) { return $text; }
 function esc_html($text) { return $text; }
 function wp_die($message, $title, $args) { throw new RuntimeException($message, $args['response']); }
+function add_action($hook, $callback) { $GLOBALS['test_actions'][$hook][] = $callback; }
+function current_user_can($capability) { return in_array($capability, ['read', 'edit_posts'], true); }
+function admin_url($path = '') { return 'https://example.test/wp-admin/' . $path; }
+function add_query_arg($key, $value, $url) { return $url . (false === strpos($url, '?') ? '?' : '&') . $key . '=' . $value; }
 
 require __DIR__ . '/../includes/features/admin-menus/admin-menus-functions.php';
 
@@ -32,6 +36,7 @@ $cases = [
     'distinct plugin screen on shared script' => ['tools.php', 'tools.php', 'demo-settings', '', '', 'page=demo-settings', false],
     'Customizer with return link' => ['customize.php?return=old', 'customize.php', '', '', '', 'return=new', true],
     'external URL' => ['https://example.com/tools.php', 'tools.php', '', '', '', '', false],
+    'restricted Dashboard redirects instead of refusing' => ['index.php', 'index.php', '', '', '', '', false],
 ];
 
 foreach ($cases as $name => [$slug, $pagenow, $plugin_page, $typenow, $taxnow, $query, $expected]) {
@@ -47,6 +52,47 @@ foreach ($cases as $name => [$slug, $pagenow, $plugin_page, $typenow, $taxnow, $
     }
     if ($blocked !== $expected) {
         throw new RuntimeException('Unexpected Admin Menus access decision: ' . $name);
+    }
+}
+
+if (empty($GLOBALS['test_actions']['load-index.php']) || $GLOBALS['test_actions']['load-index.php'] !== ['pp_capabilities_admin_menu_dashboard_redirect']) {
+    throw new RuntimeException('A restricted Dashboard should redirect on load-index.php.');
+}
+
+$redirect_cases = [
+    'first allowed top-level screen' => [
+        [['Dashboard', 'read', 'index.php'], ['', 'read', 'separator1', '', 'wp-menu-separator'], ['Posts', 'edit_posts', 'edit.php']],
+        ['edit.php' => [['All Posts', 'edit_posts', 'edit.php']]],
+        'https://example.test/wp-admin/edit.php',
+    ],
+    'skips screens the user cannot open' => [
+        [['Settings', 'manage_options', 'options-general.php'], ['Media', 'edit_posts', 'upload.php']],
+        [],
+        'https://example.test/wp-admin/upload.php',
+    ],
+    'plugin page under core parent' => [
+        [['Tools', 'edit_posts', 'tools.php']],
+        ['tools.php' => [['Demo', 'edit_posts', 'demo-tool']]],
+        'https://example.test/wp-admin/tools.php?page=demo-tool',
+    ],
+    'top-level plugin page' => [
+        [['Demo', 'edit_posts', 'demo-settings']],
+        [],
+        'https://example.test/wp-admin/admin.php?page=demo-settings',
+    ],
+    'falls back to Profile' => [
+        [['Dashboard', 'read', 'index.php']],
+        ['index.php' => [['Home', 'read', 'index.php']]],
+        'https://example.test/wp-admin/profile.php',
+    ],
+];
+
+foreach ($redirect_cases as $name => [$test_menu, $test_submenu, $expected]) {
+    $GLOBALS['menu'] = $test_menu;
+    $GLOBALS['submenu'] = $test_submenu;
+    $actual = pp_capabilities_admin_menu_first_screen_url();
+    if ($actual !== $expected) {
+        throw new RuntimeException('Unexpected Dashboard redirect for ' . $name . ': ' . $actual);
     }
 }
 

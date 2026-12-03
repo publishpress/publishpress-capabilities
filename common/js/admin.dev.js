@@ -277,9 +277,12 @@ jQuery(document).ready(function ($) {
       applyCapabilityState($(this), next_state);
     });
 
-    syncBulkCapabilityControls(table, next_state);
-    syncGlobalCapabilityControl();
-    $(document).trigger('pp-capabilities-state-updated');
+    // Defer: the browser restores the canceled checkbox's checked state after this handler.
+    setTimeout(function () {
+      syncBulkCapabilityControls(table, next_state);
+      syncGlobalCapabilityControl();
+      $(document).trigger('pp-capabilities-state-updated');
+    }, 0);
   });
 
   $('#ppc-global-capabilities-toggle').click(function (e) {
@@ -292,7 +295,10 @@ jQuery(document).ready(function ($) {
       ? 'unchecked'
       : (current_state === 'unchecked' ? 'negated' : 'checked');
 
-    applyGlobalCapabilityState(next_state);
+    // Defer: the browser restores the canceled checkbox's checked state after this handler.
+    setTimeout(function () {
+      applyGlobalCapabilityState(next_state);
+    }, 0);
   });
 
   $(document).on(
@@ -311,6 +317,12 @@ jQuery(document).ready(function ($) {
 
   syncGlobalCapabilityControl();
   refreshCapabilityAccessibility();
+
+  // Lets scripts outside this closure (e.g. the inline type-caps toggle) refresh accessible state.
+  $(document).on('pp-capabilities-refresh-accessibility', function () {
+    refreshCapabilityAccessibility();
+    syncGlobalCapabilityControl();
+  });
 
   $('table.cme-typecaps a.neg-type-caps').click(function (e) {
     $(this).closest('tr').find('td[class!="cap-neg"]').filter('td[class!="cap-unreg"]').each(function () {
@@ -339,8 +351,9 @@ jQuery(document).ready(function ($) {
     var chks = $(this).closest("table")
       .find("tr td" + class_sel + ":nth-child(" + (columnNo + 1) + ') input[type="checkbox"]:visible');
 
+    // applyCapabilityState also clears negation and refreshes each checkbox's accessible state.
     $(chks).each(function (i, e) {
-      $('input[name="' + $(this).attr('name') + '"]').prop('checked', check_val);
+      applyCapabilityState($(this), check_val ? 'checked' : 'unchecked');
     });
 
     $(this).prop('checked_all', check_val);
@@ -395,10 +408,22 @@ jQuery(document).ready(function ($) {
   // Reset text filters on load
   $('.ppc-filter-text').val('');
 
+  // The no-results live region stays in the DOM; only its text changes so it is announced.
+  function setFilterNoResults(region, show) {
+    region.each(function () {
+      var $region = $(this);
+      var message = show ? ($region.attr('data-message') || '') : '';
+
+      if ($region.text() !== message) {
+        $region.text(message);
+      }
+    });
+  }
+
   $('.ppc-filter-text-reset').click(function () {
     $(this).prev('.ppc-filter-text').val('');
     $(this).parent().siblings('table').find('tr').show(); // Show all the table rows
-    $(this).parent().siblings('.ppc-filter-no-results').hide(); // Hide "no results" message
+    setFilterNoResults($(this).parent().siblings('.ppc-filter-no-results'), false); // Clear "no results" message
   });
 
   $('.ppc-filter-text').keyup(function () {
@@ -412,10 +437,27 @@ jQuery(document).ready(function ($) {
     }
     // Show / Hide the no-results message
     if ($(this).parent().siblings('table').find('tr:visible').length === 0) {
-      $(this).parent().siblings('.ppc-filter-no-results').show(); // Show "no results" message
+      setFilterNoResults($(this).parent().siblings('.ppc-filter-no-results'), true); // Show "no results" message
     } else {
-      $(this).parent().siblings('.ppc-filter-no-results').hide(); // Hide "no results" message
+      setFilterNoResults($(this).parent().siblings('.ppc-filter-no-results'), false); // Clear "no results" message
     }
+  });
+
+  /**
+     * Tooltip Escape dismiss (WCAG 1.4.13): hide hovered/focused tooltips until pointer/focus leaves.
+     */
+  $(document).on('keydown', function (event) {
+    if (event.key !== 'Escape' && event.keyCode !== 27) {
+      return;
+    }
+
+    $('.ppc-tool-tip').filter(function () {
+      return this.matches(':hover') || this.contains(document.activeElement);
+    }).addClass('is-dismissed');
+  });
+
+  $(document).on('mouseleave focusout', '.ppc-tool-tip', function () {
+    $(this).removeClass('is-dismissed');
   });
 
   /**
@@ -436,8 +478,10 @@ jQuery(document).ready(function ($) {
 
     //remove active class from all tabs
     $('.ppc-roles-tab li').removeClass('active');
+    $('.ppc-roles-tab li a[role="tab"]').attr('aria-selected', 'false');
     //add active class to current tab
     $(this).addClass('active');
+    $(this).find('a[role="tab"]').attr('aria-selected', 'true');
 
     //hide all tabs contents
     $('.pp-roles-tab-tr').hide();
@@ -455,8 +499,10 @@ jQuery(document).ready(function ($) {
 
     //remove active class from all tabs
     $('.ppc-redirects-tab li').removeClass('active');
+    $('.ppc-redirects-tab li a').attr('aria-current', 'false');
     //add active class to current tab
     $(this).addClass('active');
+    $(this).find('a').attr('aria-current', 'true');
 
     //hide all tabs contents
     $('.pp-redirects-tab-tr').hide();
@@ -549,7 +595,7 @@ jQuery(document).ready(function ($) {
 
     $('.roles-capabilities-load-more').hide();
 
-    $('.roles-capabilities-load-less').show();
+    $('.roles-capabilities-load-less').show().trigger('focus');
 
     $('ul.pp-roles-capabilities li').show();
   });
@@ -702,7 +748,13 @@ jQuery(document).ready(function ($) {
     }
 
     var row_state = checked_fields ? 'checked' : (unchecked_fields ? 'unchecked' : 'negated');
-    clicked_box.attr('aria-checked', row_state === 'negated' ? 'mixed' : (row_state === 'checked' ? 'true' : 'false'));
+    // Native checkbox: reflect the row state via checked/indeterminate. Deferred because
+    // the browser restores the canceled checkbox's checked state after this handler.
+    setTimeout(function () {
+      clicked_box
+        .prop('checked', row_state === 'checked')
+        .prop('indeterminate', row_state === 'negated');
+    }, 0);
     refreshCapabilityAccessibility();
 
     clicked_box.addClass('interacted');
@@ -782,18 +834,60 @@ jQuery(document).ready(function ($) {
     /**
      * Make profile features sortable
      */
+    function ppcUpdateProfileFeaturesOrder() {
+      var fields_order = [];
+      $('.pp-capability-menus-wrapper.profile-features table.pp-capability-menus-select tbody tr.ppc-sortable-row').each(function () {
+        var element_key = $(this).attr('data-element_key');
+        if (element_key) {
+          fields_order.push(element_key);
+        }
+      });
+      $('.capsman_profile_features_elements_order').val(fields_order.join(","));
+    }
+
     $(".pp-capability-menus-wrapper.profile-features table.pp-capability-menus-select tbody").sortable({
       axis: "y",
       update: function (e, ui) {
-        var fields_order = [];
-        $('.pp-capability-menus-wrapper.profile-features table.pp-capability-menus-select tbody tr.ppc-sortable-row').each(function () {
-          var element_key = $(this).attr('data-element_key');
-          if (element_key) {
-            fields_order.push(element_key);
-          }
-        });
-        $('.capsman_profile_features_elements_order').val(fields_order.join(","));
+        ppcUpdateProfileFeaturesOrder();
       }
+    });
+
+    /**
+     * Keyboard alternative to dragging: move row up / down buttons
+     */
+    $(document).on('click', '.pp-capability-menus-wrapper.profile-features .ppc-move-row', function (e) {
+      e.preventDefault();
+      var button = $(this);
+      var row = button.closest('tr.ppc-sortable-row');
+      var direction = button.attr('data-direction');
+      var target = direction === 'up' ? row.prevAll('tr.ppc-sortable-row').first() : row.nextAll('tr.ppc-sortable-row').first();
+
+      if (!target.length) {
+        return;
+      }
+
+      if (direction === 'up') {
+        row.insertBefore(target);
+      } else {
+        row.insertAfter(target);
+      }
+
+      ppcUpdateProfileFeaturesOrder();
+
+      // Moving the row detaches the focused button, so restore focus.
+      button.trigger('focus');
+
+      var rows = row.parent().children('tr.ppc-sortable-row');
+      var item_label = row.find('td.ppc-menu-item label').text().trim();
+      $('.ppc-profile-features-reorder-status').text(
+        wp.i18n.sprintf(
+          /* translators: 1: item name, 2: new position, 3: total number of items */
+          __('%1$s moved to position %2$d of %3$d', 'capability-manager-enhanced'),
+          item_label,
+          rows.index(row) + 1,
+          rows.length
+        )
+      );
     });
   }
 
@@ -818,8 +912,7 @@ jQuery(document).ready(function ($) {
   // -------------------------------------------------------------
   //   Custom styles new entry
   // -------------------------------------------------------------
-  $(document).on("click", ".ppc-button-group label", function () {
-    var current_button = $(this);
+  function ppcSelectButtonGroupLabel(current_button) {
     var target_value = current_button.find('input').val();
     var button_group = current_button.closest('.ppc-button-group');
     var hide_selector = button_group.attr('data-hide-selector');
@@ -834,6 +927,18 @@ jQuery(document).ready(function ($) {
     current_button.addClass('selected');
     if (target_value === '.frontend-element-styles') {
       $(".ppc-code-editor-refresh-editor").trigger("click");
+    }
+  }
+
+  $(document).on("click", ".ppc-button-group label", function () {
+    ppcSelectButtonGroupLabel($(this));
+  });
+
+  // Keyboard selection (arrow keys) changes the radio without a label click
+  $(document).on("change", ".ppc-button-group input[type='radio']", function () {
+    var current_button = $(this).closest('label');
+    if ($(this).is(':checked') && !current_button.hasClass('selected')) {
+      ppcSelectButtonGroupLabel(current_button);
     }
   });
 
@@ -860,7 +965,6 @@ jQuery(document).ready(function ($) {
 
     if (custom_label == '' || (custom_element_selector == '' && custom_element_styles == '' && custom_element_bodyclass == '')) {
       button.closest('tr').find('.ppc-post-features-note').html('<div class="ppc-feature-submit-form-error updated notice error"><p>' + button.attr('data-required') + '</p></div>');
-      $(".ppc-feature-submit-form-error").delay(2000).fadeOut('slow');
       return;
     }
 
@@ -884,7 +988,6 @@ jQuery(document).ready(function ($) {
 
       if (response.status == 'error') {
         button.closest('tr').find('.ppc-post-features-note').html('<div class="ppc-feature-submit-form-error updated notice error"><p>' + response.message + '</p></div>');
-        $(".ppc-feature-submit-form-error").delay(2000).fadeOut('slow');
       } else {
         var parent_table = $('table.frontendelements-table');
 
@@ -936,6 +1039,7 @@ jQuery(document).ready(function ($) {
       var item_id = item.attr('data-id');
       var security = item.attr('data-delete-nonce');
       var item_section = item.attr('data-section');
+      var item_label = item.closest('.ppc-menu-row').find('.edit-custom-item').attr('data-label') || '';
 
       item.closest('.ppc-menu-row').fadeOut(300);
 
@@ -951,6 +1055,10 @@ jQuery(document).ready(function ($) {
           alert(response.message);
         } else {
           item.closest('.ppc-menu-row').remove();
+          var delete_note = $('.ppc-post-features-note');
+          if (delete_note.length && delete_note.attr('data-deleted')) {
+            delete_note.html($('<div class="updated notice notice-success"></div>').append($('<p></p>').text(delete_note.attr('data-deleted').replace('%s', item_label))));
+          }
           if ($('table.' + item_section + '-table table.custom-items-table tr.custom-item-row').length > 1) {
             $('table.' + item_section + '-table .custom-item-toggle-row').removeClass('hidden-element');
           } else {
@@ -968,7 +1076,9 @@ jQuery(document).ready(function ($) {
   // -------------------------------------------------------------
   $(document).on("click", ".view-custom-item", function (event) {
     event.preventDefault();
-    $(this).closest('.custom-item-row').find('.custom-item-output').toggleClass('show');
+    var item_output = $(this).closest('.custom-item-row').find('.custom-item-output');
+    item_output.toggleClass('show');
+    $(this).attr('aria-expanded', item_output.hasClass('show') ? 'true' : 'false');
   });
 
   // -------------------------------------------------------------
@@ -1277,7 +1387,8 @@ jQuery(document).ready(function ($) {
       }
 
       var instances = $(".ppc-floating-status").length;
-      $("#wpbody-content").after('<span class="ppc-floating-status ppc-floating-status--' + type + " " + uniqueClass + '">' + message + "</span>");
+      var role = type === "error" ? "alert" : "status";
+      $("#wpbody-content").after('<span role="' + role + '" class="ppc-floating-status ppc-floating-status--' + type + " " + uniqueClass + '">' + message + "</span>");
       $("." + uniqueClass)
         .css("bottom", instances * 45)
         .fadeIn(1e3)
