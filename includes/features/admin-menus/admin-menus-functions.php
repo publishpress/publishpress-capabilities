@@ -199,7 +199,7 @@ function pp_capabilities_admin_menu_has_css_class($menu_item, $css_class)
 function ppc_add_menu_page( $page_title, $menu_title, $capability, $menu_slug, $callback = '', $icon_url = '', $position = null, $menu_data = [] ) {
 	global $menu, $admin_page_hooks, $_registered_pages, $_parent_pages;
 
-	$menu_slug = plugin_basename( $menu_slug );
+	$menu_slug = preg_match('~^https?://~i', $menu_slug) ? $menu_slug : plugin_basename( $menu_slug );
 
 	$admin_page_hooks[ $menu_slug ] = sanitize_title( $menu_title );
 
@@ -310,8 +310,8 @@ function ppc_add_submenu_page( $parent_slug, $page_title, $menu_title, $capabili
 	global $submenu, $menu, $_wp_real_parent_file, $_wp_submenu_nopriv,
 		$_registered_pages, $_parent_pages;
 
-	$menu_slug   = plugin_basename( $menu_slug );
-	$parent_slug = plugin_basename( $parent_slug );
+	$menu_slug = preg_match('~^https?://~i', $menu_slug) ? $menu_slug : plugin_basename( $menu_slug );
+	$parent_slug = preg_match('~^https?://~i', $parent_slug) ? $parent_slug : plugin_basename( $parent_slug );
 
 	if ( isset( $_wp_real_parent_file[ $parent_slug ] ) ) {
 		$parent_slug = $_wp_real_parent_file[ $parent_slug ];
@@ -407,6 +407,46 @@ function ppc_add_submenu_page( $parent_slug, $page_title, $menu_title, $capabili
 	$_parent_pages[ $menu_slug ] = $parent_slug;
 
 	return $hookname;
+}
+
+function pp_capabilities_custom_admin_menu_url_prefixes(): array
+{
+    $admin_url = admin_url('');
+    $admin_path = wp_parse_url($admin_url, PHP_URL_PATH);
+    $prefixes = ['/wp-admin/', 'wp-admin/'];
+
+    if (is_string($admin_path) && $admin_path !== '' && $admin_path !== '/') {
+        array_unshift($prefixes, $admin_url, $admin_path);
+    }
+
+    return array_unique($prefixes);
+}
+
+function pp_capabilities_normalize_custom_admin_menu_url(string $url): string
+{
+    foreach (pp_capabilities_custom_admin_menu_url_prefixes() as $prefix) {
+        if (strpos($url, $prefix) === 0 && strlen($url) > strlen($prefix)) {
+            return substr($url, strlen($prefix));
+        }
+    }
+
+    return $url;
+}
+
+function pp_capabilities_find_custom_admin_menu_key(string $url, array $items): ?string
+{
+    if (array_key_exists($url, $items)) {
+        return $url;
+    }
+
+    $normalized_url = pp_capabilities_normalize_custom_admin_menu_url($url);
+    foreach (array_keys($items) as $key) {
+        if (pp_capabilities_normalize_custom_admin_menu_url((string) $key) === $normalized_url) {
+            return (string) $key;
+        }
+    }
+
+    return null;
 }
 
 function pp_capabilities_admin_menu_path($menu_slug) {
