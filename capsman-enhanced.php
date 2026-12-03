@@ -47,6 +47,7 @@ if (is_readable($bundledTranslationsInclude)) {
 }
 
 require_once __DIR__ . '/includes/language-packs.php';
+require_once __DIR__ . '/includes/hub-usage.php';
 add_action('plugins_loaded', 'pp_capabilities_init_translations');
 
 $instanceProtectionIncPath = PP_CAPABILITIES_LIB_VENDOR_PATH . '/publishpress/instance-protection/include.php';

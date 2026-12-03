@@ -2,6 +2,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 [2.55.1] - 3 December, 2026
 
+- Added local counts for roles, restrictions, custom admin menus, and custom rules to the PublishPress Hub Usage screen
 - Fixed : Redirect users to the first admin screen they can access when the Dashboard is restricted, #1966
 - Fixed : Let administrators test users with custom capabilities from PublishPress Statuses and Permissions, #1963
 - Fixed : Restore User Testing for Editors when the WordPress Link Manager is disabled, #1961
