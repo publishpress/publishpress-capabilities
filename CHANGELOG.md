@@ -1,6 +1,6 @@
 The format is based on [Keep a Changelog](http://keepachangelog.com/) and this project adheres to [Semantic Versioning](http://semver.org/).
 
-[2.55.1] - 2 December, 2026
+[2.55.1] - 3 December, 2026
 
 - Fixed : Redirect users to the first admin screen they can access when the Dashboard is restricted, #1966
 - Fixed : Let administrators test users with custom capabilities from PublishPress Statuses and Permissions, #1963
@@ -12,6 +12,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - Fixed : Improve keyboard navigation, focus, and contrast on the Roles list and role editor, #1857
 - Fixed : Improve keyboard and screen reader access in the Capabilities editor, #1858
 - Fixed : Improve focus, field labels, error feedback, and tab accessibility in Admin Styles, #1859
+- Fixed : Prevent broken and duplicate custom Admin Menus links and allow deletion of previously saved links, #1970
 
 [2.55.0] - 30 November, 2026
 
