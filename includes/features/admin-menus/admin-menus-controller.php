@@ -226,6 +226,7 @@ class AdminMenusController
             'searchIcons' => __('Search icons...', 'capability-manager-enhanced'),
             'iconUpdated' => __('Menu icon updated', 'capability-manager-enhanced'),
             'iconUpdateError' => __('Error updating menu icon', 'capability-manager-enhanced'),
+            'adminUrlPrefixes' => array_values(pp_capabilities_custom_admin_menu_url_prefixes()),
             'duplicateMenuError' => __('Duplicate menu with this Menu URL already exists', 'capability-manager-enhanced'),
             'duplicateSubMenuError' => __('Duplicate submenu with the menu url already exist', 'capability-manager-enhanced'),
             'dashicons' => $dashicons,

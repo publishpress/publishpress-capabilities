@@ -620,14 +620,10 @@ class Admin_Menus_Filters
 
             $custom_admin_menus = (array) get_option('ppc_admin_menus_custom_menus', []);
 
-            if ($menu_type == 'menu') {
-                if (array_key_exists($menu_slug, $custom_admin_menus['menus'])) {
-                    unset($custom_admin_menus['menus'][$menu_slug]);
-                }
-            } else {
-                if (array_key_exists($menu_slug, $custom_admin_menus['submenus'])) {
-                    unset($custom_admin_menus['submenus'][$menu_slug]);
-                }
+            $group = $menu_type === 'menu' ? 'menus' : 'submenus';
+            $key = pp_capabilities_find_custom_admin_menu_key($menu_slug, (array) ($custom_admin_menus[$group] ?? []));
+            if ($key !== null) {
+                unset($custom_admin_menus[$group][$key]);
             }
 
             // update new menu
@@ -809,7 +805,7 @@ class Admin_Menus_Filters
                     $menu_data['menu_data'][0],
                     $menu_data['menu_data'][0],
                     $menu_data['menu_data'][1],
-                    $menu_data['menu_data'][2],
+                    pp_capabilities_normalize_custom_admin_menu_url($menu_data['menu_data'][2]),
                     '',
                     $menu_icon,
                     $menu_position,
@@ -822,11 +818,11 @@ class Admin_Menus_Filters
             foreach ($custom_menus['submenus'] as $submenu_id => $submenu_data) {
                 $submenu_position = !empty($submenu_data['menu_position']) ? $submenu_data['menu_position'] : 0;
                 ppc_add_submenu_page(
-                    $submenu_data['menu_parent'],
+                    pp_capabilities_normalize_custom_admin_menu_url($submenu_data['menu_parent']),
                     $submenu_data['menu_data'][0],
                     $submenu_data['menu_data'][0],
                     $submenu_data['menu_data'][1],
-                    $submenu_id,
+                    pp_capabilities_normalize_custom_admin_menu_url((string) $submenu_id),
                     '',
                     $submenu_position,
                     $submenu_data
