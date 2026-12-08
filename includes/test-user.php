@@ -209,10 +209,17 @@ class PP_Capabilities_Test_User
             return true;
         }
 
+        // An administrator can already grant any ordinary capability, so only privileged capabilities block them.
+        $current_user = wp_get_current_user();
+        $tester_is_admin = !empty($current_user->roles) && in_array('administrator', (array) $current_user->roles, true);
+
         foreach ($user->allcaps as $capability => $granted) {
             $is_role = in_array($capability, $user->roles, true);
+            $is_privileged = 'administrator' === $capability || strpos($capability, 'manage_capabilities') === 0;
             if ($granted
-                && (!$is_role || 'administrator' === $capability || strpos($capability, 'manage_capabilities') === 0)
+                && (!$is_role || $is_privileged)
+                && (!$tester_is_admin || $is_privileged)
+                && user_can($user, $capability)
                 && !current_user_can($capability)
             ) {
                 return false;

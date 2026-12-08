@@ -206,7 +206,7 @@ $admin_child_menu_option = array_map(
                                                                         <div class="ppc-tool-tip">
                                                                             <span class="dashicons dashicons-editor-help"></span>
                                                                             <div class="tool-tip-text">
-                                                                                <p><?php printf(__( 'Enter an internal link such as %1s or an external link such as %2s. Any link can only be used once for a Menu URL.', 'capability-manager-enhanced' ), '<strong>/wp-admin/edit.php</strong>', '<strong>https://wordpress.org</strong>' ); ?></p>
+                                                                                <p><?php printf(__( 'Enter an internal link such as %1s or an external link such as %2s. Any link can only be used once for a Menu URL.', 'capability-manager-enhanced' ), '<strong>edit.php</strong>', '<strong>https://wordpress.org</strong>' ); ?></p>
                                                                                 <i></i>
                                                                             </div>
                                                                         </div>
@@ -445,7 +445,7 @@ $admin_child_menu_option = array_map(
                                                             $item_menu_slug = $item[2];
                                                             $menu_position = isset($grouped_menu[$item[2]]['position']) ? $grouped_menu[$item[2]]['position'] : '';
 
-                                                            $custom_menu = array_key_exists($item[2], $all_custom_menus);
+                                                            $custom_menu = pp_capabilities_find_custom_admin_menu_key($item[2], $all_custom_menus) !== null;
                                                             ?>
 
                                                             <tr class="ppc-menu-row parent-menu <?php echo esc_attr($additional_class);?>" data-main-slug="<?php echo esc_attr($item_menu_slug);?>" data-position="<?php echo esc_attr($menu_position);?>">
@@ -576,7 +576,7 @@ $admin_child_menu_option = array_map(
 
                                                                 $menu_position = isset($grouped_submenu[$item[2]][$subitem[2]]['position']) ? $grouped_submenu[$item[2]][$subitem[2]]['position'] : '';
 
-                                                                $custom_menu = array_key_exists($subitem[2], $all_custom_submenus);
+                                                                $custom_menu = pp_capabilities_find_custom_admin_menu_key($subitem[2], $all_custom_submenus) !== null;
 
                                                                 $editable_menu = true;
 
