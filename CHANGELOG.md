@@ -1,6 +1,6 @@
 The format is based on [Keep a Changelog](http://keepachangelog.com/) and this project adheres to [Semantic Versioning](http://semver.org/).
 
-[2.55.1] - 3 December, 2026
+[2.55.1] - 8 December, 2026
 
 - Added local counts for roles, restrictions, custom admin menus, and custom rules to the PublishPress Hub Usage screen
 - Fixed : Redirect users to the first admin screen they can access when the Dashboard is restricted, #1966
