@@ -2,6 +2,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 [2.55.2] - 14 December, 2026
 
+- Fixed : Hide the Template and Permalink controls when they are restricted in the WordPress 7.2 editor, #1980
 - Fixed : Save custom admin menu names and icons along with the menu order when applying changes to all roles, #1892
 - Removed : Unregister reset-roles ability, #1977
 - Updated : Use the shared PublishPress license screen in Capabilities Pro
