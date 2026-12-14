@@ -2,8 +2,8 @@
 # This file is distributed under the GPLv3.
 msgid ""
 msgstr ""
-"Project-Id-Version: PublishPress Capabilities 2.40.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/project\n"
+"Project-Id-Version: PublishPress Capabilities 2.55.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/PublishPress-Capabilities\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Russian "
 "<https://weblate.publishpress.com/projects/publishpress-capabilities/"
@@ -12,14 +12,14 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2026-11-27T08:35:46+00:00\n"
-"PO-Revision-Date: 2026-11-27 13:53+0000\n"
+"PO-Revision-Date: 2026-12-14 09:28+0000\n"
 "X-Generator: Weblate 2026.6.1\n"
 "X-Domain: capability-manager-enhanced\n"
-"Plural-Forms: nplurals=3; plural=(n % 10 == 1 && n % 100 != 11 ? 0 : n % 10 "
-">= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20) ? 1 : 2);\n"
-"Language: ru-RU\n"
+"Language: ru_RU\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 1 && n % 100 != 11 ? 0 : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20) ? 1 : 2);\n"
 
 #: capsman-enhanced.php:3
+#: includes/hub-usage.php:18
 #. Plugin Name of the plugin
 msgid "PublishPress Capabilities"
 msgstr "Возможности PublishPress"
@@ -52,7 +52,7 @@ msgstr "PublishPress"
 msgid "https://publishpress.com/"
 msgstr "https://publishpress.com/"
 
-#: capsman-enhanced.php:115
+#: capsman-enhanced.php:87
 #, php-format
 msgid ""
 "%1s Error: %2s  PublishPress Capabilities cannot function because another "
@@ -61,7 +61,7 @@ msgstr ""
 "%1s Ошибка: %2s Функции PublishPress не могут работать, потому что другая "
 "копия плагина активна."
 
-#: capsman-enhanced.php:144
+#: capsman-enhanced.php:116
 msgid "This plugin can be deleted."
 msgstr "Этот плагин можно удалить."
 
@@ -89,7 +89,7 @@ msgstr ""
 #: includes-core/frontend-features-promo.php:32
 #: includes/admin-load.php:1843
 #: includes/features/admin-menus/admin-menus.php:155
-#: includes/features/admin-styles/admin-styles-ui.php:354
+#: includes/features/admin-styles/admin-styles-ui.php:364
 msgid "Upgrade to Pro"
 msgstr "Обновить до Pro"
 
@@ -111,7 +111,7 @@ msgid "Block by URL"
 msgstr "Блокировать по URL"
 
 #: includes-core/CoreAdmin.php:128
-#: includes/features/frontend-features/frontend-features-ui.php:240
+#: includes/features/frontend-features/frontend-features-ui.php:242
 msgid "Pages"
 msgstr "Страницы"
 
@@ -194,6 +194,7 @@ msgstr ""
 "записи и страницы. Эта функция доступна в PublishPress Capabilities Pro."
 
 #: includes-core/frontend-features-promo.php:39
+#: includes/features/editor-features.php:154
 msgid "Post types"
 msgstr "Типы постов"
 
@@ -233,7 +234,7 @@ msgstr "Совпадений не найдено"
 #: includes/functions-admin.php:427
 #: includes/functions-admin.php:519
 #: includes/manager.php:446
-#: includes/roles/class/class-pp-roles-admin.php:667
+#: includes/roles/class/class-pp-roles-admin.php:671
 #: includes/settings-ui.php:35
 msgid "Capabilities"
 msgstr "Возможности"
@@ -260,18 +261,18 @@ msgstr ""
 "всех сетевых сайтов."
 
 #: includes/admin-load.php:698
-#: common/js/admin.dev.js:1276
+#: common/js/admin.dev.js:1386
 #: includes/features/admin-menus/assets/js/admin-menus.js:723
 msgid "Changes saved!"
 msgstr "Изменения сохранены!"
 
 #: includes/admin-load.php:709
-#: includes/admin-notices/admin-notices.php:265
+#: includes/admin-notices/admin-notices.php:274
 #: includes/features/admin-menus/admin-menus-filters.php:528
 #: includes/features/admin-menus/admin-menus-filters.php:559
 #: includes/features/admin-menus/admin-menus-filters.php:609
-#: includes/features/admin-menus/admin-menus-filters.php:650
-#: includes/features/admin-menus/admin-menus-filters.php:704
+#: includes/features/admin-menus/admin-menus-filters.php:646
+#: includes/features/admin-menus/admin-menus-filters.php:700
 #: includes/features/frontend-features/frontend-features-action.php:41
 #: includes/features/frontend-features/frontend-features-action.php:110
 #: includes/features/restrict-profile-features.php:29
@@ -282,8 +283,8 @@ msgstr "Произошла ошибка!"
 #: includes/features/admin-menus/admin-menus-filters.php:533
 #: includes/features/admin-menus/admin-menus-filters.php:564
 #: includes/features/admin-menus/admin-menus-filters.php:614
-#: includes/features/admin-menus/admin-menus-filters.php:655
-#: includes/features/admin-menus/admin-menus-filters.php:709
+#: includes/features/admin-menus/admin-menus-filters.php:651
+#: includes/features/admin-menus/admin-menus-filters.php:705
 msgid "Security check failed"
 msgstr "Проверка безопасности не удалась"
 
@@ -291,8 +292,8 @@ msgstr "Проверка безопасности не удалась"
 #: includes/features/admin-menus/admin-menus-filters.php:535
 #: includes/features/admin-menus/admin-menus-filters.php:566
 #: includes/features/admin-menus/admin-menus-filters.php:616
-#: includes/features/admin-menus/admin-menus-filters.php:657
-#: includes/features/admin-menus/admin-menus-filters.php:711
+#: includes/features/admin-menus/admin-menus-filters.php:653
+#: includes/features/admin-menus/admin-menus-filters.php:707
 msgid "Permission denied"
 msgstr "Доступ запрещен"
 
@@ -447,9 +448,10 @@ msgid "Current Role"
 msgstr "Текущая роль"
 
 #: includes/admin-notices/admin-notices-settings.php:33
-#: includes/admin-notices/admin-notices.php:212
-#: includes/admin-notices/admin-notices.php:250
-#: includes/admin-notices/admin-notices.php:253
+#: includes/admin-notices/admin-notices.php:220
+#: includes/admin-notices/admin-notices.php:240
+#: includes/admin-notices/admin-notices.php:258
+#: includes/admin-notices/admin-notices.php:261
 #: includes/functions-admin.php:242
 #: includes/functions-admin.php:478
 #: includes/functions-admin.php:547
@@ -481,20 +483,20 @@ msgid "Switch Role"
 msgstr "Переключить роль"
 
 #: includes/admin-notices/admin-notices-settings.php:61
-#: includes/admin-notices/admin-notices-settings.php:153
+#: includes/admin-notices/admin-notices-settings.php:159
 #: includes/features/admin-styles/admin-styles-ui.php:181
-#: includes/features/admin-styles/admin-styles-ui.php:843
+#: includes/features/admin-styles/admin-styles-ui.php:861
 #: includes/redirects/redirects.php:117
 #: includes/redirects/redirects.php:325
 msgid "Save for all Roles"
 msgstr "Сохранить для всех Ролей"
 
 #: includes/admin-notices/admin-notices-settings.php:65
-#: includes/admin-notices/admin-notices-settings.php:157
+#: includes/admin-notices/admin-notices-settings.php:163
 #: includes/features/admin-menus/admin-menus.php:133
 #: includes/features/admin-menus/admin-menus.php:733
 #: includes/features/admin-styles/admin-styles-ui.php:185
-#: includes/features/admin-styles/admin-styles-ui.php:847
+#: includes/features/admin-styles/admin-styles-ui.php:865
 #: includes/features/admin-styles/admin-styles.php:1204
 #, php-format
 msgid "Save for %s"
@@ -510,10 +512,11 @@ msgid "Enable %1$s access to the Admin Notices area."
 msgstr "Включить доступ к области Административных уведомлений для %1$s."
 
 #: includes/admin-notices/admin-notices-settings.php:97
+#: includes/admin-notices/admin-notices-settings.php:100
 msgid "Notifications to remove from WordPress admin pages"
 msgstr "Уведомления для удаления со страниц администратора WordPress"
 
-#: includes/admin-notices/admin-notices-settings.php:114
+#: includes/admin-notices/admin-notices-settings.php:117
 #, php-format
 msgid ""
 "Select the notification types that should be hidden when a user in the %1$s "
@@ -522,16 +525,17 @@ msgstr ""
 "Выберите типы уведомлений, которые должны быть скрыты, когда пользователь с "
 "ролью %1$s просматривает экраны администратора WordPress."
 
-#: includes/admin-notices/admin-notices-settings.php:114
-#: includes/admin-notices/admin-notices-settings.php:137
+#: includes/admin-notices/admin-notices-settings.php:117
+#: includes/admin-notices/admin-notices-settings.php:143
 msgid "Click here for more on notice types."
 msgstr "Нажмите здесь для получения дополнительной информации о типах уведомлений."
 
-#: includes/admin-notices/admin-notices-settings.php:120
+#: includes/admin-notices/admin-notices-settings.php:123
+#: includes/admin-notices/admin-notices-settings.php:126
 msgid "Notifications to display in the Admin Notices area."
 msgstr "Уведомления для отображения в области уведомлений администратора."
 
-#: includes/admin-notices/admin-notices-settings.php:137
+#: includes/admin-notices/admin-notices-settings.php:143
 msgid ""
 "Select the notification types that should be displayed in the Admin Notices "
 "area after been removed from the WordPress admin screens."
@@ -540,7 +544,7 @@ msgstr ""
 "уведомлений администратора после их удаления с экранов администратора "
 "WordPress."
 
-#: includes/admin-notices/admin-notices-settings.php:171
+#: includes/admin-notices/admin-notices-settings.php:177
 msgid ""
 "Admin Notices allows you to clean up the WordPress admin area by organizing "
 "extra messages and advertisements into one place."
@@ -548,39 +552,39 @@ msgstr ""
 "Административные уведомления позволяют очистить область администратора "
 "WordPress, организовав дополнительные сообщения и рекламу в одном месте."
 
-#: includes/admin-notices/admin-notices-settings.php:173
-#: includes/features/admin-styles/admin-styles-ui.php:863
+#: includes/admin-notices/admin-notices-settings.php:179
+#: includes/features/admin-styles/admin-styles-ui.php:881
 msgid "Features include:"
 msgstr "Возможности включают:"
 
-#: includes/admin-notices/admin-notices-settings.php:175
+#: includes/admin-notices/admin-notices-settings.php:181
 msgid "Move selected notice types out of admin pages"
 msgstr "Переместить выбранные типы уведомлений из административных страниц"
 
-#: includes/admin-notices/admin-notices-settings.php:176
+#: includes/admin-notices/admin-notices-settings.php:182
 msgid "Show selected notices in a dedicated Admin Notices panel"
 msgstr ""
 "Показать выбранные уведомления в специальной панели Административных "
 "уведомлений"
 
-#: includes/admin-notices/admin-notices-settings.php:177
+#: includes/admin-notices/admin-notices-settings.php:183
 msgid "Configure notice visibility by user role"
 msgstr "Настроить видимость уведомлений по ролям пользователей"
 
-#: includes/admin-notices/admin-notices-settings.php:179
-#: includes/admin.php:2073
-#: includes/features/admin-features.php:353
+#: includes/admin-notices/admin-notices-settings.php:185
+#: includes/admin.php:2091
+#: includes/features/admin-features.php:368
 #: includes/features/admin-menus/admin-menus.php:755
-#: includes/features/admin-styles/admin-styles-ui.php:870
-#: includes/features/editor-features.php:248
+#: includes/features/admin-styles/admin-styles-ui.php:888
+#: includes/features/editor-features.php:257
 #: includes/features/frontend-features/frontend-features.php:257
-#: includes/features/nav-menus.php:309
-#: includes/features/profile-features.php:261
+#: includes/features/nav-menus.php:321
+#: includes/features/profile-features.php:284
 #: includes/redirects/redirects.php:340
 msgid "View Documentation"
 msgstr "Просмотреть документацию"
 
-#: includes/admin-notices/admin-notices-settings.php:180
+#: includes/admin-notices/admin-notices-settings.php:186
 msgid "How to use Admin Notices"
 msgstr "Как использовать Административные уведомления"
 
@@ -612,39 +616,55 @@ msgstr ""
 "Это уведомление будет перемещено на вкладку \"Приглушенные уведомления\" и "
 "вы не получите уведомление, если оно появится снова."
 
-#: includes/admin-notices/admin-notices.php:237
+#: includes/admin-notices/admin-notices.php:87
+msgid "Help"
+msgstr "Справка"
+
+#: includes/admin-notices/admin-notices.php:92
+msgid "Notice will be displayed on admin pages."
+msgstr "Уведомление будет отображаться на страницах admin."
+
+#: includes/admin-notices/admin-notices.php:93
+msgid "Notice moved to Silenced Notices."
+msgstr "Уведомление перемещено в заглушённые уведомления."
+
+#: includes/admin-notices/admin-notices.php:94
+msgid "Notice moved to Hidden Notices."
+msgstr "Уведомление перемещено в скрытые уведомления."
+
+#: includes/admin-notices/admin-notices.php:245
 msgid "Hidden Notices"
 msgstr "Скрытые уведомления"
 
-#: includes/admin-notices/admin-notices.php:241
+#: includes/admin-notices/admin-notices.php:249
 msgid "Silenced Notices"
 msgstr "Скрытые уведомления"
 
-#: includes/admin-notices/admin-notices.php:251
+#: includes/admin-notices/admin-notices.php:259
 msgid "There are currently no admin notices."
 msgstr "В данный момент нет уведомлений администратора."
 
-#: includes/admin-notices/admin-notices.php:251
+#: includes/admin-notices/admin-notices.php:259
 msgid "Edit the settings."
 msgstr "Изменить настройки."
 
-#: includes/admin-notices/admin-notices.php:274
+#: includes/admin-notices/admin-notices.php:283
 #: includes/manager.php:914
 #: includes/manager.php:938
 msgid "You do not have permission to manage admin notices."
 msgstr "У вас нет разрешения для управления уведомлениями админа."
 
-#: includes/admin-notices/admin-notices.php:276
+#: includes/admin-notices/admin-notices.php:285
 #: includes/features/frontend-features/frontend-features-action.php:56
 #: includes/features/frontend-features/frontend-features-action.php:119
 msgid "Invalid action. Reload this page and try again."
 msgstr "Недействительное действие. Перезагрузите эту страницу и попробуйте снова."
 
-#: includes/admin-notices/admin-notices.php:278
+#: includes/admin-notices/admin-notices.php:287
 msgid "Invalid form."
 msgstr "Недействительная форма."
 
-#: includes/admin-notices/admin-notices.php:302
+#: includes/admin-notices/admin-notices.php:311
 msgid "Admin notice status updated successfully."
 msgstr "Статус уведомления администратора успешно обновлён."
 
@@ -831,23 +851,23 @@ msgid "Capability sections"
 msgstr "Секции возможностей"
 
 #: includes/admin.php:730
-#: includes/admin.php:1258
-#: includes/admin.php:2167
+#: includes/admin.php:1264
+#: includes/admin.php:2185
 msgid "Multisite"
 msgstr "Мультисайт"
 
 #: includes/admin.php:734
-#: includes/admin.php:1262
+#: includes/admin.php:1268
 msgid "Admin"
 msgstr "Администратор"
 
 #: includes/admin.php:820
-#: includes/admin.php:1707
+#: includes/admin.php:1721
 msgid "Invalid Capabilities"
 msgstr "Недействительные возможности"
 
 #: includes/admin.php:826
-#: includes/admin.php:1855
+#: includes/admin.php:1869
 msgid "Additional"
 msgstr "Дополнительно"
 
@@ -879,14 +899,14 @@ msgid "Filter by post type"
 msgstr "Фильтровать по типу записи"
 
 #: includes/admin.php:885
-#: includes/admin.php:1295
-#: includes/admin.php:1375
-#: includes/admin.php:1411
-#: includes/admin.php:1417
-#: includes/admin.php:1570
-#: includes/admin.php:1691
-#: includes/admin.php:1835
-#: includes/admin.php:2013
+#: includes/admin.php:1301
+#: includes/admin.php:1385
+#: includes/admin.php:1421
+#: includes/admin.php:1427
+#: includes/admin.php:1580
+#: includes/admin.php:1705
+#: includes/admin.php:1849
+#: includes/admin.php:2031
 msgid "check / uncheck / negate all"
 msgstr "отметить / снять отметку / отменить все"
 
@@ -900,14 +920,14 @@ msgid "Toggle all %s capabilities"
 msgstr "Переключить все %s возможности"
 
 #: includes/admin.php:998
-#: includes/pp-ui.php:263
-#: includes/pp-ui.php:342
+#: includes/pp-ui.php:265
+#: includes/pp-ui.php:345
 #, php-format
 msgid "The slug for this taxonomy is %s"
 msgstr "Slug для этой таксономии - %s"
 
 #: includes/admin.php:1000
-#: includes/pp-ui.php:163
+#: includes/pp-ui.php:164
 #, php-format
 msgid "The slug for this post type is %s"
 msgstr "Slug для этого типа поста - %s"
@@ -917,30 +937,37 @@ msgstr "Slug для этого типа поста - %s"
 msgid "Toggle all capabilities for %s"
 msgstr "Переключить все возможности для %s"
 
-#: includes/admin.php:1077
-#: includes/admin.php:1328
-#: includes/admin.php:1627
-#: includes/admin.php:1938
-#: includes/admin.php:1939
+#: includes/admin.php:1078
+#: includes/admin.php:1337
+#: includes/admin.php:1640
+#: includes/admin.php:1955
+#: includes/admin.php:1956
 #, php-format
 msgid "%s: assigned by Permission Group"
 msgstr "%s: назначено группой разрешений"
 
 #: includes/admin.php:1080
-#: includes/admin.php:1330
-#: includes/admin.php:1629
-#: includes/admin.php:1756
-#: includes/admin.php:1941
+#: includes/admin.php:1336
+#: includes/admin.php:1639
+#: includes/admin.php:1954
+msgid "(via Permission Group)"
+msgstr "(через группу разрешений)"
+
+#: includes/admin.php:1082
+#: includes/admin.php:1339
+#: includes/admin.php:1642
+#: includes/admin.php:1770
+#: includes/admin.php:1958
 #, php-format
 msgid "This capability is %s"
 msgstr "Эта возможность - %s"
 
-#: includes/admin.php:1111
+#: includes/admin.php:1116
 #, php-format
 msgid "This capability is controlled by %s"
 msgstr "Эта возможность контролируется %s"
 
-#: includes/admin.php:1114
+#: includes/admin.php:1119
 #, php-format
 msgid ""
 "This capability is controlled by %s Use the sidebar settings to allow this "
@@ -949,18 +976,22 @@ msgstr ""
 "Эта возможность контролируется %s Используйте настройки боковой панели, "
 "чтобы разрешить это контролировать независимо."
 
-#: includes/admin.php:1131
+#: includes/admin.php:1137
 msgid "Use the sidebar settings to allow this to be controlled independently."
 msgstr ""
 "Используйте настройки боковой панели, чтобы это можно было контролировать "
 "независимо."
 
-#: includes/admin.php:1133
-#: includes/admin.php:1137
+#: includes/admin.php:1139
+#: includes/admin.php:1143
 msgid "This capability is not available for this post type."
 msgstr "Эта возможность недоступна для данного типа записи."
 
-#: includes/admin.php:1201
+#: includes/admin.php:1145
+msgid "Not available"
+msgstr "Недоступно"
+
+#: includes/admin.php:1207
 msgid ""
 "Admin listing access is normally provided by the \"Edit\" capabilities. "
 "These \"List\" capabilities only apply if the corresponding \"Edit\" "
@@ -972,62 +1003,66 @@ msgstr ""
 "если соответствующая функция \"Редактировать\" отсутствует. Также эти "
 "функции \"Список\" могут предоставлять доступ, но не могут его отменить."
 
-#: includes/admin.php:1280
-#: includes/admin.php:1396
-#: includes/admin.php:1555
-#: includes/admin.php:1825
+#: includes/admin.php:1286
+#: includes/admin.php:1406
+#: includes/admin.php:1565
+#: includes/admin.php:1839
 msgid "Filter capabilities in this section"
 msgstr "Фильтр возможностей в этой секции"
 
-#: includes/admin.php:1281
-#: includes/admin.php:1397
-#: includes/admin.php:1556
-#: includes/admin.php:1826
+#: includes/admin.php:1287
+#: includes/admin.php:1407
+#: includes/admin.php:1566
+#: includes/admin.php:1840
 msgid "Filter by capability"
 msgstr "Фильтровать по возможности"
 
-#: includes/admin.php:1284
-#: includes/admin.php:1400
-#: includes/admin.php:1559
-#: includes/admin.php:1829
+#: includes/admin.php:1290
+#: includes/admin.php:1410
+#: includes/admin.php:1569
+#: includes/admin.php:1843
 msgid "No results found. Please try again with a different word."
 msgstr "Результатов не найдено. Пожалуйста, попробуйте снова с другим словом."
 
-#: includes/admin.php:1295
-#: includes/admin.php:1375
-#: includes/admin.php:1411
-#: includes/admin.php:1417
-#: includes/admin.php:1570
-#: includes/admin.php:1691
-#: includes/admin.php:1835
-#: includes/admin.php:2013
+#: includes/admin.php:1301
+#: includes/admin.php:1385
+#: includes/admin.php:1421
+#: includes/admin.php:1427
+#: includes/admin.php:1580
+#: includes/admin.php:1705
+#: includes/admin.php:1849
+#: includes/admin.php:2031
 msgid "Capability Name"
 msgstr "Название возможности"
 
-#: includes/admin.php:1392
+#: includes/admin.php:1402
 msgid "WordPress Core Capabilities"
 msgstr "Возможности ядра WordPress"
 
-#: includes/admin.php:1533
-#: includes/admin.php:1591
+#: includes/admin.php:1543
+#: includes/admin.php:1601
 #: includes/features/admin-styles/admin-styles.php:2093
 #: includes/roles/class/class-pp-roles-admin.php:106
 msgid "General"
 msgstr "Общие"
 
-#: includes/admin.php:1551
+#: includes/admin.php:1561
 #, php-format
 msgid "Plugin Capabilities &ndash; %s"
 msgstr "Возможности плагина &ndash; %s"
 
-#: includes/admin.php:1633
+#: includes/admin.php:1646
+msgid "More information"
+msgstr "Подробнее"
+
+#: includes/admin.php:1646
 #, php-format
 msgid "The User Testing feature also requires the %1$s edit_users %2$s capability."
 msgstr ""
 "Функция пользовательского тестирования также требует возможности %1$s "
 "edit_users %2$s."
 
-#: includes/admin.php:1712
+#: includes/admin.php:1726
 msgid ""
 "The following entries have no effect. Please assign desired capabilities on "
 "the Editing / Deletion / Private tabs."
@@ -1035,73 +1070,73 @@ msgstr ""
 "Следующие записи не имеют эффекта. Пожалуйста, назначьте желаемые "
 "возможности на вкладках Редактирование / Удаление / Приватные."
 
-#: includes/admin.php:1821
+#: includes/admin.php:1835
 msgid "Additional Capabilities"
 msgstr "Дополнительные возможности"
 
-#: includes/admin.php:2006
+#: includes/admin.php:2024
 msgid "You have no additional capabilities."
 msgstr "У вас нет дополнительных возможностей."
 
-#: includes/admin.php:2027
+#: includes/admin.php:2045
 msgid "Capabilities allows you change the permissions for any user role."
 msgstr "Возможности позволяют вам изменять права для любой пользовательской роли."
 
-#: includes/admin.php:2028
+#: includes/admin.php:2046
 #, php-format
 msgid "%1$s = Capability granted %2$s"
 msgstr "%1$s = Возможность предоставлена %2$s"
 
-#: includes/admin.php:2028
-#: includes/admin.php:2029
-#: includes/admin.php:2030
-#: includes/features/admin-features.php:348
-#: includes/features/admin-features.php:350
+#: includes/admin.php:2046
+#: includes/admin.php:2047
+#: includes/admin.php:2048
+#: includes/features/admin-features.php:363
+#: includes/features/admin-features.php:365
 #: includes/features/admin-menus/admin-menus.php:750
 #: includes/features/admin-menus/admin-menus.php:752
-#: includes/features/editor-features.php:243
-#: includes/features/editor-features.php:245
+#: includes/features/editor-features.php:252
+#: includes/features/editor-features.php:254
 #: includes/features/frontend-features/frontend-features.php:252
 #: includes/features/frontend-features/frontend-features.php:254
-#: includes/features/nav-menus.php:304
-#: includes/features/nav-menus.php:306
-#: includes/features/profile-features.php:256
-#: includes/features/profile-features.php:258
+#: includes/features/nav-menus.php:316
+#: includes/features/nav-menus.php:318
+#: includes/features/profile-features.php:279
+#: includes/features/profile-features.php:281
 msgid "usage key"
 msgstr "ключ использования"
 
-#: includes/admin.php:2029
+#: includes/admin.php:2047
 #, php-format
 msgid "%1$s = Capability not granted %2$s"
 msgstr "%1$s = Возможность не предоставлена %2$s"
 
-#: includes/admin.php:2030
+#: includes/admin.php:2048
 #, php-format
 msgid "%1$s = Capability denied, even if granted by another role %2$s"
 msgstr "%1$s = Возможность отклонена, даже если предоставлена другой ролью %2$s"
 
-#: includes/admin.php:2038
+#: includes/admin.php:2056
 #, php-format
 msgid "You can also configure this role as a %sPermission Group%s."
 msgstr "Вы также можете настроить эту роль как группу %sРазрешений%s."
 
-#: includes/admin.php:2058
+#: includes/admin.php:2076
 msgid "How to use Capabilities"
 msgstr "Как использовать возможности"
 
-#: includes/admin.php:2061
+#: includes/admin.php:2079
 msgid "Toggle How to use Capabilities panel"
 msgstr "Переключить панель Как использовать возможности"
 
-#: includes/admin.php:2097
+#: includes/admin.php:2115
 msgid "Capabilities is Safe to Use"
 msgstr "Возможности безопасны для использования"
 
-#: includes/admin.php:2100
+#: includes/admin.php:2118
 msgid "Toggle Capabilities is Safe to Use panel"
 msgstr "Переключить панель Возможности безопасны для использования"
 
-#: includes/admin.php:2111
+#: includes/admin.php:2129
 msgid ""
 "WordPress stores role capabilities in your database, where they remain even "
 "if the plugin is deactivated."
@@ -1109,7 +1144,7 @@ msgstr ""
 "WordPress хранит возможности ролей в вашей базе данных, где они остаются, "
 "даже если плагин деактивирован."
 
-#: includes/admin.php:2112
+#: includes/admin.php:2130
 msgid ""
 "Whenever you use PublishPress Capabilities to save changes, it also creates "
 "a backup which you can use to restore a previous configuration."
@@ -1118,40 +1153,40 @@ msgstr ""
 "изменений, создается резервная копия, которую вы можете использовать для "
 "восстановления предыдущей конфигурации."
 
-#: includes/admin.php:2115
+#: includes/admin.php:2133
 msgid "Go to the Backup feature"
 msgstr "Перейти к функции резервного копирования"
 
-#: includes/admin.php:2135
+#: includes/admin.php:2153
 msgid "Add a New Capability"
 msgstr "Добавить новую возможность"
 
-#: includes/admin.php:2138
+#: includes/admin.php:2156
 msgid "Toggle Add a New Capability panel"
 msgstr "Переключить панель Добавить новую возможность"
 
-#: includes/admin.php:2145
+#: includes/admin.php:2163
 msgid "New capability name"
 msgstr "Название новой возможности"
 
-#: includes/admin.php:2147
+#: includes/admin.php:2165
 msgid "Add to role"
 msgstr "Добавить в роль"
 
-#: includes/admin.php:2150
+#: includes/admin.php:2168
 msgid "New capabilities are controlled on the Additonal tab."
 msgstr "Новые возможности контролируются на вкладке Дополнительно."
 
-#: includes/admin.php:2170
+#: includes/admin.php:2188
 msgid "Toggle Multisite panel"
 msgstr "Переключить панель Мультисайт"
 
-#: includes/admin.php:2208
+#: includes/admin.php:2226
 #: includes/user-capabilities-view.php:169
 msgid "PublishPress Permissions"
 msgstr "Разрешения PublishPress"
 
-#: includes/admin.php:2210
+#: includes/admin.php:2228
 msgid ""
 "Automatically define type-specific capabilities for your custom post types "
 "and taxonomies"
@@ -1159,19 +1194,19 @@ msgstr ""
 "Автоматически определяйте функции, специфичные для типов, для ваших "
 "пользовательских типов постов и таксономий"
 
-#: includes/admin.php:2211
+#: includes/admin.php:2229
 msgid "Watch the post type capabilities tutorial"
 msgstr "Смотрите учебник по возможностям типа поста"
 
-#: includes/admin.php:2214
+#: includes/admin.php:2232
 msgid "Assign standard WP roles supplementally for a specific post type"
 msgstr "Дополнительно назначьте стандартные роли WP для конкретного типа поста"
 
-#: includes/admin.php:2215
+#: includes/admin.php:2233
 msgid "Watch the supplemental role tutorial"
 msgstr "Смотрите дополнительный учебник по ролям"
 
-#: includes/admin.php:2218
+#: includes/admin.php:2236
 msgid ""
 "Assign custom WP roles supplementally for a specific post type "
 "<em>(Pro)</em>"
@@ -1179,25 +1214,25 @@ msgstr ""
 "Дополнительно назначьте пользовательские WP роли для конкретного типа поста "
 "<em>(Pro)</em>"
 
-#: includes/admin.php:2222
+#: includes/admin.php:2240
 msgid "Customize reading permissions per-category or per-post"
 msgstr "Настроить разрешения на чтение по категориям или по постам"
 
-#: includes/admin.php:2223
+#: includes/admin.php:2241
 msgid "Watch the category permissions tutorial"
 msgstr "Смотрите учебник по разрешениям категорий"
 
-#: includes/admin.php:2226
+#: includes/admin.php:2244
 msgid "Customize editing permissions per-category or per-post <em>(Pro)</em>"
 msgstr ""
 "Настроить разрешения на редактирование по категориям или по постам "
 "<em>(Pro)</em>"
 
-#: includes/admin.php:2227
+#: includes/admin.php:2245
 msgid "Watch the page editing permissions tutorial"
 msgstr "Смотрите учебник по разрешениям редактирования страниц"
 
-#: includes/admin.php:2230
+#: includes/admin.php:2248
 msgid ""
 "Custom Post Visibility statuses, fully implemented throughout wp-admin "
 "<em>(Pro)</em>"
@@ -1205,11 +1240,11 @@ msgstr ""
 "Пользовательские статусы видимости постов, полностью реализованные на всех "
 "страницах wp-admin <em>(Pro)</em>"
 
-#: includes/admin.php:2231
+#: includes/admin.php:2249
 msgid "Watch the custom post visibility tutorial"
 msgstr "Смотрите учебник по видимости пользовательских постов"
 
-#: includes/admin.php:2234
+#: includes/admin.php:2252
 msgid ""
 "Custom Moderation statuses for access-controlled, multi-step publishing "
 "workflow <em>(Pro)</em>"
@@ -1217,19 +1252,19 @@ msgstr ""
 "Пользовательские статусы модерации для контроля доступа, многошагового "
 "рабочего процесса публикации <em>(Pro)</em>"
 
-#: includes/admin.php:2235
+#: includes/admin.php:2253
 msgid "Watch the multi-step moderation tutorial"
 msgstr "Смотрите учебник по многоступенчатой модерации"
 
-#: includes/admin.php:2238
+#: includes/admin.php:2256
 msgid "Regulate permissions for Edit Flow post statuses <em>(Pro)</em>"
 msgstr "Регулировать разрешения для статусов публикаций Edit Flow <em>(Pro)</em>"
 
-#: includes/admin.php:2239
+#: includes/admin.php:2257
 msgid "Watch the Edit Flow integration tutorial"
 msgstr "Смотрите учебник по интеграции Edit Flow"
 
-#: includes/admin.php:2242
+#: includes/admin.php:2260
 msgid ""
 "Customize the moderated editing of published content with Revisionary or "
 "Post Forking <em>(Pro)</em>"
@@ -1237,11 +1272,11 @@ msgstr ""
 "Настройте модерацию редактирования опубликованного контента с помощью "
 "Revisionary или Post Forking <em>(Pro)</em>"
 
-#: includes/admin.php:2243
+#: includes/admin.php:2261
 msgid "Watch the published content revisions tutorial"
 msgstr "Смотрите учебник по revision опубликованного контента"
 
-#: includes/admin.php:2246
+#: includes/admin.php:2264
 msgid ""
 "Grant Spectator, Participant or Moderator access to specific bbPress forums "
 "<em>(Pro)</em>"
@@ -1249,45 +1284,45 @@ msgstr ""
 "Предоставьте доступ Зрителю, Участнику или Модератору к конкретным форумам "
 "bbPress <em>(Pro)</em>"
 
-#: includes/admin.php:2250
+#: includes/admin.php:2268
 msgid "Grant supplemental content permissions to a BuddyPress group <em>(Pro)</em>"
 msgstr ""
 "Предоставить разрешения на дополнительный контент группе BuddyPress "
 "<em>(Pro)</em>"
 
-#: includes/admin.php:2251
+#: includes/admin.php:2269
 msgid "Watch the BuddyPress content permissions tutorial"
 msgstr "Смотрите учебник по разрешениям контента BuddyPress"
 
-#: includes/admin.php:2254
+#: includes/admin.php:2272
 msgid "WPML integration to mirror permissions to translations <em>(Pro)</em>"
 msgstr "Интеграция WPML для зеркалирования разрешений к переводам <em>(Pro)</em>"
 
-#: includes/admin.php:2258
+#: includes/admin.php:2276
 msgid "Member support forum"
 msgstr "Форум поддержки участников"
 
-#: includes/admin.php:2265
+#: includes/admin.php:2283
 #, fuzzy, php-format
 msgid "%1$sgrab%2$s %3$s"
 msgstr "%1$sgrab%2$s %3$s"
 
-#: includes/admin.php:2265
+#: includes/admin.php:2283
 #, php-format
 msgid "%s (free install)"
 msgstr "%s (бесплатная установка)"
 
-#: includes/admin.php:2267
+#: includes/admin.php:2285
 #, fuzzy, php-format
 msgid "%1$sbuy%2$s %3$s"
 msgstr "%1$sbuy%2$s %3$s"
 
-#: includes/admin.php:2267
+#: includes/admin.php:2285
 #, php-format
 msgid "%s info/purchase"
 msgstr "%s информация/покупка"
 
-#: includes/admin.php:2300
+#: includes/admin.php:2324
 msgid ""
 "Role level is mostly deprecated. However, it still determines eligibility "
 "for Post Author assignment and limits the application of user editing "
@@ -1297,31 +1332,31 @@ msgstr ""
 "на назначение автора поста и ограничивает применение возможностей "
 "редактирования пользователя."
 
-#: includes/admin.php:2302
+#: includes/admin.php:2326
 msgid "Level:"
 msgstr "Уровень:"
 
-#: includes/admin.php:2346
+#: includes/admin.php:2370
 msgid "Create this role definition in new (future) sites"
 msgstr "Создать это определение роли на новых (будущих) сайтах"
 
-#: includes/admin.php:2346
+#: includes/admin.php:2370
 msgid "Include in new sites."
 msgstr "Включить в новые сайты."
 
-#: includes/admin.php:2349
+#: includes/admin.php:2373
 msgid "Copy / update this role definition to all sites now"
 msgstr "Скопировать / обновить это определение роли на всех сайтах сейчас"
 
-#: includes/admin.php:2349
+#: includes/admin.php:2373
 msgid "Sync role to all sites."
 msgstr "Синхронизировать роль на всех сайтах."
 
-#: includes/admin.php:2352
+#: includes/admin.php:2376
 msgid "Copy option settings to all sites now"
 msgstr "Скопировать настройки опции на все сайты сейчас"
 
-#: includes/admin.php:2352
+#: includes/admin.php:2376
 msgid "Sync options to all sites."
 msgstr "Синхронизировать параметры на всех сайтах."
 
@@ -1579,8 +1614,8 @@ msgstr "Удалить"
 #: includes/features/admin-menus/admin-menus.php:502
 #: includes/features/admin-menus/admin-menus.php:642
 #: includes/features/admin-menus/admin-menus.php:659
-#: includes/features/admin-styles/admin-styles-ui.php:474
-#: includes/features/admin-styles/admin-styles-ui.php:489
+#: includes/features/admin-styles/admin-styles-ui.php:491
+#: includes/features/admin-styles/admin-styles-ui.php:507
 msgid "Cancel"
 msgstr "Отмена"
 
@@ -1648,7 +1683,7 @@ msgstr "Сбросить стандартные настройки WordPress"
 
 #: includes/backup.php:351
 #: includes/backup.php:432
-#: includes/features/profile-features.php:246
+#: includes/features/profile-features.php:269
 msgid "Warning:"
 msgstr "Предупреждение:"
 
@@ -1757,9 +1792,15 @@ msgstr "Включение или отключение функции приме
 msgid "Admin Feature Restrictions"
 msgstr "Ограничения функций администратора"
 
-#: includes/features/admin-features.php:176
+#: includes/features/admin-features.php:96
+msgid "Admin Feature sections"
+msgstr "Разделы функций admin"
+
+#: includes/features/admin-features.php:190
 #: includes/features/admin-menus/admin-menus.php:264
 #: includes/features/admin-menus/admin-menus.php:287
+#: includes/features/frontend-features/frontend-features.php:171
+#: includes/features/frontend-features/frontend-features.php:188
 #: includes/features/nav-menus.php:128
 #: includes/features/nav-menus.php:148
 #: includes/features/profile-features.php:111
@@ -1767,25 +1808,33 @@ msgstr "Ограничения функций администратора"
 msgid "Toggle all"
 msgstr "Переключить все"
 
-#: includes/features/admin-features.php:251
+#: includes/features/admin-features.php:265
 msgid "Wildcard enabled"
 msgstr "Используются подстановочные знаки"
 
-#: includes/features/admin-features.php:253
+#: includes/features/admin-features.php:267
 msgid "URL targeted"
 msgstr "Целевой URL"
 
-#: includes/features/admin-features.php:255
+#: includes/features/admin-features.php:269
 msgid "URL wildcard"
 msgstr "Шаблон URL"
 
-#: includes/features/admin-features.php:278
-#: includes/features/editor-features-classic.php:123
-#: includes/features/editor-features-gutenberg.php:120
+#: includes/features/admin-features.php:292
+#: includes/features/editor-features-classic.php:124
+#: includes/features/editor-features-gutenberg.php:121
 msgid "Edit"
 msgstr "Редактировать"
 
-#: includes/features/admin-features.php:346
+#: includes/features/admin-features.php:296
+#: includes/features/editor-features-classic.php:128
+#: includes/features/editor-features-gutenberg.php:125
+#: includes/features/frontend-features/frontend-features-ui.php:275
+#, php-format
+msgid "Delete %s"
+msgstr "Удалить %s"
+
+#: includes/features/admin-features.php:361
 #: includes/functions-admin.php:438
 msgid ""
 "Admin Features allows you to remove elements from the admin area and "
@@ -1794,55 +1843,55 @@ msgstr ""
 "Функции администратора позволяют удалять элементы из области администратора "
 "и панели инструментов."
 
-#: includes/features/admin-features.php:349
+#: includes/features/admin-features.php:364
 #: includes/features/admin-menus/admin-menus.php:751
-#: includes/features/editor-features.php:244
+#: includes/features/editor-features.php:253
 #: includes/features/frontend-features/frontend-features.php:253
-#: includes/features/nav-menus.php:305
-#: includes/features/profile-features.php:257
+#: includes/features/nav-menus.php:317
+#: includes/features/profile-features.php:280
 msgid "No change"
 msgstr "Нет изменений"
 
-#: includes/features/admin-features.php:351
+#: includes/features/admin-features.php:366
 #: includes/features/admin-menus/admin-menus.php:753
-#: includes/features/editor-features.php:246
-#: includes/features/nav-menus.php:307
-#: includes/features/profile-features.php:259
+#: includes/features/editor-features.php:255
+#: includes/features/nav-menus.php:319
+#: includes/features/profile-features.php:282
 msgid "This feature is denied"
 msgstr "Эта функция запрещена"
 
-#: includes/features/admin-features.php:354
+#: includes/features/admin-features.php:369
 msgid "How to use Admin Features"
 msgstr "Как использовать функции администратора"
 
-#: includes/features/admin-features.php:358
+#: includes/features/admin-features.php:373
 msgid "Admin Features Settings"
 msgstr "Настройки функций администратора"
 
-#: includes/features/admin-features.php:360
-#: includes/features/admin-features.php:361
+#: includes/features/admin-features.php:375
+#: includes/features/admin-features.php:376
 #: includes/features/admin-menus/admin-menus.php:762
 msgid "Hide Submenus"
 msgstr "Скрыть подменю"
 
-#: includes/features/admin-menus/admin-menus-controller.php:80
-#: includes/features/admin-menus/admin-menus-controller.php:124
+#: includes/features/admin-menus/admin-menus-controller.php:109
+#: includes/features/admin-menus/admin-menus-controller.php:153
 msgid "You do not have permission to manage menu restrictions."
 msgstr "У вас нет разрешения на управление ограничениями меню."
 
-#: includes/features/admin-menus/admin-menus-controller.php:85
+#: includes/features/admin-menus/admin-menus-controller.php:114
 msgid "You do not have permission to manage menu restrictions for this role."
 msgstr "У вас нет разрешения управлять ограничениями меню для этой роли."
 
-#: includes/features/admin-menus/admin-menus-controller.php:130
+#: includes/features/admin-menus/admin-menus-controller.php:159
 msgid "You do not have permission to manage menu restrictions for any role."
 msgstr "У вас нет разрешения управлять ограничениями меню для каких-либо ролей."
 
-#: includes/features/admin-menus/admin-menus-controller.php:197
+#: includes/features/admin-menus/admin-menus-controller.php:228
 msgid "Settings updated for all editable roles."
 msgstr "Настройки обновлены для всех ролей, доступных для редактирования."
 
-#: includes/features/admin-menus/admin-menus-controller.php:203
+#: includes/features/admin-menus/admin-menus-controller.php:234
 #: includes/manager.php:721
 #: includes/manager.php:774
 #: includes/manager.php:870
@@ -1853,39 +1902,39 @@ msgstr "Настройки обновлены для всех ролей, дос
 msgid "Settings updated."
 msgstr "Настройки обновлены."
 
-#: includes/features/admin-menus/admin-menus-controller.php:222
+#: includes/features/admin-menus/admin-menus-controller.php:253
 msgid "Saving Menu Order..."
 msgstr "Сохранение порядка меню..."
 
-#: includes/features/admin-menus/admin-menus-controller.php:223
+#: includes/features/admin-menus/admin-menus-controller.php:254
 msgid "Saving Menu Name..."
 msgstr "Сохранение имени меню..."
 
-#: includes/features/admin-menus/admin-menus-controller.php:224
+#: includes/features/admin-menus/admin-menus-controller.php:255
 msgid "Menu Name can not be empty."
 msgstr "Имя меню не может быть пустым."
 
-#: includes/features/admin-menus/admin-menus-controller.php:225
+#: includes/features/admin-menus/admin-menus-controller.php:256
 msgid "Change Icon"
 msgstr "Изменить иконку"
 
-#: includes/features/admin-menus/admin-menus-controller.php:226
+#: includes/features/admin-menus/admin-menus-controller.php:257
 msgid "Search icons..."
 msgstr "Поиск иконок..."
 
-#: includes/features/admin-menus/admin-menus-controller.php:227
+#: includes/features/admin-menus/admin-menus-controller.php:258
 msgid "Menu icon updated"
 msgstr "Иконка меню обновлена"
 
-#: includes/features/admin-menus/admin-menus-controller.php:228
+#: includes/features/admin-menus/admin-menus-controller.php:259
 msgid "Error updating menu icon"
 msgstr "Ошибка при обновлении иконки меню"
 
-#: includes/features/admin-menus/admin-menus-controller.php:229
+#: includes/features/admin-menus/admin-menus-controller.php:261
 msgid "Duplicate menu with this Menu URL already exists"
 msgstr "Меню с этим URL меню уже существует"
 
-#: includes/features/admin-menus/admin-menus-controller.php:230
+#: includes/features/admin-menus/admin-menus-controller.php:262
 msgid "Duplicate submenu with the menu url already exist"
 msgstr "Подменю с этим URL меню уже существует"
 
@@ -1905,32 +1954,32 @@ msgstr "Кэш меню администратора успешно сброше
 msgid "Admin Menu reset successfully. Reloading page..."
 msgstr "Меню администратора успешно сброшено. Перезагрузка страницы..."
 
-#: includes/features/admin-menus/admin-menus-filters.php:639
+#: includes/features/admin-menus/admin-menus-filters.php:635
 msgid "Menu deleted successfully."
 msgstr "Меню успешно удалено."
 
-#: includes/features/admin-menus/admin-menus-filters.php:667
-#: includes/features/admin-menus/admin-menus-filters.php:716
+#: includes/features/admin-menus/admin-menus-filters.php:663
+#: includes/features/admin-menus/admin-menus-filters.php:712
 msgid "Invalid data"
 msgstr "Недействительные данные"
 
-#: includes/features/admin-menus/admin-menus-filters.php:672
+#: includes/features/admin-menus/admin-menus-filters.php:668
 msgid "You do not have permission to rename menus for the selected roles."
 msgstr "У вас нет разрешения переименовывать меню для выбранных ролей."
 
-#: includes/features/admin-menus/admin-menus-filters.php:688
+#: includes/features/admin-menus/admin-menus-filters.php:684
 msgid "Menu Name Updated for all editable roles."
 msgstr "Название меню обновлено для всех ролей, доступных для редактирования."
 
-#: includes/features/admin-menus/admin-menus-filters.php:689
+#: includes/features/admin-menus/admin-menus-filters.php:685
 msgid "Menu Name Updated."
 msgstr "Имя меню обновлено."
 
-#: includes/features/admin-menus/admin-menus-filters.php:720
+#: includes/features/admin-menus/admin-menus-filters.php:716
 msgid "Menu Order Updated."
 msgstr "Порядок меню обновлен."
 
-#: includes/features/admin-menus/admin-menus-functions.php:65
+#: includes/features/admin-menus/admin-menus-functions.php:138
 #: includes/functions.php:805
 msgid "You do not have permission to access this page."
 msgstr "У вас нет разрешения для доступа к этой странице."
@@ -2015,7 +2064,7 @@ msgid "Empty Space"
 msgstr "Пустое пространство"
 
 #: includes/features/admin-menus/admin-menus.php:196
-#: includes/features/admin-styles/admin-styles-ui.php:397
+#: includes/features/admin-styles/admin-styles-ui.php:409
 msgid "Text"
 msgstr "Текст"
 
@@ -2218,10 +2267,10 @@ msgid "Custom style not found."
 msgstr "Пользовательский стиль не найден."
 
 #: includes/features/admin-styles/admin-styles-ui.php:55
-#: includes/features/admin-styles/admin-styles-ui.php:654
-#: includes/features/admin-styles/admin-styles-ui.php:655
-#: includes/features/admin-styles/admin-styles-ui.php:741
-#: includes/features/admin-styles/admin-styles-ui.php:742
+#: includes/features/admin-styles/admin-styles-ui.php:672
+#: includes/features/admin-styles/admin-styles-ui.php:673
+#: includes/features/admin-styles/admin-styles-ui.php:759
+#: includes/features/admin-styles/admin-styles-ui.php:760
 #: includes/features/admin-styles/admin-styles.php:2378
 #: includes/features/admin-styles/admin-styles.php:2616
 msgid "Default"
@@ -2261,6 +2310,7 @@ msgid "Value"
 msgstr "Значение"
 
 #: includes/features/admin-styles/admin-styles-ui.php:216
+#: includes/features/admin-styles/admin-styles-ui.php:245
 msgid "Admin Color Scheme"
 msgstr "Цветовая схема администратора"
 
@@ -2280,19 +2330,19 @@ msgstr "Начать с шаблона"
 msgid "Blank Template"
 msgstr "Пустой шаблон"
 
-#: includes/features/admin-styles/admin-styles-ui.php:237
+#: includes/features/admin-styles/admin-styles-ui.php:239
 msgid "Add Custom Style"
 msgstr "Добавить пользовательский стиль"
 
-#: includes/features/admin-styles/admin-styles-ui.php:267
+#: includes/features/admin-styles/admin-styles-ui.php:270
 msgid "Edit custom style"
 msgstr "Редактировать пользовательский стиль"
 
-#: includes/features/admin-styles/admin-styles-ui.php:315
+#: includes/features/admin-styles/admin-styles-ui.php:318
 msgid "Edit Color Style"
 msgstr "Редактировать цветовой стиль"
 
-#: includes/features/admin-styles/admin-styles-ui.php:318
+#: includes/features/admin-styles/admin-styles-ui.php:321
 msgid ""
 "Customize colors for different admin elements. Changes are previewed "
 "instantly."
@@ -2300,7 +2350,15 @@ msgstr ""
 "Настройте цвета для различных элементов администратора. Изменения "
 "отображаются мгновенно."
 
-#: includes/features/admin-styles/admin-styles-ui.php:349
+#: includes/features/admin-styles/admin-styles-ui.php:324
+msgid "Fields marked * are required."
+msgstr "Поля, отмеченные *, обязательны для заполнения."
+
+#: includes/features/admin-styles/admin-styles-ui.php:332
+msgid "Color style sections"
+msgstr "Разделы стилей оформления"
+
+#: includes/features/admin-styles/admin-styles-ui.php:359
 msgid ""
 "Add more than one custom admin styles. This feature is available in "
 "PublishPress Capabilities Pro."
@@ -2308,7 +2366,7 @@ msgstr ""
 "Добавьте более одного пользовательского стиля администратора. Эта функция "
 "доступна в PublishPress Capabilities Pro."
 
-#: includes/features/admin-styles/admin-styles-ui.php:373
+#: includes/features/admin-styles/admin-styles-ui.php:385
 msgid ""
 "Add CSS selectors (class or ID), choose a style variation, and set a brand "
 "color."
@@ -2316,75 +2374,75 @@ msgstr ""
 "Добавьте CSS-селекторы (класс или ID), выберите вариант стиля и установите "
 "цвет бренда."
 
-#: includes/features/admin-styles/admin-styles-ui.php:379
+#: includes/features/admin-styles/admin-styles-ui.php:391
 msgid "Add New Element"
 msgstr "Добавить новый элемент"
 
-#: includes/features/admin-styles/admin-styles-ui.php:385
-#: includes/features/admin-styles/admin-styles-ui.php:387
+#: includes/features/admin-styles/admin-styles-ui.php:397
+#: includes/features/admin-styles/admin-styles-ui.php:399
 msgid "Selector"
 msgstr "Селектор"
 
-#: includes/features/admin-styles/admin-styles-ui.php:390
+#: includes/features/admin-styles/admin-styles-ui.php:402
 msgid "e.g. .publishpress-wrap h1, #my-plugin-header"
 msgstr "например, .publishpress-wrap h1, #my-plugin-header"
 
-#: includes/features/admin-styles/admin-styles-ui.php:393
-#: includes/features/admin-styles/admin-styles-ui.php:394
+#: includes/features/admin-styles/admin-styles-ui.php:405
+#: includes/features/admin-styles/admin-styles-ui.php:406
 msgid "Variation"
 msgstr "Вариант"
 
-#: includes/features/admin-styles/admin-styles-ui.php:396
+#: includes/features/admin-styles/admin-styles-ui.php:408
 msgid "Background"
 msgstr "Фон"
 
-#: includes/features/admin-styles/admin-styles-ui.php:398
+#: includes/features/admin-styles/admin-styles-ui.php:410
 msgid "Border"
 msgstr "Граница"
 
-#: includes/features/admin-styles/admin-styles-ui.php:402
-#: includes/features/admin-styles/admin-styles-ui.php:404
+#: includes/features/admin-styles/admin-styles-ui.php:414
+#: includes/features/admin-styles/admin-styles-ui.php:416
 msgid "Brand Color"
 msgstr "Цвет бренда"
 
-#: includes/features/admin-styles/admin-styles-ui.php:413
-#: includes/features/admin-styles/admin-styles-ui.php:551
-#: includes/features/admin-styles/admin-styles-ui.php:587
+#: includes/features/admin-styles/admin-styles-ui.php:425
+#: includes/features/admin-styles/admin-styles-ui.php:569
+#: includes/features/admin-styles/admin-styles-ui.php:605
 msgid "Remove"
 msgstr "Удалить"
 
-#: includes/features/admin-styles/admin-styles-ui.php:429
+#: includes/features/admin-styles/admin-styles-ui.php:441
 #: includes/features/admin-styles/admin-styles.php:1222
 msgid "Custom Style Name"
 msgstr "Название пользовательского стиля"
 
-#: includes/features/admin-styles/admin-styles-ui.php:437
+#: includes/features/admin-styles/admin-styles-ui.php:450
 msgid "e.g., Company Branding, Dark Mode"
 msgstr "напр., Брендинг компании, Тёмный режим"
 
-#: includes/features/admin-styles/admin-styles-ui.php:480
-#: includes/features/admin-styles/admin-styles-ui.php:488
+#: includes/features/admin-styles/admin-styles-ui.php:498
+#: includes/features/admin-styles/admin-styles-ui.php:506
 msgid "Delete Custom Style"
 msgstr "Удалить пользовательский стиль"
 
-#: includes/features/admin-styles/admin-styles-ui.php:486
+#: includes/features/admin-styles/admin-styles-ui.php:504
 #, php-format
 msgid "Are you sure you want to delete this %1s? %2s %3s"
 msgstr "Вы уверены, что хотите удалить этот %1s? %2s %3s"
 
-#: includes/features/admin-styles/admin-styles-ui.php:487
+#: includes/features/admin-styles/admin-styles-ui.php:505
 msgid "Custom Style"
 msgstr "Пользовательский стиль"
 
-#: includes/features/admin-styles/admin-styles-ui.php:512
+#: includes/features/admin-styles/admin-styles-ui.php:530
 msgid "Save Custom Style"
 msgstr "Сохранить пользовательский стиль"
 
-#: includes/features/admin-styles/admin-styles-ui.php:526
+#: includes/features/admin-styles/admin-styles-ui.php:544
 msgid "Custom Admin Logo"
 msgstr "Пользовательский логотип администратора"
 
-#: includes/features/admin-styles/admin-styles-ui.php:529
+#: includes/features/admin-styles/admin-styles-ui.php:547
 msgid ""
 "Upload a custom logo to replace the WordPress icon in the admin bar. "
 "Recommended: 20px by 20px in SVG or PNG format."
@@ -2392,22 +2450,22 @@ msgstr ""
 "Загрузите пользовательский логотип, чтобы заменить иконку WordPress на "
 "админ панели. Рекомендуется: 20px на 20px в формате SVG или PNG."
 
-#: includes/features/admin-styles/admin-styles-ui.php:540
+#: includes/features/admin-styles/admin-styles-ui.php:558
 #: includes/features/admin-styles/admin-styles.php:1206
 msgid "Admin logo preview"
 msgstr "Предпросмотр логотипа администратора"
 
-#: includes/features/admin-styles/admin-styles-ui.php:546
-#: includes/features/admin-styles/admin-styles-ui.php:582
+#: includes/features/admin-styles/admin-styles-ui.php:564
+#: includes/features/admin-styles/admin-styles-ui.php:600
 #: includes/features/admin-styles/admin-styles.php:1200
 msgid "Select Image"
 msgstr "Выберите изображение"
 
-#: includes/features/admin-styles/admin-styles-ui.php:561
+#: includes/features/admin-styles/admin-styles-ui.php:579
 msgid "Custom Favicon"
 msgstr "Пользовательский фавикон"
 
-#: includes/features/admin-styles/admin-styles-ui.php:564
+#: includes/features/admin-styles/admin-styles-ui.php:582
 msgid ""
 "Upload a custom favicon for the admin area. Recommended: 16px by 16px or "
 "32px by 32px in SVG or PNG format."
@@ -2415,42 +2473,42 @@ msgstr ""
 "Загрузите пользовательский фавикон для админ-области. Рекомендуется: 16px "
 "на 16px или 32px на 32px в формате SVG или PNG."
 
-#: includes/features/admin-styles/admin-styles-ui.php:575
+#: includes/features/admin-styles/admin-styles-ui.php:593
 #: includes/features/admin-styles/admin-styles.php:1207
 msgid "Admin favicon preview"
 msgstr "Предпросмотр фавикона администратора"
 
-#: includes/features/admin-styles/admin-styles-ui.php:596
+#: includes/features/admin-styles/admin-styles-ui.php:614
 msgid "Admin Font Family"
 msgstr "Семейство шрифтов администратора"
 
-#: includes/features/admin-styles/admin-styles-ui.php:599
+#: includes/features/admin-styles/admin-styles-ui.php:617
 msgid "Set a font stack for the admin area, for example \"Segoe UI\", sans-serif."
 msgstr ""
 "Установите стек шрифтов для области администратора, например \"Segoe UI\", "
 "sans-serif."
 
-#: includes/features/admin-styles/admin-styles-ui.php:606
+#: includes/features/admin-styles/admin-styles-ui.php:624
 msgid "Preset Fonts"
 msgstr "Предустановленные шрифты"
 
-#: includes/features/admin-styles/admin-styles-ui.php:607
+#: includes/features/admin-styles/admin-styles-ui.php:625
 msgid "Custom Value"
 msgstr "Пользовательское значение"
 
-#: includes/features/admin-styles/admin-styles-ui.php:611
+#: includes/features/admin-styles/admin-styles-ui.php:629
 msgid "Admin font family preset"
 msgstr "Предустановленная семейство шрифтов администратора"
 
-#: includes/features/admin-styles/admin-styles-ui.php:622
+#: includes/features/admin-styles/admin-styles-ui.php:640
 msgid "Custom admin font family"
 msgstr "Пользовательское семейство шрифтов администратора"
 
-#: includes/features/admin-styles/admin-styles-ui.php:634
+#: includes/features/admin-styles/admin-styles-ui.php:652
 msgid "Admin Font Size"
 msgstr "Размер шрифта администратора"
 
-#: includes/features/admin-styles/admin-styles-ui.php:637
+#: includes/features/admin-styles/admin-styles-ui.php:655
 msgid ""
 "Set a base font size for the admin area. Leave empty to use the default "
 "WordPress size."
@@ -2458,101 +2516,101 @@ msgstr ""
 "Установите базовый размер шрифта для области администратора. Оставьте "
 "пустым, чтобы использовать размер по умолчанию WordPress."
 
-#: includes/features/admin-styles/admin-styles-ui.php:657
-#: includes/features/admin-styles/admin-styles-ui.php:744
+#: includes/features/admin-styles/admin-styles-ui.php:675
+#: includes/features/admin-styles/admin-styles-ui.php:762
 msgid "Named Sizes"
 msgstr "Именованные размеры"
 
-#: includes/features/admin-styles/admin-styles-ui.php:663
-#: includes/features/admin-styles/admin-styles-ui.php:750
+#: includes/features/admin-styles/admin-styles-ui.php:681
+#: includes/features/admin-styles/admin-styles-ui.php:768
 msgid "Pixel Sizes"
 msgstr "Пиксельные размеры"
 
-#: includes/features/admin-styles/admin-styles-ui.php:676
+#: includes/features/admin-styles/admin-styles-ui.php:694
 msgid "Typography Overrides"
 msgstr "Переопределения типографики"
 
-#: includes/features/admin-styles/admin-styles-ui.php:678
+#: includes/features/admin-styles/admin-styles-ui.php:696
 msgid "Optional target-specific typography rules for common admin elements."
 msgstr ""
 "Необязательные правила типографики, специфичные для целей, для общих "
 "элементов администратора."
 
-#: includes/features/admin-styles/admin-styles-ui.php:684
+#: includes/features/admin-styles/admin-styles-ui.php:702
 msgid "Body Text"
 msgstr "Текст тела"
 
-#: includes/features/admin-styles/admin-styles-ui.php:685
+#: includes/features/admin-styles/admin-styles-ui.php:703
 #: includes/features/admin-styles/admin-styles.php:2119
 msgid "Links"
 msgstr "Ссылки"
 
-#: includes/features/admin-styles/admin-styles-ui.php:686
+#: includes/features/admin-styles/admin-styles-ui.php:704
 msgid "Headings"
 msgstr "Заголовки"
 
-#: includes/features/admin-styles/admin-styles-ui.php:687
+#: includes/features/admin-styles/admin-styles-ui.php:705
 #: includes/features/admin-styles/admin-styles.php:2243
 #: includes/functions-admin.php:270
 #: includes/settings-ui.php:53
 msgid "Admin Menu"
 msgstr "Административное меню"
 
-#: includes/features/admin-styles/admin-styles-ui.php:688
+#: includes/features/admin-styles/admin-styles-ui.php:706
 #: includes/features/admin-styles/admin-styles.php:2285
 msgid "Admin Bar"
 msgstr "Панель администратора"
 
-#: includes/features/admin-styles/admin-styles-ui.php:689
+#: includes/features/admin-styles/admin-styles-ui.php:707
 msgid "Form Fields"
 msgstr "Поля форм"
 
-#: includes/features/admin-styles/admin-styles-ui.php:690
+#: includes/features/admin-styles/admin-styles-ui.php:708
 #: includes/features/admin-styles/admin-styles.php:2213
 msgid "Buttons"
 msgstr "Кнопки"
 
-#: includes/features/admin-styles/admin-styles-ui.php:696
+#: includes/features/admin-styles/admin-styles-ui.php:714
 msgid "Target"
 msgstr "Цель"
 
-#: includes/features/admin-styles/admin-styles-ui.php:697
+#: includes/features/admin-styles/admin-styles-ui.php:715
 msgid "Font Family"
 msgstr "Семейство шрифтов"
 
-#: includes/features/admin-styles/admin-styles-ui.php:698
+#: includes/features/admin-styles/admin-styles-ui.php:716
 msgid "Font Size"
 msgstr "Размер шрифта"
 
-#: includes/features/admin-styles/admin-styles-ui.php:717
+#: includes/features/admin-styles/admin-styles-ui.php:735
 msgid "Preset"
 msgstr "Предустановка"
 
-#: includes/features/admin-styles/admin-styles-ui.php:718
+#: includes/features/admin-styles/admin-styles-ui.php:736
 #: includes/roles/class/class-pp-roles-list-table.php:425
 msgid "Custom"
 msgstr "Пользовательский"
 
-#: includes/features/admin-styles/admin-styles-ui.php:722
+#: includes/features/admin-styles/admin-styles-ui.php:740
 #, php-format
 msgid "Font family for %s"
 msgstr "Семейство шрифтов для %s"
 
-#: includes/features/admin-styles/admin-styles-ui.php:732
+#: includes/features/admin-styles/admin-styles-ui.php:750
 #, php-format
 msgid "Custom font family for %s"
 msgstr "Пользовательское семейство шрифтов для %s"
 
-#: includes/features/admin-styles/admin-styles-ui.php:740
+#: includes/features/admin-styles/admin-styles-ui.php:758
 #, php-format
 msgid "Font size for %s"
 msgstr "Размер шрифта для %s"
 
-#: includes/features/admin-styles/admin-styles-ui.php:767
+#: includes/features/admin-styles/admin-styles-ui.php:785
 msgid "Admin Footer Text"
 msgstr "Текст нижнего колонтитула администратора"
 
-#: includes/features/admin-styles/admin-styles-ui.php:770
+#: includes/features/admin-styles/admin-styles-ui.php:788
 msgid ""
 "Replace the default \"Thanks for creating with WordPress\" message in the "
 "admin footer."
@@ -2560,27 +2618,27 @@ msgstr ""
 "Замените сообщение по умолчанию \"Спасибо за создание с WordPress\" в "
 "нижнем колонтитуле администратора."
 
-#: includes/features/admin-styles/admin-styles-ui.php:784
+#: includes/features/admin-styles/admin-styles-ui.php:802
 msgid "Replace \"Howdy\""
 msgstr "Заменить \"Howdy\""
 
-#: includes/features/admin-styles/admin-styles-ui.php:787
+#: includes/features/admin-styles/admin-styles-ui.php:805
 msgid "Replace \"Howdy\" in the admin bar."
 msgstr "Заменить \"Howdy\" в панели администратора."
 
-#: includes/features/admin-styles/admin-styles-ui.php:800
+#: includes/features/admin-styles/admin-styles-ui.php:818
 msgid "Control Settings"
 msgstr "Настройки управления"
 
-#: includes/features/admin-styles/admin-styles-ui.php:802
+#: includes/features/admin-styles/admin-styles-ui.php:820
 msgid "Control how admin styles are applied to users."
 msgstr "Контролируйте, как стили администратора применяются к пользователям."
 
-#: includes/features/admin-styles/admin-styles-ui.php:811
+#: includes/features/admin-styles/admin-styles-ui.php:829
 msgid "Hide Admin Color Scheme settings in user profile"
 msgstr "Скрыть настройки цветовой схемы администратора в профиле пользователя"
 
-#: includes/features/admin-styles/admin-styles-ui.php:813
+#: includes/features/admin-styles/admin-styles-ui.php:831
 msgid ""
 "When enabled, users cannot see or change color scheme settings in their "
 "profile. Role-based settings will be applied."
@@ -2588,11 +2646,11 @@ msgstr ""
 "Когда включено, пользователи не могут видеть или изменять настройки "
 "цветовой схемы в своем профиле. Настройки на основе роли будут применены."
 
-#: includes/features/admin-styles/admin-styles-ui.php:821
+#: includes/features/admin-styles/admin-styles-ui.php:839
 msgid "Force role settings (override user selection)"
 msgstr "Принудительные настройки роли (перезапись выбора пользователя)"
 
-#: includes/features/admin-styles/admin-styles-ui.php:823
+#: includes/features/admin-styles/admin-styles-ui.php:841
 msgid ""
 "When enabled, role settings will always apply, overriding any user "
 "selection even if the color scheme UI is visible to them."
@@ -2600,7 +2658,7 @@ msgstr ""
 "Когда включено, настройки роли всегда будут применяться, переопределяя "
 "любой выбор пользователя, даже если интерфейс цветовой схемы виден для них."
 
-#: includes/features/admin-styles/admin-styles-ui.php:861
+#: includes/features/admin-styles/admin-styles-ui.php:879
 msgid ""
 "Admin Styles allows you to customize the WordPress admin area with your own "
 "branding."
@@ -2608,23 +2666,23 @@ msgstr ""
 "Админские стили позволяют настраивать область администратора WordPress с "
 "вашим собственным брендингом."
 
-#: includes/features/admin-styles/admin-styles-ui.php:865
+#: includes/features/admin-styles/admin-styles-ui.php:883
 msgid "Custom admin color schemes"
 msgstr "Пользовательские цветовые схемы администратора"
 
-#: includes/features/admin-styles/admin-styles-ui.php:866
+#: includes/features/admin-styles/admin-styles-ui.php:884
 msgid "Replace the WordPress logo and favicon"
 msgstr "Заменить логотип WordPress и фавикон"
 
-#: includes/features/admin-styles/admin-styles-ui.php:867
+#: includes/features/admin-styles/admin-styles-ui.php:885
 msgid "Custom footer text"
 msgstr "Пользовательский текст подвала"
 
-#: includes/features/admin-styles/admin-styles-ui.php:868
+#: includes/features/admin-styles/admin-styles-ui.php:886
 msgid "Replace \"Howdy\" text"
 msgstr "Заменить текст \"Howdy\""
 
-#: includes/features/admin-styles/admin-styles-ui.php:871
+#: includes/features/admin-styles/admin-styles-ui.php:889
 msgid "How to use Admin Styles"
 msgstr "Как использовать стили администратора"
 
@@ -3114,8 +3172,8 @@ msgstr "Ограничения Классического Редактора %s"
 msgid "Select all %s editor restrictions"
 msgstr "Выбрать все ограничения редактора %s"
 
-#: includes/features/editor-features-classic.php:162
-#: includes/features/editor-features-gutenberg.php:158
+#: includes/features/editor-features-classic.php:165
+#: includes/features/editor-features-gutenberg.php:161
 #, php-format
 msgid ""
 "No metaboxes found for %1s. %2s Click here %3s to visit the %4s screen and "
@@ -3134,14 +3192,14 @@ msgid "Editor Feature Restrictions"
 msgstr "Ограничения функций редактора"
 
 #: includes/features/editor-features.php:116
-#: includes/features/editor-features.php:222
+#: includes/features/editor-features.php:231
 msgid "Save for all Post Types"
 msgstr "Сохранить для всех Типов Постов"
 
 #: includes/features/editor-features.php:120
 #: includes/features/editor-features.php:122
-#: includes/features/editor-features.php:226
-#: includes/features/editor-features.php:228
+#: includes/features/editor-features.php:235
+#: includes/features/editor-features.php:237
 #, php-format
 msgid "Save %s Restrictions"
 msgstr "Сохранить ограничения %s"
@@ -3158,12 +3216,12 @@ msgstr "Классический"
 msgid "show Classic Editor controls"
 msgstr "показать элементы управления классическим редактором"
 
-#: includes/features/editor-features.php:241
+#: includes/features/editor-features.php:250
 #: includes/functions-admin.php:433
 msgid "Editor Features allows you to remove elements from the post editing screen."
 msgstr "Функции редактора позволяют удалять элементы с экрана редактирования постов."
 
-#: includes/features/editor-features.php:249
+#: includes/features/editor-features.php:258
 msgid "How to use Editor Features"
 msgstr "Как использовать функции редактора"
 
@@ -3174,7 +3232,7 @@ msgid "You do not have permission to manage frontend features."
 msgstr "У вас нет разрешения управлять возможностями интерфейса."
 
 #: includes/features/frontend-features/frontend-features-action.php:58
-#: includes/features/frontend-features/frontend-features-ui.php:151
+#: includes/features/frontend-features/frontend-features-ui.php:153
 msgid "All fields are required."
 msgstr "Все поля обязательны для заполнения."
 
@@ -3264,23 +3322,23 @@ msgstr "Это будет отображаться только здесь, в �
 msgid "Features:"
 msgstr "Возможности:"
 
-#: includes/features/frontend-features/frontend-features-ui.php:73
+#: includes/features/frontend-features/frontend-features-ui.php:74
 msgid "Hide IDs or Classes"
 msgstr "Скрыть идентификаторы или классы"
 
-#: includes/features/frontend-features/frontend-features-ui.php:74
+#: includes/features/frontend-features/frontend-features-ui.php:75
 msgid "Add Custom CSS"
 msgstr "Добавить пользовательский CSS"
 
-#: includes/features/frontend-features/frontend-features-ui.php:75
+#: includes/features/frontend-features/frontend-features-ui.php:76
 msgid "Add Body Class"
 msgstr "Добавить класс тела"
 
-#: includes/features/frontend-features/frontend-features-ui.php:79
+#: includes/features/frontend-features/frontend-features-ui.php:80
 msgid "IDs or classes to hide"
 msgstr "IDs или классы для скрытия"
 
-#: includes/features/frontend-features/frontend-features-ui.php:81
+#: includes/features/frontend-features/frontend-features-ui.php:82
 msgid ""
 "Enter IDs or classes to hide. Separate multiple values with a comma "
 "(.custom-item-one, .custom-item-two, #new-item-id)."
@@ -3288,12 +3346,12 @@ msgstr ""
 "Введите ID или классы для скрытия. Разделяйте несколько значений запятой "
 "(.custom-item-one, .custom-item-two, #new-item-id)."
 
-#: includes/features/frontend-features/frontend-features-ui.php:87
-#: includes/features/frontend-features/frontend-features-ui.php:231
+#: includes/features/frontend-features/frontend-features-ui.php:88
+#: includes/features/frontend-features/frontend-features-ui.php:233
 msgid "Custom CSS"
 msgstr "Пользовательский CSS"
 
-#: includes/features/frontend-features/frontend-features-ui.php:92
+#: includes/features/frontend-features/frontend-features-ui.php:93
 msgid ""
 "Enter custom CSS to be added to frontend pages. Examples: .custom-style-1 { "
 "color: red; } #custom-header { background: red; } "
@@ -3302,25 +3360,25 @@ msgstr ""
 "Примеры: .custom-style-1 { color: red; } #custom-header { background: red; "
 "} "
 
-#: includes/features/frontend-features/frontend-features-ui.php:96
+#: includes/features/frontend-features/frontend-features-ui.php:97
 msgid "Body classes"
 msgstr "Классы тела"
 
-#: includes/features/frontend-features/frontend-features-ui.php:98
+#: includes/features/frontend-features/frontend-features-ui.php:99
 msgid "Enter classes to add the body HTML. Do not include the . before the HTML."
 msgstr "Введите классы для добавления в HTML тела. Не включайте . перед HTML."
 
-#: includes/features/frontend-features/frontend-features-ui.php:99
+#: includes/features/frontend-features/frontend-features-ui.php:100
 msgid "Separate multiple values with a space (custom-style-one custom-style-two)."
 msgstr "Разделяйте несколько значений пробелом (custom-style-one custom-style-two)."
 
-#: includes/features/frontend-features/frontend-features-ui.php:100
+#: includes/features/frontend-features/frontend-features-ui.php:101
 msgid "You can add the CSS for your classes by clicking \"Add Custom CSS\"."
 msgstr ""
 "Вы можете добавить CSS для ваших классов, нажав \"Добавить пользовательский "
 "CSS\"."
 
-#: includes/features/frontend-features/frontend-features-ui.php:101
+#: includes/features/frontend-features/frontend-features-ui.php:102
 msgid ""
 "Enter classes that should be added to the body HTML. Separate multiple "
 "values with a space (custom-item-one custom-item-two)."
@@ -3328,50 +3386,56 @@ msgstr ""
 "Введите классы, которые должны быть добавлены к HTML тега body. Разделяйте "
 "несколько значений пробелом (custom-item-one custom-item-two)."
 
-#: includes/features/frontend-features/frontend-features-ui.php:109
+#: includes/features/frontend-features/frontend-features-ui.php:110
 msgid "Load on page types:"
 msgstr "Загрузка по типам страниц:"
 
-#: includes/features/frontend-features/frontend-features-ui.php:116
+#: includes/features/frontend-features/frontend-features-ui.php:118
 msgid "Whole Site"
 msgstr "Весь сайт"
 
-#: includes/features/frontend-features/frontend-features-ui.php:117
+#: includes/features/frontend-features/frontend-features-ui.php:119
 msgid "Selected Pages"
 msgstr "Выбранные страницы"
 
-#: includes/features/frontend-features/frontend-features-ui.php:125
+#: includes/features/frontend-features/frontend-features-ui.php:127
 msgid "This feature will be added to all pages."
 msgstr "Эта функция будет добавлена на все страницы."
 
-#: includes/features/frontend-features/frontend-features-ui.php:133
+#: includes/features/frontend-features/frontend-features-ui.php:135
 msgid "Add post metabox:"
 msgstr "Добавить метабокс поста:"
 
-#: includes/features/frontend-features/frontend-features-ui.php:148
+#: includes/features/frontend-features/frontend-features-ui.php:150
 msgid "Cancel Edit"
 msgstr "Отменить редактирование"
 
-#: includes/features/frontend-features/frontend-features-ui.php:152
-#: includes/features/frontend-features/frontend-features-ui.php:155
+#: includes/features/frontend-features/frontend-features-ui.php:154
+#: includes/features/frontend-features/frontend-features-ui.php:157
 #: includes/features/restrict-editor-features.php:47
 #: includes/roles/roles.php:10
 msgid "Add New"
 msgstr "Добавить новый"
 
-#: includes/features/frontend-features/frontend-features-ui.php:153
+#: includes/features/frontend-features/frontend-features-ui.php:155
 msgid "Save Edit"
 msgstr "Сохранить Редактирование"
 
-#: includes/features/frontend-features/frontend-features-ui.php:221
+#: includes/features/frontend-features/frontend-features-ui.php:160
+#. translators: %s: frontend feature title
+#, php-format
+msgid "%s deleted."
+msgstr "%s удалено."
+
+#: includes/features/frontend-features/frontend-features-ui.php:223
 msgid "Hidden IDs or Classes"
 msgstr "Скрытые ID или классы"
 
-#: includes/features/frontend-features/frontend-features-ui.php:226
+#: includes/features/frontend-features/frontend-features-ui.php:228
 msgid "Body Class"
 msgstr "Класс содержимого"
 
-#: includes/features/frontend-features/frontend-features-ui.php:248
+#: includes/features/frontend-features/frontend-features-ui.php:250
 msgid "Post Type Metabox"
 msgstr "Метабокс типа поста"
 
@@ -3401,7 +3465,12 @@ msgstr "Как использовать функции фронтенда"
 msgid "Navigation Menu Restrictions"
 msgstr "Ограничения навигационного меню"
 
-#: includes/features/nav-menus.php:276
+#: includes/features/nav-menus.php:257
+#, php-format
+msgid "Toggle %s submenu"
+msgstr "Переключить подменю «%s»"
+
+#: includes/features/nav-menus.php:288
 msgid ""
 "There are no frontend menu links. To control access to navigation menus, "
 "please add menu links."
@@ -3409,12 +3478,12 @@ msgstr ""
 "Нет ссылок на меню фронтенда. Чтобы контролировать доступ к навигационным "
 "меню, пожалуйста, добавьте ссылки на меню."
 
-#: includes/features/nav-menus.php:302
+#: includes/features/nav-menus.php:314
 #: includes/functions-admin.php:469
 msgid "Navigation Menus allows you to block access to frontend menu links."
 msgstr "Навигационные меню позволяют блокировать доступ к ссылкам на меню фронтенда."
 
-#: includes/features/nav-menus.php:310
+#: includes/features/nav-menus.php:322
 msgid "How to use Navigation Menus"
 msgstr "Как использовать навигационные меню"
 
@@ -3434,34 +3503,48 @@ msgstr ""
 "В этой роли нет пользователей. Пожалуйста, выберите роль, в которой есть "
 "пользователи и которая может получить доступ к экрану \"Профиль\"."
 
-#: includes/features/profile-features.php:244
+#: includes/features/profile-features.php:188
+#: includes/features/profile-features.php:222
+#. translators: %s: profile item name
+#, php-format
+msgid "Move %s up"
+msgstr "Переместить %s вверх"
+
+#: includes/features/profile-features.php:192
+#: includes/features/profile-features.php:226
+#. translators: %s: profile item name
+#, php-format
+msgid "Move %s down"
+msgstr "Переместить %s вниз"
+
+#: includes/features/profile-features.php:267
 msgid "Allow PublishPress to find profile items for this role."
 msgstr "Разрешить PublishPress находить элементы профиля для этой роли."
 
-#: includes/features/profile-features.php:245
+#: includes/features/profile-features.php:268
 msgid "Find profile items for this role"
 msgstr "Найти элементы профиля для этой роли"
 
-#: includes/features/profile-features.php:246
+#: includes/features/profile-features.php:269
 #, php-format
 msgid "The %s role is not enabled for editing. The Find button is disabled."
 msgstr "Роль %s не включена для редактирования. Кнопка «Найти» отключена."
 
-#: includes/features/profile-features.php:247
+#: includes/features/profile-features.php:270
 #, php-format
 msgid "This feature will test the \"Profile\" screen as a user in the %s role."
 msgstr "Эта функция протестирует экран \"Профиль\" как пользователь в роли %s."
 
-#: includes/features/profile-features.php:249
+#: includes/features/profile-features.php:272
 msgid "Refresh Profile Features"
 msgstr "Обновить функции профиля"
 
-#: includes/features/profile-features.php:254
+#: includes/features/profile-features.php:277
 #: includes/functions-admin.php:454
 msgid "Profile Features allows you to remove elements from the Profile screen."
 msgstr "Функции профиля позволяют удалять элементы с экрана профиля."
 
-#: includes/features/profile-features.php:262
+#: includes/features/profile-features.php:285
 msgid "How to use Profile Features"
 msgstr "Как использовать функции профиля"
 
@@ -3868,6 +3951,78 @@ msgstr "Для синхронизации сети требуется админ
 #: includes/handler.php:381
 msgid "Choose an existing role and a synchronization operation."
 msgstr "Выберите существующую роль и операцию синхронизации."
+
+#: includes/hub-usage.php:78
+#. translators: %d: Number of roles.
+#, php-format
+msgid "%d registered role"
+msgid_plural "%d registered roles"
+msgstr[0] "%d зарегистрированная роль"
+msgstr[1] "%d зарегистрированные роли"
+msgstr[2] "%d зарегистрированных ролей"
+
+#: includes/hub-usage.php:84
+#. translators: %d: Number of editor restrictions.
+#, php-format
+msgid "%d editor restriction configuration"
+msgid_plural "%d editor restriction configurations"
+msgstr[0] "%d конфигурация ограничений редактора"
+msgstr[1] "%d конфигурации ограничений редактора"
+msgstr[2] "%d конфигураций ограничений редактора"
+
+#: includes/hub-usage.php:90
+#. translators: %d: Number of admin features.
+#, php-format
+msgid "%d role with admin feature restrictions"
+msgid_plural "%d roles with admin feature restrictions"
+msgstr[0] "%d роль с ограничениями функций admin"
+msgstr[1] "%d роли с ограничениями функций admin"
+msgstr[2] "%d ролей с ограничениями функций admin"
+
+#: includes/hub-usage.php:96
+#. translators: %d: Number of frontend features.
+#, php-format
+msgid "%d role with frontend feature restrictions"
+msgid_plural "%d roles with frontend feature restrictions"
+msgstr[0] "%d роль с ограничениями функций внешней части сайта"
+msgstr[1] "%d роли с ограничениями функций внешней части сайта"
+msgstr[2] "%d ролей с ограничениями функций внешней части сайта"
+
+#: includes/hub-usage.php:102
+#. translators: %d: Number of profile features.
+#, php-format
+msgid "%d role with profile feature restrictions"
+msgid_plural "%d roles with profile feature restrictions"
+msgstr[0] "%d роль с ограничениями функций профиля"
+msgstr[1] "%d роли с ограничениями функций профиля"
+msgstr[2] "%d ролей с ограничениями функций профиля"
+
+#: includes/hub-usage.php:108
+#. translators: %d: Number of admin menus.
+#, php-format
+msgid "%d role with admin menu restrictions"
+msgid_plural "%d roles with admin menu restrictions"
+msgstr[0] "%d роль с ограничениями меню admin"
+msgstr[1] "%d роли с ограничениями меню admin"
+msgstr[2] "%d ролей с ограничениями меню admin"
+
+#: includes/hub-usage.php:114
+#. translators: %d: Number of nav menus.
+#, php-format
+msgid "%d role with navigation menu restrictions"
+msgid_plural "%d roles with navigation menu restrictions"
+msgstr[0] "%d роль с ограничениями меню навигации"
+msgstr[1] "%d роли с ограничениями меню навигации"
+msgstr[2] "%d ролей с ограничениями меню навигации"
+
+#: includes/hub-usage.php:120
+#. translators: %d: Number of redirects.
+#, php-format
+msgid "%d role with redirect settings"
+msgid_plural "%d roles with redirect settings"
+msgstr[0] "%d роль с настройками перенаправления"
+msgstr[1] "%d роли с настройками перенаправления"
+msgstr[2] "%d ролей с настройками перенаправления"
 
 #: includes/manager.php:251
 msgid "This capability is explicitly negated. Click to add/remove normally."
@@ -4535,27 +4690,27 @@ msgstr "Выбрать роль, доступную для редактиров�
 msgid "A post type or taxonomy does not exist."
 msgstr "Такого типа записи или taxonomy не существует."
 
-#: includes/mcp/advanced-operations.php:130
+#: includes/mcp/advanced-operations.php:123
 msgid "Post not found."
 msgstr "Запись не найдена."
 
-#: includes/mcp/advanced-operations.php:136
+#: includes/mcp/advanced-operations.php:129
 msgid "A frontend element does not exist."
 msgstr "Такого элемента интерфейса сайта не существует."
 
-#: includes/mcp/advanced-operations.php:153
+#: includes/mcp/advanced-operations.php:146
 msgid "Invalid menu slug."
 msgstr "Недопустимый ярлык меню."
 
-#: includes/mcp/advanced-operations.php:157
+#: includes/mcp/advanced-operations.php:150
 msgid "Custom menu not found."
 msgstr "Пользовательское меню не найдено."
 
-#: includes/mcp/advanced-operations.php:162
+#: includes/mcp/advanced-operations.php:155
 msgid "Title, capability and submenu parent are required."
 msgstr "Необходимо указать название, возможность и родительский пункт подменю."
 
-#: includes/mcp/advanced-operations.php:165
+#: includes/mcp/advanced-operations.php:158
 msgid "Unsupported menu URL."
 msgstr "Неподдерживаемый URL меню."
 
@@ -4626,23 +4781,10 @@ msgstr ""
 "изменения возможностей."
 
 #: includes/mcp/advanced-registry.php:87
-msgid "Reset roles"
-msgstr "Сбросить роли"
-
-#: includes/mcp/advanced-registry.php:88
-msgid ""
-"Role reset requires the native Backup screen. MCP refuses recovery hooks "
-"that could introduce administrator-level grants."
-msgstr ""
-"Для сброса ролей требуется встроенный экран резервного копирования. MCP "
-"отказывается использовать хуки восстановления, которые могут предоставить "
-"права уровня администратора."
-
-#: includes/mcp/advanced-registry.php:98
 msgid "Test user access"
 msgstr "Проверить доступ пользователя"
 
-#: includes/mcp/advanced-registry.php:99
+#: includes/mcp/advanced-registry.php:88
 msgid ""
 "Test an eligible user’s permission through the User Testing access rules "
 "without switching cookies or the MCP identity."
@@ -4650,11 +4792,11 @@ msgstr ""
 "Проверьте разрешение подходящего пользователя с помощью правил доступа User "
 "Testing, не переключая файлы cookie или идентификатор MCP."
 
-#: includes/mcp/advanced-registry.php:113
+#: includes/mcp/advanced-registry.php:102
 msgid "Sync role network"
 msgstr "Синхронизировать роли в сети"
 
-#: includes/mcp/advanced-registry.php:114
+#: includes/mcp/advanced-registry.php:103
 msgid ""
 "Queue the existing role/capability and option synchronization across "
 "network sites. Requires a main-site network administrator. MCP refuses "
@@ -4665,11 +4807,11 @@ msgstr ""
 "MCP отказывается синхронизировать роли с возможностями уровня "
 "администратора."
 
-#: includes/mcp/advanced-registry.php:135
+#: includes/mcp/advanced-registry.php:124
 msgid "Get post frontend elements"
 msgstr "Получить элементы интерфейса записи"
 
-#: includes/mcp/advanced-registry.php:136
+#: includes/mcp/advanced-registry.php:125
 msgid ""
 "Read a post’s frontend element overrides (Pro), respecting edit_post "
 "permission."
@@ -4677,11 +4819,11 @@ msgstr ""
 "Прочитать переопределения элементов интерфейса записи (Pro) с учётом "
 "разрешения edit_post."
 
-#: includes/mcp/advanced-registry.php:144
+#: includes/mcp/advanced-registry.php:133
 msgid "Set post frontend elements"
 msgstr "Задать элементы интерфейса записи"
 
-#: includes/mcp/advanced-registry.php:145
+#: includes/mcp/advanced-registry.php:134
 msgid ""
 "Replace a post’s enabled frontend element overrides (Pro). Empty list "
 "clears them."
@@ -4689,11 +4831,11 @@ msgstr ""
 "Заменить включённые переопределения элементов интерфейса записи (Pro). "
 "Пустой список удаляет их."
 
-#: includes/mcp/advanced-registry.php:154
+#: includes/mcp/advanced-registry.php:143
 msgid "Manage custom admin menu"
 msgstr "Управлять пользовательским меню админ-панели"
 
-#: includes/mcp/advanced-registry.php:155
+#: includes/mcp/advanced-registry.php:144
 msgid ""
 "Create/update/delete a custom admin menu or separator (Pro). Menu data "
 "contains no executable callbacks. Refreshes menu snapshots."
@@ -5561,7 +5703,11 @@ msgstr ""
 msgid "Unique Post Type Capabilities"
 msgstr "Уникальные возможности типа поста"
 
-#: includes/pp-ui.php:120
+#: includes/pp-ui.php:111
+msgid "Toggle Unique Post Type Capabilities panel"
+msgstr "Переключить панель возможностей post type"
+
+#: includes/pp-ui.php:121
 #. translators: %1$s and %2$s are link tags for 'Find out more.'
 #, php-format
 msgid ""
@@ -5571,11 +5717,11 @@ msgstr ""
 "Разрешить управление разрешениями типа поста отдельно от других областей "
 "WordPress. %1$sУзнать больше.%2$s"
 
-#: includes/pp-ui.php:191
+#: includes/pp-ui.php:192
 msgid "Use the \"Create\" capability for selected post types"
 msgstr "Используйте возможность \"Создать\" для выбранных типов постов"
 
-#: includes/pp-ui.php:192
+#: includes/pp-ui.php:193
 msgid ""
 "This will cause a new capability to be required for creating posts, and "
 "enable a checkbox column here for role assignments. Normally, post creation "
@@ -5585,17 +5731,21 @@ msgstr ""
 "флажками здесь для назначения ролей. Обычно создание постов контролируется "
 "возможностью \"Редактировать\"."
 
-#: includes/pp-ui.php:200
-#: includes/pp-ui.php:286
-#: includes/pp-ui.php:365
+#: includes/pp-ui.php:201
+#: includes/pp-ui.php:288
+#: includes/pp-ui.php:368
 msgid "Update"
 msgstr "Обновить"
 
-#: includes/pp-ui.php:221
+#: includes/pp-ui.php:222
 msgid "Unique Taxonomy Capabilities"
 msgstr "Уникальные возможности таксономии"
 
-#: includes/pp-ui.php:230
+#: includes/pp-ui.php:225
+msgid "Toggle Unique Taxonomy Capabilities panel"
+msgstr "Переключить панель возможностей taxonomy"
+
+#: includes/pp-ui.php:232
 msgid ""
 "Allow taxonomy permissions to be controlled separately from other areas of "
 "WordPress."
@@ -5603,11 +5753,15 @@ msgstr ""
 "Разрешить управление разрешениями таксономии отдельно от других областей "
 "WordPress."
 
-#: includes/pp-ui.php:301
+#: includes/pp-ui.php:303
 msgid "Detailed Taxonomy Capabilities"
 msgstr "Подробные возможности таксономии"
 
-#: includes/pp-ui.php:311
+#: includes/pp-ui.php:306
+msgid "Toggle Detailed Taxonomy Capabilities panel"
+msgstr "Переключить панель подробных возможностей taxonomy"
+
+#: includes/pp-ui.php:314
 msgid ""
 "Allow \"Edit\", \"Delete\" and \"Assign\" capabilities separately from the "
 "\"Manage\" capability."
@@ -5972,16 +6126,16 @@ msgstr "Скопировать роль"
 msgid "Create New Role"
 msgstr "Создать новую роль"
 
-#: includes/roles/class/class-pp-roles-admin.php:682
+#: includes/roles/class/class-pp-roles-admin.php:686
 #, php-format
 msgid "These can be edited on the %1s Capabilities screen %2s"
 msgstr "Эти настройки можно редактировать на экране %1s Возможности %2s"
 
-#: includes/roles/class/class-pp-roles-admin.php:710
+#: includes/roles/class/class-pp-roles-admin.php:716
 msgid "Load More"
 msgstr "Загрузить больше"
 
-#: includes/roles/class/class-pp-roles-admin.php:713
+#: includes/roles/class/class-pp-roles-admin.php:719
 msgid "Load Less"
 msgstr "Загрузить меньше"
 
@@ -6077,6 +6231,15 @@ msgstr "Отключено"
 #: includes/roles/class/class-pp-roles-list-table.php:423
 msgid "WordPress Core"
 msgstr "Ядро WordPress"
+
+#: includes/roles/class/class-pp-roles-list-table.php:441
+#: includes/roles/class/class-pp-roles-list-table.php:483
+msgid "Yes"
+msgstr "Да"
+
+#: includes/roles/class/class-pp-roles-list-table.php:485
+msgid "No"
+msgstr "Нет"
 
 #: includes/roles/class/class-pp-roles-list-table.php:718
 msgid "Search Roles"
@@ -6468,21 +6631,27 @@ msgstr "Отключенную роль нельзя назначить."
 msgid "You cannot remove your own roles through this action."
 msgstr "Вы не можете удалить собственные роли с помощью этого действия."
 
-#: common/js/admin.dev.js:1118
+#: common/js/admin.dev.js:885
+#. translators: 1: item name, 2: new position, 3: total number of items
+#, js-format
+msgid "%1$s moved to position %2$d of %3$d"
+msgstr "%1$s перемещено на позицию %2$d из %3$d"
+
+#: common/js/admin.dev.js:1228
 #: includes/features/admin-menus/assets/js/admin-menus.js:184
 msgid "Updating Settings..."
 msgstr "Обновление настроек..."
 
-#: common/js/admin.dev.js:1154
+#: common/js/admin.dev.js:1264
 msgid "Updating access..."
 msgstr "Обновление доступа..."
 
-#: common/js/admin.dev.js:1173
-#: common/js/admin.dev.js:1178
+#: common/js/admin.dev.js:1283
+#: common/js/admin.dev.js:1288
 msgid "Error updating access."
 msgstr "Ошибка при обновлении доступа."
 
-#: common/js/admin.dev.js:1276
+#: common/js/admin.dev.js:1386
 #: includes/features/admin-menus/assets/js/admin-menus.js:723
 msgid " Error: changes can't be saved."
 msgstr "Ошибка: изменения не могут быть сохранены."
@@ -6498,3 +6667,23 @@ msgstr "Вы должны выбрать хотя бы один вариант �
 #: includes/features/admin-menus/assets/js/admin-menus.js:220
 msgid "Resetting option..."
 msgstr "Сброс варианта..."
+
+#: includes/admin-notices/admin-notices.php:88
+msgctxt "admin notice type"
+msgid "success"
+msgstr "успех"
+
+#: includes/admin-notices/admin-notices.php:89
+msgctxt "admin notice type"
+msgid "error"
+msgstr "ошибка"
+
+#: includes/admin-notices/admin-notices.php:90
+msgctxt "admin notice type"
+msgid "warning"
+msgstr "предупреждение"
+
+#: includes/admin-notices/admin-notices.php:91
+msgctxt "admin notice type"
+msgid "info"
+msgstr "информация"

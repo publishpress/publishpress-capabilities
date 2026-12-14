@@ -2,8 +2,8 @@
 # This file is distributed under the GPLv3.
 msgid ""
 msgstr ""
-"Project-Id-Version: PublishPress Capabilities 2.40.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/project\n"
+"Project-Id-Version: PublishPress Capabilities 2.55.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/PublishPress-Capabilities\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Dutch "
 "<https://weblate.publishpress.com/projects/publishpress-capabilities/"
@@ -12,13 +12,14 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2026-11-27T08:35:46+00:00\n"
-"PO-Revision-Date: 2026-11-27 13:53+0000\n"
+"PO-Revision-Date: 2026-12-14 09:28+0000\n"
 "X-Generator: Weblate 2026.6.1\n"
 "X-Domain: capability-manager-enhanced\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: nl-NL\n"
 
-#: capsman-enhanced.php:3, fuzzy
+#: capsman-enhanced.php:3
+#: includes/hub-usage.php:18, fuzzy
 #. Plugin Name of the plugin
 msgid "PublishPress Capabilities"
 msgstr "PublishPress Capabilities"
@@ -51,7 +52,7 @@ msgstr "PublishPress"
 msgid "https://publishpress.com/"
 msgstr "https://publishpress.com/"
 
-#: capsman-enhanced.php:115
+#: capsman-enhanced.php:87
 #, php-format
 msgid ""
 "%1s Error: %2s  PublishPress Capabilities cannot function because another "
@@ -60,7 +61,7 @@ msgstr ""
 "%1s fout: %2s  PublishPress Capabilities kan niet werken omdat er een "
 "andere kopie van de plugin actief is."
 
-#: capsman-enhanced.php:144
+#: capsman-enhanced.php:116
 msgid "This plugin can be deleted."
 msgstr "Deze plugin kan worden verwijderd."
 
@@ -88,7 +89,7 @@ msgstr ""
 #: includes-core/frontend-features-promo.php:32
 #: includes/admin-load.php:1843
 #: includes/features/admin-menus/admin-menus.php:155
-#: includes/features/admin-styles/admin-styles-ui.php:354
+#: includes/features/admin-styles/admin-styles-ui.php:364
 msgid "Upgrade to Pro"
 msgstr "Upgraden naar Pro"
 
@@ -110,7 +111,7 @@ msgid "Block by URL"
 msgstr "Blokkeren op URL"
 
 #: includes-core/CoreAdmin.php:128
-#: includes/features/frontend-features/frontend-features-ui.php:240
+#: includes/features/frontend-features/frontend-features-ui.php:242
 msgid "Pages"
 msgstr "Pagina's"
 
@@ -193,6 +194,7 @@ msgstr ""
 "targeten. Deze functie is beschikbaar in PublishPress Capabilities Pro."
 
 #: includes-core/frontend-features-promo.php:39
+#: includes/features/editor-features.php:154
 msgid "Post types"
 msgstr "Berichttypen"
 
@@ -233,7 +235,7 @@ msgstr "Geen resultaat"
 #: includes/functions-admin.php:427
 #: includes/functions-admin.php:519
 #: includes/manager.php:446
-#: includes/roles/class/class-pp-roles-admin.php:667
+#: includes/roles/class/class-pp-roles-admin.php:671
 #: includes/settings-ui.php:35
 msgid "Capabilities"
 msgstr "Rechten"
@@ -260,18 +262,18 @@ msgstr ""
 "geplaatst voor alle netwerk sites."
 
 #: includes/admin-load.php:698
-#: common/js/admin.dev.js:1276
+#: common/js/admin.dev.js:1386
 #: includes/features/admin-menus/assets/js/admin-menus.js:723
 msgid "Changes saved!"
 msgstr "Wijzigingen opgeslagen!"
 
 #: includes/admin-load.php:709
-#: includes/admin-notices/admin-notices.php:265
+#: includes/admin-notices/admin-notices.php:274
 #: includes/features/admin-menus/admin-menus-filters.php:528
 #: includes/features/admin-menus/admin-menus-filters.php:559
 #: includes/features/admin-menus/admin-menus-filters.php:609
-#: includes/features/admin-menus/admin-menus-filters.php:650
-#: includes/features/admin-menus/admin-menus-filters.php:704
+#: includes/features/admin-menus/admin-menus-filters.php:646
+#: includes/features/admin-menus/admin-menus-filters.php:700
 #: includes/features/frontend-features/frontend-features-action.php:41
 #: includes/features/frontend-features/frontend-features-action.php:110
 #: includes/features/restrict-profile-features.php:29
@@ -282,8 +284,8 @@ msgstr "Er is een fout opgetreden!"
 #: includes/features/admin-menus/admin-menus-filters.php:533
 #: includes/features/admin-menus/admin-menus-filters.php:564
 #: includes/features/admin-menus/admin-menus-filters.php:614
-#: includes/features/admin-menus/admin-menus-filters.php:655
-#: includes/features/admin-menus/admin-menus-filters.php:709
+#: includes/features/admin-menus/admin-menus-filters.php:651
+#: includes/features/admin-menus/admin-menus-filters.php:705
 msgid "Security check failed"
 msgstr "Beveiligingscontrole mislukt"
 
@@ -291,8 +293,8 @@ msgstr "Beveiligingscontrole mislukt"
 #: includes/features/admin-menus/admin-menus-filters.php:535
 #: includes/features/admin-menus/admin-menus-filters.php:566
 #: includes/features/admin-menus/admin-menus-filters.php:616
-#: includes/features/admin-menus/admin-menus-filters.php:657
-#: includes/features/admin-menus/admin-menus-filters.php:711
+#: includes/features/admin-menus/admin-menus-filters.php:653
+#: includes/features/admin-menus/admin-menus-filters.php:707
 msgid "Permission denied"
 msgstr "Rechten geweigerd"
 
@@ -449,9 +451,10 @@ msgid "Current Role"
 msgstr "Huidige rol"
 
 #: includes/admin-notices/admin-notices-settings.php:33
-#: includes/admin-notices/admin-notices.php:212
-#: includes/admin-notices/admin-notices.php:250
-#: includes/admin-notices/admin-notices.php:253
+#: includes/admin-notices/admin-notices.php:220
+#: includes/admin-notices/admin-notices.php:240
+#: includes/admin-notices/admin-notices.php:258
+#: includes/admin-notices/admin-notices.php:261
 #: includes/functions-admin.php:242
 #: includes/functions-admin.php:478
 #: includes/functions-admin.php:547
@@ -483,20 +486,20 @@ msgid "Switch Role"
 msgstr "Rol wisselen"
 
 #: includes/admin-notices/admin-notices-settings.php:61
-#: includes/admin-notices/admin-notices-settings.php:153
+#: includes/admin-notices/admin-notices-settings.php:159
 #: includes/features/admin-styles/admin-styles-ui.php:181
-#: includes/features/admin-styles/admin-styles-ui.php:843
+#: includes/features/admin-styles/admin-styles-ui.php:861
 #: includes/redirects/redirects.php:117
 #: includes/redirects/redirects.php:325
 msgid "Save for all Roles"
 msgstr "Bespaar voor alle rollen"
 
 #: includes/admin-notices/admin-notices-settings.php:65
-#: includes/admin-notices/admin-notices-settings.php:157
+#: includes/admin-notices/admin-notices-settings.php:163
 #: includes/features/admin-menus/admin-menus.php:133
 #: includes/features/admin-menus/admin-menus.php:733
 #: includes/features/admin-styles/admin-styles-ui.php:185
-#: includes/features/admin-styles/admin-styles-ui.php:847
+#: includes/features/admin-styles/admin-styles-ui.php:865
 #: includes/features/admin-styles/admin-styles.php:1204
 #, php-format
 msgid "Save for %s"
@@ -512,10 +515,11 @@ msgid "Enable %1$s access to the Admin Notices area."
 msgstr "Schakel %1$s toegang in tot het beheerder meldingen gebied."
 
 #: includes/admin-notices/admin-notices-settings.php:97
+#: includes/admin-notices/admin-notices-settings.php:100
 msgid "Notifications to remove from WordPress admin pages"
 msgstr "Meldingen verwijderen van WordPress beheer pagina's"
 
-#: includes/admin-notices/admin-notices-settings.php:114
+#: includes/admin-notices/admin-notices-settings.php:117
 #, php-format
 msgid ""
 "Select the notification types that should be hidden when a user in the %1$s "
@@ -524,16 +528,17 @@ msgstr ""
 "Selecteer de melding typen die moeten worden verborgen wanneer een "
 "gebruiker met de rol %1$s de WordPress beheerder schermen bekijkt."
 
-#: includes/admin-notices/admin-notices-settings.php:114
-#: includes/admin-notices/admin-notices-settings.php:137
+#: includes/admin-notices/admin-notices-settings.php:117
+#: includes/admin-notices/admin-notices-settings.php:143
 msgid "Click here for more on notice types."
 msgstr "Klik hier voor meer informatie over berichttypes."
 
-#: includes/admin-notices/admin-notices-settings.php:120
+#: includes/admin-notices/admin-notices-settings.php:123
+#: includes/admin-notices/admin-notices-settings.php:126
 msgid "Notifications to display in the Admin Notices area."
 msgstr "Meldingen die moeten worden weergegeven in het beheerder berichtengebied."
 
-#: includes/admin-notices/admin-notices-settings.php:137
+#: includes/admin-notices/admin-notices-settings.php:143
 msgid ""
 "Select the notification types that should be displayed in the Admin Notices "
 "area after been removed from the WordPress admin screens."
@@ -541,7 +546,7 @@ msgstr ""
 "Selecteer de typen meldingen die moeten worden weergegeven in het beheerder "
 "berichten gebied nadat ze zijn verwijderd uit de WordPress beheer schermen."
 
-#: includes/admin-notices/admin-notices-settings.php:171
+#: includes/admin-notices/admin-notices-settings.php:177
 msgid ""
 "Admin Notices allows you to clean up the WordPress admin area by organizing "
 "extra messages and advertisements into one place."
@@ -549,37 +554,37 @@ msgstr ""
 "Met beheerder berichten kun je het WordPress beheergebied opschonen door "
 "extra berichten en advertenties op één plaats te organiseren."
 
-#: includes/admin-notices/admin-notices-settings.php:173
-#: includes/features/admin-styles/admin-styles-ui.php:863
+#: includes/admin-notices/admin-notices-settings.php:179
+#: includes/features/admin-styles/admin-styles-ui.php:881
 msgid "Features include:"
 msgstr "Functies zijn onder meer:"
 
-#: includes/admin-notices/admin-notices-settings.php:175
+#: includes/admin-notices/admin-notices-settings.php:181
 msgid "Move selected notice types out of admin pages"
 msgstr "Verplaats geselecteerde berichttypes uit beheer pagina's"
 
-#: includes/admin-notices/admin-notices-settings.php:176
+#: includes/admin-notices/admin-notices-settings.php:182
 msgid "Show selected notices in a dedicated Admin Notices panel"
 msgstr "Geselecteerde berichten weergeven in een speciaal beheerder bericht paneel"
 
-#: includes/admin-notices/admin-notices-settings.php:177
+#: includes/admin-notices/admin-notices-settings.php:183
 msgid "Configure notice visibility by user role"
 msgstr "Zichtbaarheid van berichten configureren per gebruikersrol"
 
-#: includes/admin-notices/admin-notices-settings.php:179
-#: includes/admin.php:2073
-#: includes/features/admin-features.php:353
+#: includes/admin-notices/admin-notices-settings.php:185
+#: includes/admin.php:2091
+#: includes/features/admin-features.php:368
 #: includes/features/admin-menus/admin-menus.php:755
-#: includes/features/admin-styles/admin-styles-ui.php:870
-#: includes/features/editor-features.php:248
+#: includes/features/admin-styles/admin-styles-ui.php:888
+#: includes/features/editor-features.php:257
 #: includes/features/frontend-features/frontend-features.php:257
-#: includes/features/nav-menus.php:309
-#: includes/features/profile-features.php:261
+#: includes/features/nav-menus.php:321
+#: includes/features/profile-features.php:284
 #: includes/redirects/redirects.php:340
 msgid "View Documentation"
 msgstr "Bekijk documentatie"
 
-#: includes/admin-notices/admin-notices-settings.php:180
+#: includes/admin-notices/admin-notices-settings.php:186
 msgid "How to use Admin Notices"
 msgstr "Hoe beheerder meldingen te gebruiken"
 
@@ -611,39 +616,55 @@ msgstr ""
 "Dit bericht wordt verplaatst naar de tab \"Stille berichten\" en je "
 "ontvangt geen melding als het weer verschijnt."
 
-#: includes/admin-notices/admin-notices.php:237
+#: includes/admin-notices/admin-notices.php:87, fuzzy
+msgid "Help"
+msgstr "Help"
+
+#: includes/admin-notices/admin-notices.php:92
+msgid "Notice will be displayed on admin pages."
+msgstr "De melding wordt weergegeven op adminpagina’s."
+
+#: includes/admin-notices/admin-notices.php:93
+msgid "Notice moved to Silenced Notices."
+msgstr "Melding verplaatst naar Gedempte meldingen."
+
+#: includes/admin-notices/admin-notices.php:94
+msgid "Notice moved to Hidden Notices."
+msgstr "Melding verplaatst naar Verborgen meldingen."
+
+#: includes/admin-notices/admin-notices.php:245
 msgid "Hidden Notices"
 msgstr "Verborgen berichten"
 
-#: includes/admin-notices/admin-notices.php:241
+#: includes/admin-notices/admin-notices.php:249
 msgid "Silenced Notices"
 msgstr "Gedempte berichten"
 
-#: includes/admin-notices/admin-notices.php:251
+#: includes/admin-notices/admin-notices.php:259
 msgid "There are currently no admin notices."
 msgstr "Er zijn nu geen beheer berichten."
 
-#: includes/admin-notices/admin-notices.php:251
+#: includes/admin-notices/admin-notices.php:259
 msgid "Edit the settings."
 msgstr "Bewerk de instellingen."
 
-#: includes/admin-notices/admin-notices.php:274
+#: includes/admin-notices/admin-notices.php:283
 #: includes/manager.php:914
 #: includes/manager.php:938
 msgid "You do not have permission to manage admin notices."
 msgstr "Je hebt geen toestemming om beheer berichten te beheren."
 
-#: includes/admin-notices/admin-notices.php:276
+#: includes/admin-notices/admin-notices.php:285
 #: includes/features/frontend-features/frontend-features-action.php:56
 #: includes/features/frontend-features/frontend-features-action.php:119
 msgid "Invalid action. Reload this page and try again."
 msgstr "Ongeldige actie. Herlaad deze pagina en probeer het opnieuw."
 
-#: includes/admin-notices/admin-notices.php:278
+#: includes/admin-notices/admin-notices.php:287
 msgid "Invalid form."
 msgstr "Ongeldig formulier."
 
-#: includes/admin-notices/admin-notices.php:302
+#: includes/admin-notices/admin-notices.php:311
 msgid "Admin notice status updated successfully."
 msgstr "Beheerder bericht status succesvol geüpdatet."
 
@@ -824,23 +845,23 @@ msgid "Capability sections"
 msgstr "Rechten secties"
 
 #: includes/admin.php:730
-#: includes/admin.php:1258
-#: includes/admin.php:2167, fuzzy
+#: includes/admin.php:1264
+#: includes/admin.php:2185, fuzzy
 msgid "Multisite"
 msgstr "Multisite"
 
 #: includes/admin.php:734
-#: includes/admin.php:1262
+#: includes/admin.php:1268
 msgid "Admin"
 msgstr "Beheerder"
 
 #: includes/admin.php:820
-#: includes/admin.php:1707
+#: includes/admin.php:1721
 msgid "Invalid Capabilities"
 msgstr "Ongeldige rechten"
 
 #: includes/admin.php:826
-#: includes/admin.php:1855
+#: includes/admin.php:1869
 msgid "Additional"
 msgstr "Extra"
 
@@ -872,14 +893,14 @@ msgid "Filter by post type"
 msgstr "Filteren op berichttype"
 
 #: includes/admin.php:885
-#: includes/admin.php:1295
-#: includes/admin.php:1375
-#: includes/admin.php:1411
-#: includes/admin.php:1417
-#: includes/admin.php:1570
-#: includes/admin.php:1691
-#: includes/admin.php:1835
-#: includes/admin.php:2013
+#: includes/admin.php:1301
+#: includes/admin.php:1385
+#: includes/admin.php:1421
+#: includes/admin.php:1427
+#: includes/admin.php:1580
+#: includes/admin.php:1705
+#: includes/admin.php:1849
+#: includes/admin.php:2031
 msgid "check / uncheck / negate all"
 msgstr "aanvinken / uitvinken / alles ontkennen"
 
@@ -893,14 +914,14 @@ msgid "Toggle all %s capabilities"
 msgstr "Toggle alle %s rechten"
 
 #: includes/admin.php:998
-#: includes/pp-ui.php:263
-#: includes/pp-ui.php:342
+#: includes/pp-ui.php:265
+#: includes/pp-ui.php:345
 #, php-format
 msgid "The slug for this taxonomy is %s"
 msgstr "De slug voor deze taxonomie is %s"
 
 #: includes/admin.php:1000
-#: includes/pp-ui.php:163
+#: includes/pp-ui.php:164
 #, php-format
 msgid "The slug for this post type is %s"
 msgstr "De slug voor dit berichttype is %s"
@@ -910,30 +931,37 @@ msgstr "De slug voor dit berichttype is %s"
 msgid "Toggle all capabilities for %s"
 msgstr "Toggle alle rechten voor %s"
 
-#: includes/admin.php:1077
-#: includes/admin.php:1328
-#: includes/admin.php:1627
-#: includes/admin.php:1938
-#: includes/admin.php:1939
+#: includes/admin.php:1078
+#: includes/admin.php:1337
+#: includes/admin.php:1640
+#: includes/admin.php:1955
+#: includes/admin.php:1956
 #, php-format
 msgid "%s: assigned by Permission Group"
 msgstr "%s: toegewezen door Permissie Group"
 
 #: includes/admin.php:1080
-#: includes/admin.php:1330
-#: includes/admin.php:1629
-#: includes/admin.php:1756
-#: includes/admin.php:1941
+#: includes/admin.php:1336
+#: includes/admin.php:1639
+#: includes/admin.php:1954
+msgid "(via Permission Group)"
+msgstr "(via machtigingsgroep)"
+
+#: includes/admin.php:1082
+#: includes/admin.php:1339
+#: includes/admin.php:1642
+#: includes/admin.php:1770
+#: includes/admin.php:1958
 #, php-format
 msgid "This capability is %s"
 msgstr "Dit recht is %s"
 
-#: includes/admin.php:1111
+#: includes/admin.php:1116
 #, php-format
 msgid "This capability is controlled by %s"
 msgstr "Deze rechten worden beheerd door %s"
 
-#: includes/admin.php:1114
+#: includes/admin.php:1119
 #, php-format
 msgid ""
 "This capability is controlled by %s Use the sidebar settings to allow this "
@@ -942,16 +970,20 @@ msgstr ""
 "Dit recht worden geregeld door %s Gebruik de zijbalk instellingen om dit "
 "onafhankelijk te kunnen regelen."
 
-#: includes/admin.php:1131
+#: includes/admin.php:1137
 msgid "Use the sidebar settings to allow this to be controlled independently."
 msgstr "Gebruik de zijbalk instellingen om dit onafhankelijk te kunnen beheren."
 
-#: includes/admin.php:1133
-#: includes/admin.php:1137
+#: includes/admin.php:1139
+#: includes/admin.php:1143
 msgid "This capability is not available for this post type."
 msgstr "Deze rechten zijn niet beschikbaar voor dit berichttype."
 
-#: includes/admin.php:1201
+#: includes/admin.php:1145
+msgid "Not available"
+msgstr "Niet beschikbaar"
+
+#: includes/admin.php:1207
 msgid ""
 "Admin listing access is normally provided by the \"Edit\" capabilities. "
 "These \"List\" capabilities only apply if the corresponding \"Edit\" "
@@ -963,62 +995,66 @@ msgstr ""
 "als de corresponderende \"Bewerken\" rechten ontbreken. Deze \"Lijst\" "
 "rechten kunnen ook toegang verlenen, maar niet weigeren."
 
-#: includes/admin.php:1280
-#: includes/admin.php:1396
-#: includes/admin.php:1555
-#: includes/admin.php:1825
+#: includes/admin.php:1286
+#: includes/admin.php:1406
+#: includes/admin.php:1565
+#: includes/admin.php:1839
 msgid "Filter capabilities in this section"
 msgstr "Rechten filteren in deze sectie"
 
-#: includes/admin.php:1281
-#: includes/admin.php:1397
-#: includes/admin.php:1556
-#: includes/admin.php:1826
+#: includes/admin.php:1287
+#: includes/admin.php:1407
+#: includes/admin.php:1566
+#: includes/admin.php:1840
 msgid "Filter by capability"
 msgstr "Filteren op rechten"
 
-#: includes/admin.php:1284
-#: includes/admin.php:1400
-#: includes/admin.php:1559
-#: includes/admin.php:1829
+#: includes/admin.php:1290
+#: includes/admin.php:1410
+#: includes/admin.php:1569
+#: includes/admin.php:1843
 msgid "No results found. Please try again with a different word."
 msgstr "Geen resultaten gevonden. Probeer het opnieuw met een ander woord."
 
-#: includes/admin.php:1295
-#: includes/admin.php:1375
-#: includes/admin.php:1411
-#: includes/admin.php:1417
-#: includes/admin.php:1570
-#: includes/admin.php:1691
-#: includes/admin.php:1835
-#: includes/admin.php:2013
+#: includes/admin.php:1301
+#: includes/admin.php:1385
+#: includes/admin.php:1421
+#: includes/admin.php:1427
+#: includes/admin.php:1580
+#: includes/admin.php:1705
+#: includes/admin.php:1849
+#: includes/admin.php:2031
 msgid "Capability Name"
 msgstr "Rechten naam"
 
-#: includes/admin.php:1392
+#: includes/admin.php:1402
 msgid "WordPress Core Capabilities"
 msgstr "WordPress core rechten"
 
-#: includes/admin.php:1533
-#: includes/admin.php:1591
+#: includes/admin.php:1543
+#: includes/admin.php:1601
 #: includes/features/admin-styles/admin-styles.php:2093
 #: includes/roles/class/class-pp-roles-admin.php:106
 msgid "General"
 msgstr "Algemeen"
 
-#: includes/admin.php:1551
+#: includes/admin.php:1561
 #, php-format
 msgid "Plugin Capabilities &ndash; %s"
 msgstr "Plugin rechten &ndash; %s"
 
-#: includes/admin.php:1633
+#: includes/admin.php:1646
+msgid "More information"
+msgstr "Meer informatie"
+
+#: includes/admin.php:1646
 #, php-format
 msgid "The User Testing feature also requires the %1$s edit_users %2$s capability."
 msgstr ""
 "De functie voor gebruiker testen vereist ook de rechten %1$s edit_users "
 "%2$s."
 
-#: includes/admin.php:1712
+#: includes/admin.php:1726
 msgid ""
 "The following entries have no effect. Please assign desired capabilities on "
 "the Editing / Deletion / Private tabs."
@@ -1026,75 +1062,75 @@ msgstr ""
 "De volgende invoer heeft geen effect. Wijs de gewenste rechten toe op de "
 "tabs bewerken / verwijderen / privé."
 
-#: includes/admin.php:1821
+#: includes/admin.php:1835
 msgid "Additional Capabilities"
 msgstr "Aanvullende rechten"
 
-#: includes/admin.php:2006
+#: includes/admin.php:2024
 msgid "You have no additional capabilities."
 msgstr "Je hebt geen extra rechten."
 
-#: includes/admin.php:2027
+#: includes/admin.php:2045
 msgid "Capabilities allows you change the permissions for any user role."
 msgstr ""
 "Met rechten ben je in staat om de machtigingen voor elke gebruikersrol te "
 "wijzigen."
 
-#: includes/admin.php:2028
+#: includes/admin.php:2046
 #, php-format
 msgid "%1$s = Capability granted %2$s"
 msgstr "%1$s = Rechten verleend %2$s"
 
-#: includes/admin.php:2028
-#: includes/admin.php:2029
-#: includes/admin.php:2030
-#: includes/features/admin-features.php:348
-#: includes/features/admin-features.php:350
+#: includes/admin.php:2046
+#: includes/admin.php:2047
+#: includes/admin.php:2048
+#: includes/features/admin-features.php:363
+#: includes/features/admin-features.php:365
 #: includes/features/admin-menus/admin-menus.php:750
 #: includes/features/admin-menus/admin-menus.php:752
-#: includes/features/editor-features.php:243
-#: includes/features/editor-features.php:245
+#: includes/features/editor-features.php:252
+#: includes/features/editor-features.php:254
 #: includes/features/frontend-features/frontend-features.php:252
 #: includes/features/frontend-features/frontend-features.php:254
-#: includes/features/nav-menus.php:304
-#: includes/features/nav-menus.php:306
-#: includes/features/profile-features.php:256
-#: includes/features/profile-features.php:258
+#: includes/features/nav-menus.php:316
+#: includes/features/nav-menus.php:318
+#: includes/features/profile-features.php:279
+#: includes/features/profile-features.php:281
 msgid "usage key"
 msgstr "gebruikssleutel"
 
-#: includes/admin.php:2029
+#: includes/admin.php:2047
 #, php-format
 msgid "%1$s = Capability not granted %2$s"
 msgstr "%1$s = Rechten niet verleend %2$s"
 
-#: includes/admin.php:2030
+#: includes/admin.php:2048
 #, php-format
 msgid "%1$s = Capability denied, even if granted by another role %2$s"
 msgstr "%1$s = Rechten geweigerd, zelfs indien toegekend door een andere rol %2$s"
 
-#: includes/admin.php:2038
+#: includes/admin.php:2056
 #, php-format
 msgid "You can also configure this role as a %sPermission Group%s."
 msgstr "Je kunt deze rol ook configureren als een %sRechten groep%s."
 
-#: includes/admin.php:2058
+#: includes/admin.php:2076
 msgid "How to use Capabilities"
 msgstr "Hoe rechten te gebruiken"
 
-#: includes/admin.php:2061
+#: includes/admin.php:2079
 msgid "Toggle How to use Capabilities panel"
 msgstr "Toggle Hoe je rechten gebruikt paneel"
 
-#: includes/admin.php:2097
+#: includes/admin.php:2115
 msgid "Capabilities is Safe to Use"
 msgstr "Rechten is veilig om te gebruiken"
 
-#: includes/admin.php:2100
+#: includes/admin.php:2118
 msgid "Toggle Capabilities is Safe to Use panel"
 msgstr "Toggle rechten is veilig te gebruiken paneel"
 
-#: includes/admin.php:2111
+#: includes/admin.php:2129
 msgid ""
 "WordPress stores role capabilities in your database, where they remain even "
 "if the plugin is deactivated."
@@ -1102,7 +1138,7 @@ msgstr ""
 "WordPress slaat rolrechten op in je database, waar ze blijven, zelfs als de "
 "plugin is gedeactiveerd."
 
-#: includes/admin.php:2112
+#: includes/admin.php:2130
 msgid ""
 "Whenever you use PublishPress Capabilities to save changes, it also creates "
 "a backup which you can use to restore a previous configuration."
@@ -1111,40 +1147,40 @@ msgstr ""
 "slaan, maakt het ook een back-up die je kunt gebruiken om een eerdere "
 "configuratie te herstellen."
 
-#: includes/admin.php:2115
+#: includes/admin.php:2133
 msgid "Go to the Backup feature"
 msgstr "Ga naar de Back-up functie"
 
-#: includes/admin.php:2135
+#: includes/admin.php:2153
 msgid "Add a New Capability"
 msgstr "Nieuwe rechten toevoegen"
 
-#: includes/admin.php:2138
+#: includes/admin.php:2156
 msgid "Toggle Add a New Capability panel"
 msgstr "Toggle een nieuw rechten toevoegen paneel"
 
-#: includes/admin.php:2145
+#: includes/admin.php:2163
 msgid "New capability name"
 msgstr "Nieuwe rechten naam"
 
-#: includes/admin.php:2147
+#: includes/admin.php:2165
 msgid "Add to role"
 msgstr "Toevoegen aan rol"
 
-#: includes/admin.php:2150
+#: includes/admin.php:2168
 msgid "New capabilities are controlled on the Additonal tab."
 msgstr "Nieuwe rechten worden geregeld op de Extra tab."
 
-#: includes/admin.php:2170
+#: includes/admin.php:2188
 msgid "Toggle Multisite panel"
 msgstr "Toggle Multisite paneel"
 
-#: includes/admin.php:2208
+#: includes/admin.php:2226
 #: includes/user-capabilities-view.php:169
 msgid "PublishPress Permissions"
 msgstr "PublishPress permissies"
 
-#: includes/admin.php:2210
+#: includes/admin.php:2228
 msgid ""
 "Automatically define type-specific capabilities for your custom post types "
 "and taxonomies"
@@ -1152,41 +1188,41 @@ msgstr ""
 "Defini&euml;er automatisch type-specifieke rechten voor je eigen "
 "berichttypen en classificaties"
 
-#: includes/admin.php:2211
+#: includes/admin.php:2229
 msgid "Watch the post type capabilities tutorial"
 msgstr "De berichttype rechten handleiding bekijken"
 
-#: includes/admin.php:2214
+#: includes/admin.php:2232
 msgid "Assign standard WP roles supplementally for a specific post type"
 msgstr "Ken extra standaard WP rollen toe voor een specifiek berichttype"
 
-#: includes/admin.php:2215
+#: includes/admin.php:2233
 msgid "Watch the supplemental role tutorial"
 msgstr "Bekijk de handleiding voor de aanvullende rol"
 
-#: includes/admin.php:2218
+#: includes/admin.php:2236
 msgid ""
 "Assign custom WP roles supplementally for a specific post type "
 "<em>(Pro)</em>"
 msgstr "Ken eigen extra WP rollen toe voor een specifiek berichttype <em>(Pro)</em>"
 
-#: includes/admin.php:2222
+#: includes/admin.php:2240
 msgid "Customize reading permissions per-category or per-post"
 msgstr "Pas lees permissies aan per categorie of per bericht"
 
-#: includes/admin.php:2223
+#: includes/admin.php:2241
 msgid "Watch the category permissions tutorial"
 msgstr "Bekijk de handleiding voor de categorie rechten"
 
-#: includes/admin.php:2226
+#: includes/admin.php:2244
 msgid "Customize editing permissions per-category or per-post <em>(Pro)</em>"
 msgstr "Pas bewerking permissies aan per categorie of per bericht <em>(Pro)</em>"
 
-#: includes/admin.php:2227
+#: includes/admin.php:2245
 msgid "Watch the page editing permissions tutorial"
 msgstr "De pagina bewerken rechten handleiding bekijken"
 
-#: includes/admin.php:2230
+#: includes/admin.php:2248
 msgid ""
 "Custom Post Visibility statuses, fully implemented throughout wp-admin "
 "<em>(Pro)</em>"
@@ -1194,11 +1230,11 @@ msgstr ""
 "Aangepaste bericht zichtbaarheid statussen, volledig ge&iuml;mplementeer "
 "via wp-admin <em>(Pro)</em>"
 
-#: includes/admin.php:2231
+#: includes/admin.php:2249
 msgid "Watch the custom post visibility tutorial"
 msgstr "Bekijk de handleiding voor de zichtbaarheid van aangepaste berichten"
 
-#: includes/admin.php:2234
+#: includes/admin.php:2252
 msgid ""
 "Custom Moderation statuses for access-controlled, multi-step publishing "
 "workflow <em>(Pro)</em>"
@@ -1206,19 +1242,19 @@ msgstr ""
 "Aangepaste moderatie statussen voor multi-step publicatie workflow met "
 "toegangscontrole <em>(Pro)</em>"
 
-#: includes/admin.php:2235
+#: includes/admin.php:2253
 msgid "Watch the multi-step moderation tutorial"
 msgstr "De multi-stap moderatie handleiding bekijken"
 
-#: includes/admin.php:2238
+#: includes/admin.php:2256
 msgid "Regulate permissions for Edit Flow post statuses <em>(Pro)</em>"
 msgstr "Beheer permissies voor Edit Flow bericht statussen <em>(Pro)</em>"
 
-#: includes/admin.php:2239
+#: includes/admin.php:2257
 msgid "Watch the Edit Flow integration tutorial"
 msgstr "De Flow integratie bewerken handleiding bekijken"
 
-#: includes/admin.php:2242
+#: includes/admin.php:2260
 msgid ""
 "Customize the moderated editing of published content with Revisionary or "
 "Post Forking <em>(Pro)</em>"
@@ -1226,11 +1262,11 @@ msgstr ""
 "Verander de aangepaste bewerking van gepubliceerde inhoud met Revisionary "
 "of Post Forking <em>(Pro)</em>"
 
-#: includes/admin.php:2243
+#: includes/admin.php:2261
 msgid "Watch the published content revisions tutorial"
 msgstr "De gepubliceerde content revisies handleiding bekijken"
 
-#: includes/admin.php:2246
+#: includes/admin.php:2264
 msgid ""
 "Grant Spectator, Participant or Moderator access to specific bbPress forums "
 "<em>(Pro)</em>"
@@ -1238,45 +1274,45 @@ msgstr ""
 "Verleen Toeschouwer, Deelnemer of Moderator toegang tot specifieke bbPress "
 "forums <em>(Pro)</em>"
 
-#: includes/admin.php:2250
+#: includes/admin.php:2268
 msgid "Grant supplemental content permissions to a BuddyPress group <em>(Pro)</em>"
 msgstr ""
 "Verleen aanvullende inhoud permissies aan een BuddyPress groep "
 "<em>(Pro)</em>"
 
-#: includes/admin.php:2251
+#: includes/admin.php:2269
 msgid "Watch the BuddyPress content permissions tutorial"
 msgstr "Bekijk de handleiding voor de BuddyPress content rechten"
 
-#: includes/admin.php:2254
+#: includes/admin.php:2272
 msgid "WPML integration to mirror permissions to translations <em>(Pro)</em>"
 msgstr "WPML integratie om permissies door te zetten naar vertalingen <em>(Pro)</em>"
 
-#: includes/admin.php:2258
+#: includes/admin.php:2276
 msgid "Member support forum"
 msgstr "Forum voor ledenondersteuning"
 
-#: includes/admin.php:2265
+#: includes/admin.php:2283
 #, php-format
 msgid "%1$sgrab%2$s %3$s"
 msgstr "%1$shaal op%2$s %3$s"
 
-#: includes/admin.php:2265
+#: includes/admin.php:2283
 #, php-format
 msgid "%s (free install)"
 msgstr "%s (gratis installatie)"
 
-#: includes/admin.php:2267
+#: includes/admin.php:2285
 #, php-format
 msgid "%1$sbuy%2$s %3$s"
 msgstr "%1$skoop%2$s %3$s"
 
-#: includes/admin.php:2267
+#: includes/admin.php:2285
 #, php-format
 msgid "%s info/purchase"
 msgstr "%s info/aankoop"
 
-#: includes/admin.php:2300
+#: includes/admin.php:2324
 msgid ""
 "Role level is mostly deprecated. However, it still determines eligibility "
 "for Post Author assignment and limits the application of user editing "
@@ -1286,31 +1322,31 @@ msgstr ""
 "mogelijkheden voor bericht auteur toewijzing en beperkt de toepassing van "
 "rechten voor het aanpassen van gebruikers."
 
-#: includes/admin.php:2302
+#: includes/admin.php:2326
 msgid "Level:"
 msgstr "Niveau:"
 
-#: includes/admin.php:2346
+#: includes/admin.php:2370
 msgid "Create this role definition in new (future) sites"
 msgstr "Maak deze rol definitie aan in nieuwe (toekomstige) sites"
 
-#: includes/admin.php:2346
+#: includes/admin.php:2370
 msgid "Include in new sites."
 msgstr "Opnemen in nieuwe sites."
 
-#: includes/admin.php:2349
+#: includes/admin.php:2373
 msgid "Copy / update this role definition to all sites now"
 msgstr "Kopieer / update deze rol definities naar alle sites"
 
-#: includes/admin.php:2349
+#: includes/admin.php:2373
 msgid "Sync role to all sites."
 msgstr "Synchroniseer de rol naar alle sites."
 
-#: includes/admin.php:2352
+#: includes/admin.php:2376
 msgid "Copy option settings to all sites now"
 msgstr "Kopieer de optie instellingen nu naar alle sites"
 
-#: includes/admin.php:2352
+#: includes/admin.php:2376
 msgid "Sync options to all sites."
 msgstr "Synchroniseer opties naar alle sites."
 
@@ -1349,7 +1385,7 @@ msgstr[1] "%d automatische back-ups verwijderd."
 
 #: includes/backup-handler.php:139
 msgid "Auto-backup deleted."
-msgstr "Automatische back-up verwijderd."
+msgstr "Auto-back-up verwijderd."
 
 #: includes/backup-handler.php:144
 msgid "No additional auto-backups could be deleted."
@@ -1368,11 +1404,13 @@ msgstr "Terugzetten mislukt. Geen back-up gevonden."
 
 #: includes/backup-handler.php:177
 msgid "Restore failed. No valid role backup found."
-msgstr "Herstellen mislukt. Er is geen geldige rolback-up gevonden."
+msgstr "Terugzetten mislukt. Geen geldige rolback-up gevonden."
 
 #: includes/backup-handler.php:181
 msgid "You do not have permission to restore protected role capabilities."
-msgstr "Je hebt geen toestemming om de beschermde rolmogelijkheden te herstellen."
+msgstr ""
+"Je hebt geen toestemming om de rechten van de beschermde rol terug te "
+"zetten."
 
 #: includes/backup-handler.php:189
 msgid "Roles and Capabilities restored from initial backup."
@@ -1380,11 +1418,11 @@ msgstr "Rollen en rechten teruggezet uit de eerste back-up."
 
 #: includes/backup-handler.php:203
 msgid "You do not have permission to restore Admin Menus settings."
-msgstr "Je hebt geen toestemming om de instellingen van adminmenu's te herstellen."
+msgstr "Je hebt geen toestemming om de beheermenu instellingen terug te zetten."
 
 #: includes/backup-handler.php:204
 msgid "You do not have permission to restore these feature settings."
-msgstr "Je hebt geen toestemming om deze functie-instellingen te herstellen."
+msgstr "Je hebt geen toestemming om deze functiestellingen terug te zetten."
 
 #: includes/backup-handler.php:230
 #, php-format
@@ -1416,11 +1454,11 @@ msgstr ""
 
 #: includes/backup-handler.php:317
 msgid "You do not have permission to import Admin Menus settings."
-msgstr "Je hebt geen toestemming om de instellingen van adminmenu's te importeren."
+msgstr "Je hebt geen toestemming om beheermenu instellingen te importeren."
 
 #: includes/backup-handler.php:318
 msgid "You do not have permission to import these feature settings."
-msgstr "Je hebt geen toestemming om deze functie-instellingen te importeren."
+msgstr "Je hebt geen toestemming om deze instellingen te importeren."
 
 #: includes/backup-handler.php:366
 #, php-format
@@ -1565,14 +1603,14 @@ msgstr "Verwijderen"
 #: includes/features/admin-menus/admin-menus.php:502
 #: includes/features/admin-menus/admin-menus.php:642
 #: includes/features/admin-menus/admin-menus.php:659
-#: includes/features/admin-styles/admin-styles-ui.php:474
-#: includes/features/admin-styles/admin-styles-ui.php:489
+#: includes/features/admin-styles/admin-styles-ui.php:491
+#: includes/features/admin-styles/admin-styles-ui.php:507
 msgid "Cancel"
 msgstr "Annuleren"
 
 #: includes/backup.php:189
 msgid "Delete All Auto-backups"
-msgstr "Alle automatische back-ups verwijderen"
+msgstr "Alle auto-back-ups verwijderen"
 
 #: includes/backup.php:195
 #. translators: %d: number of available auto-backups.
@@ -1581,8 +1619,8 @@ msgid ""
 "Delete all %d auto-backups? The initial backup and the manual backup are "
 "kept."
 msgstr ""
-"Alle %d automatische back-ups verwijderen? De eerste back-up en de "
-"handmatige back-up blijven behouden."
+"Alle %d auto-back-ups verwijderen? De initiële back-up en de handmatige "
+"back-up worden bewaard."
 
 #: includes/backup.php:217
 msgid "Show changes from current roles only"
@@ -1614,15 +1652,15 @@ msgstr "%s (niveau %s)"
 #: includes/backup.php:286
 #: includes/backup.php:319
 msgid "(will be added)"
-msgstr "(wordt toegevoegd)"
+msgstr "(zal toegevoegd worden)"
 
 #: includes/backup.php:320
 msgid "(will be removed)"
-msgstr "(wordt verwijderd)"
+msgstr "(zal verwijderd worden)"
 
 #: includes/backup.php:321
 msgid "(will be denied)"
-msgstr "(wordt geweigerd)"
+msgstr "(zal geweigerd worden)"
 
 #: includes/backup.php:333
 msgid "No changes"
@@ -1634,7 +1672,7 @@ msgstr "Herstel WordPress standaard waarden"
 
 #: includes/backup.php:351
 #: includes/backup.php:432
-#: includes/features/profile-features.php:246
+#: includes/features/profile-features.php:269
 msgid "Warning:"
 msgstr "Waarschuwing:"
 
@@ -1745,9 +1783,15 @@ msgstr ""
 msgid "Admin Feature Restrictions"
 msgstr "Beperkingen beheerdersfuncties"
 
-#: includes/features/admin-features.php:176
+#: includes/features/admin-features.php:96
+msgid "Admin Feature sections"
+msgstr "Admin-functiesecties"
+
+#: includes/features/admin-features.php:190
 #: includes/features/admin-menus/admin-menus.php:264
 #: includes/features/admin-menus/admin-menus.php:287
+#: includes/features/frontend-features/frontend-features.php:171
+#: includes/features/frontend-features/frontend-features.php:188
 #: includes/features/nav-menus.php:128
 #: includes/features/nav-menus.php:148
 #: includes/features/profile-features.php:111
@@ -1755,25 +1799,33 @@ msgstr "Beperkingen beheerdersfuncties"
 msgid "Toggle all"
 msgstr "Toggle alles"
 
-#: includes/features/admin-features.php:251
+#: includes/features/admin-features.php:265
 msgid "Wildcard enabled"
 msgstr "Wildcard ingeschakeld"
 
-#: includes/features/admin-features.php:253
+#: includes/features/admin-features.php:267
 msgid "URL targeted"
 msgstr "URL gericht"
 
-#: includes/features/admin-features.php:255, fuzzy
+#: includes/features/admin-features.php:269, fuzzy
 msgid "URL wildcard"
 msgstr "URL wildcard"
 
-#: includes/features/admin-features.php:278
-#: includes/features/editor-features-classic.php:123
-#: includes/features/editor-features-gutenberg.php:120
+#: includes/features/admin-features.php:292
+#: includes/features/editor-features-classic.php:124
+#: includes/features/editor-features-gutenberg.php:121
 msgid "Edit"
 msgstr "Bewerk"
 
-#: includes/features/admin-features.php:346
+#: includes/features/admin-features.php:296
+#: includes/features/editor-features-classic.php:128
+#: includes/features/editor-features-gutenberg.php:125
+#: includes/features/frontend-features/frontend-features-ui.php:275
+#, php-format
+msgid "Delete %s"
+msgstr "%s verwijderen"
+
+#: includes/features/admin-features.php:361
 #: includes/functions-admin.php:438
 msgid ""
 "Admin Features allows you to remove elements from the admin area and "
@@ -1782,55 +1834,55 @@ msgstr ""
 "Beheerder functies staan je toe elementen te verwijderen uit het beheer "
 "gebied en de toolbar."
 
-#: includes/features/admin-features.php:349
+#: includes/features/admin-features.php:364
 #: includes/features/admin-menus/admin-menus.php:751
-#: includes/features/editor-features.php:244
+#: includes/features/editor-features.php:253
 #: includes/features/frontend-features/frontend-features.php:253
-#: includes/features/nav-menus.php:305
-#: includes/features/profile-features.php:257
+#: includes/features/nav-menus.php:317
+#: includes/features/profile-features.php:280
 msgid "No change"
 msgstr "Geen wijziging"
 
-#: includes/features/admin-features.php:351
+#: includes/features/admin-features.php:366
 #: includes/features/admin-menus/admin-menus.php:753
-#: includes/features/editor-features.php:246
-#: includes/features/nav-menus.php:307
-#: includes/features/profile-features.php:259
+#: includes/features/editor-features.php:255
+#: includes/features/nav-menus.php:319
+#: includes/features/profile-features.php:282
 msgid "This feature is denied"
 msgstr "Deze functie wordt geweigerd"
 
-#: includes/features/admin-features.php:354
+#: includes/features/admin-features.php:369
 msgid "How to use Admin Features"
 msgstr "Hoe beheerfuncties te gebruiken"
 
-#: includes/features/admin-features.php:358
+#: includes/features/admin-features.php:373
 msgid "Admin Features Settings"
 msgstr "Admin functies instellingen"
 
-#: includes/features/admin-features.php:360
-#: includes/features/admin-features.php:361
+#: includes/features/admin-features.php:375
+#: includes/features/admin-features.php:376
 #: includes/features/admin-menus/admin-menus.php:762
 msgid "Hide Submenus"
 msgstr "Submenu's verbergen"
 
-#: includes/features/admin-menus/admin-menus-controller.php:80
-#: includes/features/admin-menus/admin-menus-controller.php:124
+#: includes/features/admin-menus/admin-menus-controller.php:109
+#: includes/features/admin-menus/admin-menus-controller.php:153
 msgid "You do not have permission to manage menu restrictions."
 msgstr "Je hebt geen rechten om menu beperkingen te beheren."
 
-#: includes/features/admin-menus/admin-menus-controller.php:85
+#: includes/features/admin-menus/admin-menus-controller.php:114
 msgid "You do not have permission to manage menu restrictions for this role."
-msgstr "U hebt geen toestemming om menu-beperkingen voor deze rol te beheren."
+msgstr "Je hebt geen toestemming om de menu beperkingen voor deze rol te beheren."
 
-#: includes/features/admin-menus/admin-menus-controller.php:130
+#: includes/features/admin-menus/admin-menus-controller.php:159
 msgid "You do not have permission to manage menu restrictions for any role."
-msgstr "U hebt geen toestemming om menu-beperkingen voor een rol te beheren."
+msgstr "Je hebt geen toestemming om de menu beperkingen voor een rol te beheren."
 
-#: includes/features/admin-menus/admin-menus-controller.php:197
+#: includes/features/admin-menus/admin-menus-controller.php:228
 msgid "Settings updated for all editable roles."
-msgstr "Instellingen bijgewerkt voor alle bewerkbare rollen."
+msgstr "Instellingen geüpdatet voor alle bewerkbare rollen."
 
-#: includes/features/admin-menus/admin-menus-controller.php:203
+#: includes/features/admin-menus/admin-menus-controller.php:234
 #: includes/manager.php:721
 #: includes/manager.php:774
 #: includes/manager.php:870
@@ -1841,39 +1893,39 @@ msgstr "Instellingen bijgewerkt voor alle bewerkbare rollen."
 msgid "Settings updated."
 msgstr "Instellingen geüpdatet."
 
-#: includes/features/admin-menus/admin-menus-controller.php:222
+#: includes/features/admin-menus/admin-menus-controller.php:253
 msgid "Saving Menu Order..."
 msgstr "Menu bestellen opslaan..."
 
-#: includes/features/admin-menus/admin-menus-controller.php:223
+#: includes/features/admin-menus/admin-menus-controller.php:254
 msgid "Saving Menu Name..."
 msgstr "Menu naam opslaan..."
 
-#: includes/features/admin-menus/admin-menus-controller.php:224
+#: includes/features/admin-menus/admin-menus-controller.php:255
 msgid "Menu Name can not be empty."
 msgstr "Menu naam kan niet leeg zijn."
 
-#: includes/features/admin-menus/admin-menus-controller.php:225
+#: includes/features/admin-menus/admin-menus-controller.php:256
 msgid "Change Icon"
 msgstr "Icoon wijzigen"
 
-#: includes/features/admin-menus/admin-menus-controller.php:226
+#: includes/features/admin-menus/admin-menus-controller.php:257
 msgid "Search icons..."
 msgstr "Iconen zoeken..."
 
-#: includes/features/admin-menus/admin-menus-controller.php:227
+#: includes/features/admin-menus/admin-menus-controller.php:258
 msgid "Menu icon updated"
 msgstr "Menu icoon geüpdatet"
 
-#: includes/features/admin-menus/admin-menus-controller.php:228
+#: includes/features/admin-menus/admin-menus-controller.php:259
 msgid "Error updating menu icon"
 msgstr "Fout bij het updaten van het menu icoon"
 
-#: includes/features/admin-menus/admin-menus-controller.php:229
+#: includes/features/admin-menus/admin-menus-controller.php:261
 msgid "Duplicate menu with this Menu URL already exists"
 msgstr "Menu dupliceren met deze menu URL bestaat al"
 
-#: includes/features/admin-menus/admin-menus-controller.php:230
+#: includes/features/admin-menus/admin-menus-controller.php:262
 msgid "Duplicate submenu with the menu url already exist"
 msgstr "Submenu dupliceren met de menu URL bestaat al"
 
@@ -1893,32 +1945,34 @@ msgstr "Beheermenu cache reset succesvol. Pagina wordt herladen..."
 msgid "Admin Menu reset successfully. Reloading page..."
 msgstr "Beheermenu reset succesvol. Pagina wordt herladen..."
 
-#: includes/features/admin-menus/admin-menus-filters.php:639
+#: includes/features/admin-menus/admin-menus-filters.php:635
 msgid "Menu deleted successfully."
 msgstr "Menu verwijderd succesvol."
 
-#: includes/features/admin-menus/admin-menus-filters.php:667
-#: includes/features/admin-menus/admin-menus-filters.php:716
+#: includes/features/admin-menus/admin-menus-filters.php:663
+#: includes/features/admin-menus/admin-menus-filters.php:712
 msgid "Invalid data"
 msgstr "Ongeldige gegevens"
 
-#: includes/features/admin-menus/admin-menus-filters.php:672
+#: includes/features/admin-menus/admin-menus-filters.php:668
 msgid "You do not have permission to rename menus for the selected roles."
-msgstr "U hebt geen toestemming om menu's te hernoemen voor de geselecteerde rollen."
+msgstr ""
+"Je hebt geen toestemming om de menu's voor de geselecteerde rollen te "
+"hernoemen."
 
-#: includes/features/admin-menus/admin-menus-filters.php:688
+#: includes/features/admin-menus/admin-menus-filters.php:684
 msgid "Menu Name Updated for all editable roles."
-msgstr "Menunaam bijgewerkt voor alle bewerkbare rollen."
+msgstr "Menu-naam geüpdatet voor alle bewerkbare rollen."
 
-#: includes/features/admin-menus/admin-menus-filters.php:689
+#: includes/features/admin-menus/admin-menus-filters.php:685
 msgid "Menu Name Updated."
 msgstr "Menu naam geüpdatet."
 
-#: includes/features/admin-menus/admin-menus-filters.php:720
+#: includes/features/admin-menus/admin-menus-filters.php:716
 msgid "Menu Order Updated."
 msgstr "Menu bestellen geüpdatet."
 
-#: includes/features/admin-menus/admin-menus-functions.php:65
+#: includes/features/admin-menus/admin-menus-functions.php:138
 #: includes/functions.php:805
 msgid "You do not have permission to access this page."
 msgstr "Je hebt geen toestemming om deze pagina te openen."
@@ -2003,7 +2057,7 @@ msgid "Empty Space"
 msgstr "Lege ruimte"
 
 #: includes/features/admin-menus/admin-menus.php:196
-#: includes/features/admin-styles/admin-styles-ui.php:397
+#: includes/features/admin-styles/admin-styles-ui.php:409
 msgid "Text"
 msgstr "Tekst"
 
@@ -2205,10 +2259,10 @@ msgid "Custom style not found."
 msgstr "Aangepaste stijl niet gevonden."
 
 #: includes/features/admin-styles/admin-styles-ui.php:55
-#: includes/features/admin-styles/admin-styles-ui.php:654
-#: includes/features/admin-styles/admin-styles-ui.php:655
-#: includes/features/admin-styles/admin-styles-ui.php:741
-#: includes/features/admin-styles/admin-styles-ui.php:742
+#: includes/features/admin-styles/admin-styles-ui.php:672
+#: includes/features/admin-styles/admin-styles-ui.php:673
+#: includes/features/admin-styles/admin-styles-ui.php:759
+#: includes/features/admin-styles/admin-styles-ui.php:760
 #: includes/features/admin-styles/admin-styles.php:2378
 #: includes/features/admin-styles/admin-styles.php:2616
 msgid "Default"
@@ -2248,6 +2302,7 @@ msgid "Value"
 msgstr "Waarde"
 
 #: includes/features/admin-styles/admin-styles-ui.php:216
+#: includes/features/admin-styles/admin-styles-ui.php:245
 msgid "Admin Color Scheme"
 msgstr "Kleurenschema beheren"
 
@@ -2267,19 +2322,19 @@ msgstr "Begin met een template"
 msgid "Blank Template"
 msgstr "Blanco template"
 
-#: includes/features/admin-styles/admin-styles-ui.php:237
+#: includes/features/admin-styles/admin-styles-ui.php:239
 msgid "Add Custom Style"
 msgstr "Stijl toevoegen"
 
-#: includes/features/admin-styles/admin-styles-ui.php:267
+#: includes/features/admin-styles/admin-styles-ui.php:270
 msgid "Edit custom style"
 msgstr "Aangepaste stijl bewerken"
 
-#: includes/features/admin-styles/admin-styles-ui.php:315
+#: includes/features/admin-styles/admin-styles-ui.php:318
 msgid "Edit Color Style"
 msgstr "Kleurstijl bewerken"
 
-#: includes/features/admin-styles/admin-styles-ui.php:318
+#: includes/features/admin-styles/admin-styles-ui.php:321
 msgid ""
 "Customize colors for different admin elements. Changes are previewed "
 "instantly."
@@ -2287,7 +2342,15 @@ msgstr ""
 "Pas kleuren aan voor verschillende beheerelementen. Wijzigingen worden "
 "direct als voorbeeld weergegeven."
 
-#: includes/features/admin-styles/admin-styles-ui.php:349
+#: includes/features/admin-styles/admin-styles-ui.php:324
+msgid "Fields marked * are required."
+msgstr "Velden gemarkeerd met * zijn verplicht."
+
+#: includes/features/admin-styles/admin-styles-ui.php:332
+msgid "Color style sections"
+msgstr "Kleurstijlen"
+
+#: includes/features/admin-styles/admin-styles-ui.php:359
 msgid ""
 "Add more than one custom admin styles. This feature is available in "
 "PublishPress Capabilities Pro."
@@ -2295,7 +2358,7 @@ msgstr ""
 "Meer dan één aangepaste beheerstijl toevoegen. Deze functie is beschikbaar "
 "in PublishPress Capabilities Pro."
 
-#: includes/features/admin-styles/admin-styles-ui.php:373
+#: includes/features/admin-styles/admin-styles-ui.php:385
 msgid ""
 "Add CSS selectors (class or ID), choose a style variation, and set a brand "
 "color."
@@ -2303,75 +2366,75 @@ msgstr ""
 "Voeg CSS selectors (klasse of ID) toe, kies een stijlvariant en stel een "
 "merkkleur in."
 
-#: includes/features/admin-styles/admin-styles-ui.php:379
+#: includes/features/admin-styles/admin-styles-ui.php:391
 msgid "Add New Element"
 msgstr "Nieuw element toevoegen"
 
-#: includes/features/admin-styles/admin-styles-ui.php:385
-#: includes/features/admin-styles/admin-styles-ui.php:387, fuzzy
+#: includes/features/admin-styles/admin-styles-ui.php:397
+#: includes/features/admin-styles/admin-styles-ui.php:399, fuzzy
 msgid "Selector"
 msgstr "Selector"
 
-#: includes/features/admin-styles/admin-styles-ui.php:390
+#: includes/features/admin-styles/admin-styles-ui.php:402
 msgid "e.g. .publishpress-wrap h1, #my-plugin-header"
 msgstr "bijv. .publishpress-wrap h1, #my-plugin-header"
 
-#: includes/features/admin-styles/admin-styles-ui.php:393
-#: includes/features/admin-styles/admin-styles-ui.php:394
+#: includes/features/admin-styles/admin-styles-ui.php:405
+#: includes/features/admin-styles/admin-styles-ui.php:406
 msgid "Variation"
 msgstr "Variatie"
 
-#: includes/features/admin-styles/admin-styles-ui.php:396
+#: includes/features/admin-styles/admin-styles-ui.php:408
 msgid "Background"
 msgstr "Achtergrond"
 
-#: includes/features/admin-styles/admin-styles-ui.php:398
+#: includes/features/admin-styles/admin-styles-ui.php:410
 msgid "Border"
 msgstr "Rand"
 
-#: includes/features/admin-styles/admin-styles-ui.php:402
-#: includes/features/admin-styles/admin-styles-ui.php:404
+#: includes/features/admin-styles/admin-styles-ui.php:414
+#: includes/features/admin-styles/admin-styles-ui.php:416
 msgid "Brand Color"
 msgstr "Merkkleur"
 
-#: includes/features/admin-styles/admin-styles-ui.php:413
-#: includes/features/admin-styles/admin-styles-ui.php:551
-#: includes/features/admin-styles/admin-styles-ui.php:587
+#: includes/features/admin-styles/admin-styles-ui.php:425
+#: includes/features/admin-styles/admin-styles-ui.php:569
+#: includes/features/admin-styles/admin-styles-ui.php:605
 msgid "Remove"
 msgstr "Verwijderen"
 
-#: includes/features/admin-styles/admin-styles-ui.php:429
+#: includes/features/admin-styles/admin-styles-ui.php:441
 #: includes/features/admin-styles/admin-styles.php:1222
 msgid "Custom Style Name"
 msgstr "Aangepaste stijl naam"
 
-#: includes/features/admin-styles/admin-styles-ui.php:437
+#: includes/features/admin-styles/admin-styles-ui.php:450
 msgid "e.g., Company Branding, Dark Mode"
 msgstr "bijv.: bedrijfsbranding, donkere modus"
 
-#: includes/features/admin-styles/admin-styles-ui.php:480
-#: includes/features/admin-styles/admin-styles-ui.php:488
+#: includes/features/admin-styles/admin-styles-ui.php:498
+#: includes/features/admin-styles/admin-styles-ui.php:506
 msgid "Delete Custom Style"
 msgstr "Verwijderen aangepaste stijl"
 
-#: includes/features/admin-styles/admin-styles-ui.php:486
+#: includes/features/admin-styles/admin-styles-ui.php:504
 #, php-format
 msgid "Are you sure you want to delete this %1s? %2s %3s"
 msgstr "Weet je zeker dat je deze %1s wil verwijderen? %2s %3s"
 
-#: includes/features/admin-styles/admin-styles-ui.php:487
+#: includes/features/admin-styles/admin-styles-ui.php:505
 msgid "Custom Style"
 msgstr "Aangepaste stijl"
 
-#: includes/features/admin-styles/admin-styles-ui.php:512
+#: includes/features/admin-styles/admin-styles-ui.php:530
 msgid "Save Custom Style"
 msgstr "Aangepaste stijl opslaan"
 
-#: includes/features/admin-styles/admin-styles-ui.php:526
+#: includes/features/admin-styles/admin-styles-ui.php:544
 msgid "Custom Admin Logo"
 msgstr "Aangepast beheer logo"
 
-#: includes/features/admin-styles/admin-styles-ui.php:529
+#: includes/features/admin-styles/admin-styles-ui.php:547
 msgid ""
 "Upload a custom logo to replace the WordPress icon in the admin bar. "
 "Recommended: 20px by 20px in SVG or PNG format."
@@ -2379,22 +2442,22 @@ msgstr ""
 "Upload een aangepast logo om het WordPress icoon in de toolbar te "
 "vervangen. Aanbevolen: 20px bij 20px in SVG van PNG format."
 
-#: includes/features/admin-styles/admin-styles-ui.php:540
+#: includes/features/admin-styles/admin-styles-ui.php:558
 #: includes/features/admin-styles/admin-styles.php:1206
 msgid "Admin logo preview"
 msgstr "Beheer logo voorbeeld"
 
-#: includes/features/admin-styles/admin-styles-ui.php:546
-#: includes/features/admin-styles/admin-styles-ui.php:582
+#: includes/features/admin-styles/admin-styles-ui.php:564
+#: includes/features/admin-styles/admin-styles-ui.php:600
 #: includes/features/admin-styles/admin-styles.php:1200
 msgid "Select Image"
 msgstr "Afbeelding selecteren"
 
-#: includes/features/admin-styles/admin-styles-ui.php:561
+#: includes/features/admin-styles/admin-styles-ui.php:579
 msgid "Custom Favicon"
 msgstr "Aangepaste favicon"
 
-#: includes/features/admin-styles/admin-styles-ui.php:564
+#: includes/features/admin-styles/admin-styles-ui.php:582
 msgid ""
 "Upload a custom favicon for the admin area. Recommended: 16px by 16px or "
 "32px by 32px in SVG or PNG format."
@@ -2402,42 +2465,42 @@ msgstr ""
 "Upload een aangepast favicon voor het beheer gebied. Aanbevolen: 16px bij "
 "16px van 32px bij 32px in SVG van PNG format."
 
-#: includes/features/admin-styles/admin-styles-ui.php:575
+#: includes/features/admin-styles/admin-styles-ui.php:593
 #: includes/features/admin-styles/admin-styles.php:1207
 msgid "Admin favicon preview"
 msgstr "Beheer favicon voorbeeld"
 
-#: includes/features/admin-styles/admin-styles-ui.php:596
+#: includes/features/admin-styles/admin-styles-ui.php:614
 msgid "Admin Font Family"
 msgstr "Beheerder lettertypefamilie"
 
-#: includes/features/admin-styles/admin-styles-ui.php:599
+#: includes/features/admin-styles/admin-styles-ui.php:617
 msgid "Set a font stack for the admin area, for example \"Segoe UI\", sans-serif."
 msgstr ""
 "Stel een lettertype in voor het beheergebied, bijvoorbeeld \"Segoe UI\", "
 "schreefloos."
 
-#: includes/features/admin-styles/admin-styles-ui.php:606
+#: includes/features/admin-styles/admin-styles-ui.php:624
 msgid "Preset Fonts"
 msgstr "Vooraf gemaakte lettertypen"
 
-#: includes/features/admin-styles/admin-styles-ui.php:607
+#: includes/features/admin-styles/admin-styles-ui.php:625
 msgid "Custom Value"
 msgstr "Aangepaste waarde"
 
-#: includes/features/admin-styles/admin-styles-ui.php:611
+#: includes/features/admin-styles/admin-styles-ui.php:629
 msgid "Admin font family preset"
 msgstr "Beheer lettertype familie voorinstelling"
 
-#: includes/features/admin-styles/admin-styles-ui.php:622
+#: includes/features/admin-styles/admin-styles-ui.php:640
 msgid "Custom admin font family"
 msgstr "Aangepaste beheer lettertypefamilie"
 
-#: includes/features/admin-styles/admin-styles-ui.php:634
+#: includes/features/admin-styles/admin-styles-ui.php:652
 msgid "Admin Font Size"
 msgstr "Beheer lettertypegrootte"
 
-#: includes/features/admin-styles/admin-styles-ui.php:637
+#: includes/features/admin-styles/admin-styles-ui.php:655
 msgid ""
 "Set a base font size for the admin area. Leave empty to use the default "
 "WordPress size."
@@ -2445,99 +2508,99 @@ msgstr ""
 "Stel een basisgrootte in voor de lettertypen in het beheergebied. Laat leeg "
 "om de standaard grootte van WordPress te gebruiken."
 
-#: includes/features/admin-styles/admin-styles-ui.php:657
-#: includes/features/admin-styles/admin-styles-ui.php:744
+#: includes/features/admin-styles/admin-styles-ui.php:675
+#: includes/features/admin-styles/admin-styles-ui.php:762
 msgid "Named Sizes"
 msgstr "Genoemde groottes"
 
-#: includes/features/admin-styles/admin-styles-ui.php:663
-#: includes/features/admin-styles/admin-styles-ui.php:750
+#: includes/features/admin-styles/admin-styles-ui.php:681
+#: includes/features/admin-styles/admin-styles-ui.php:768
 msgid "Pixel Sizes"
 msgstr "Pixel groottes"
 
-#: includes/features/admin-styles/admin-styles-ui.php:676
+#: includes/features/admin-styles/admin-styles-ui.php:694
 msgid "Typography Overrides"
 msgstr "Typografie overschrijven"
 
-#: includes/features/admin-styles/admin-styles-ui.php:678
+#: includes/features/admin-styles/admin-styles-ui.php:696
 msgid "Optional target-specific typography rules for common admin elements."
 msgstr "Optionele doelspecifieke typografie regels voor algemene beheerelementen."
 
-#: includes/features/admin-styles/admin-styles-ui.php:684
+#: includes/features/admin-styles/admin-styles-ui.php:702
 msgid "Body Text"
 msgstr "Body tekst"
 
-#: includes/features/admin-styles/admin-styles-ui.php:685
+#: includes/features/admin-styles/admin-styles-ui.php:703
 #: includes/features/admin-styles/admin-styles.php:2119, fuzzy
 msgid "Links"
 msgstr "Links"
 
-#: includes/features/admin-styles/admin-styles-ui.php:686
+#: includes/features/admin-styles/admin-styles-ui.php:704
 msgid "Headings"
 msgstr "Kopteksten"
 
-#: includes/features/admin-styles/admin-styles-ui.php:687
+#: includes/features/admin-styles/admin-styles-ui.php:705
 #: includes/features/admin-styles/admin-styles.php:2243
 #: includes/functions-admin.php:270
 #: includes/settings-ui.php:53
 msgid "Admin Menu"
 msgstr "Beheermenu"
 
-#: includes/features/admin-styles/admin-styles-ui.php:688
+#: includes/features/admin-styles/admin-styles-ui.php:706
 #: includes/features/admin-styles/admin-styles.php:2285
 msgid "Admin Bar"
 msgstr "Toolbar"
 
-#: includes/features/admin-styles/admin-styles-ui.php:689
+#: includes/features/admin-styles/admin-styles-ui.php:707
 msgid "Form Fields"
 msgstr "Formuliervelden"
 
-#: includes/features/admin-styles/admin-styles-ui.php:690
+#: includes/features/admin-styles/admin-styles-ui.php:708
 #: includes/features/admin-styles/admin-styles.php:2213
 msgid "Buttons"
 msgstr "Knoppen"
 
-#: includes/features/admin-styles/admin-styles-ui.php:696
+#: includes/features/admin-styles/admin-styles-ui.php:714
 msgid "Target"
 msgstr "Doel"
 
-#: includes/features/admin-styles/admin-styles-ui.php:697
+#: includes/features/admin-styles/admin-styles-ui.php:715
 msgid "Font Family"
 msgstr "Lettertypefamilie"
 
-#: includes/features/admin-styles/admin-styles-ui.php:698
+#: includes/features/admin-styles/admin-styles-ui.php:716
 msgid "Font Size"
 msgstr "Lettertypegrootte"
 
-#: includes/features/admin-styles/admin-styles-ui.php:717
+#: includes/features/admin-styles/admin-styles-ui.php:735
 msgid "Preset"
 msgstr "Vooraf gemaakte instelling"
 
-#: includes/features/admin-styles/admin-styles-ui.php:718
+#: includes/features/admin-styles/admin-styles-ui.php:736
 #: includes/roles/class/class-pp-roles-list-table.php:425
 msgid "Custom"
 msgstr "Aangepast"
 
-#: includes/features/admin-styles/admin-styles-ui.php:722
+#: includes/features/admin-styles/admin-styles-ui.php:740
 #, php-format
 msgid "Font family for %s"
 msgstr "Lettertype familie voor %s"
 
-#: includes/features/admin-styles/admin-styles-ui.php:732
+#: includes/features/admin-styles/admin-styles-ui.php:750
 #, php-format
 msgid "Custom font family for %s"
 msgstr "Aangepaste lettertype familie voor %s"
 
-#: includes/features/admin-styles/admin-styles-ui.php:740
+#: includes/features/admin-styles/admin-styles-ui.php:758
 #, php-format
 msgid "Font size for %s"
 msgstr "Lettertypegrootte voor %s"
 
-#: includes/features/admin-styles/admin-styles-ui.php:767
+#: includes/features/admin-styles/admin-styles-ui.php:785
 msgid "Admin Footer Text"
 msgstr "Beheer footer tekst"
 
-#: includes/features/admin-styles/admin-styles-ui.php:770
+#: includes/features/admin-styles/admin-styles-ui.php:788
 msgid ""
 "Replace the default \"Thanks for creating with WordPress\" message in the "
 "admin footer."
@@ -2545,27 +2608,27 @@ msgstr ""
 "Vervang de standaard \"Bedankt voor het maken met WordPress\" bericht in de "
 "beheer footer."
 
-#: includes/features/admin-styles/admin-styles-ui.php:784
+#: includes/features/admin-styles/admin-styles-ui.php:802
 msgid "Replace \"Howdy\""
 msgstr "Vervang \"Hallo\""
 
-#: includes/features/admin-styles/admin-styles-ui.php:787
+#: includes/features/admin-styles/admin-styles-ui.php:805
 msgid "Replace \"Howdy\" in the admin bar."
 msgstr "Vervang \"Hallo\" in de toolbar."
 
-#: includes/features/admin-styles/admin-styles-ui.php:800
+#: includes/features/admin-styles/admin-styles-ui.php:818
 msgid "Control Settings"
 msgstr "Controle instellingen"
 
-#: includes/features/admin-styles/admin-styles-ui.php:802
+#: includes/features/admin-styles/admin-styles-ui.php:820
 msgid "Control how admin styles are applied to users."
 msgstr "Controleer hoe beheer stijlen worden toegepast op gebruikers."
 
-#: includes/features/admin-styles/admin-styles-ui.php:811
+#: includes/features/admin-styles/admin-styles-ui.php:829
 msgid "Hide Admin Color Scheme settings in user profile"
 msgstr "Verberg instellingen voor kleurenschema voor beheerders in gebruikersprofiel"
 
-#: includes/features/admin-styles/admin-styles-ui.php:813
+#: includes/features/admin-styles/admin-styles-ui.php:831
 msgid ""
 "When enabled, users cannot see or change color scheme settings in their "
 "profile. Role-based settings will be applied."
@@ -2573,11 +2636,11 @@ msgstr ""
 "Wanneer ingeschakeld, kunnen gebruikers de kleurthema instellingen in hun "
 "profiel niet zien of wijzigen. Rol gebaseerde instellingen worden toegepast."
 
-#: includes/features/admin-styles/admin-styles-ui.php:821
+#: includes/features/admin-styles/admin-styles-ui.php:839
 msgid "Force role settings (override user selection)"
 msgstr "Forceer rol instellingen (overschrijf gebruikers selectie)"
 
-#: includes/features/admin-styles/admin-styles-ui.php:823
+#: includes/features/admin-styles/admin-styles-ui.php:841
 msgid ""
 "When enabled, role settings will always apply, overriding any user "
 "selection even if the color scheme UI is visible to them."
@@ -2586,7 +2649,7 @@ msgstr ""
 "gebruikersselecties worden overschreven, zelfs als de kleurthema UI "
 "zichtbaar is voor hen."
 
-#: includes/features/admin-styles/admin-styles-ui.php:861
+#: includes/features/admin-styles/admin-styles-ui.php:879
 msgid ""
 "Admin Styles allows you to customize the WordPress admin area with your own "
 "branding."
@@ -2594,23 +2657,23 @@ msgstr ""
 "Beheer stijlen maakt het mogelijk om het WordPress beheergebied aan te "
 "passen met je eigen branding."
 
-#: includes/features/admin-styles/admin-styles-ui.php:865
+#: includes/features/admin-styles/admin-styles-ui.php:883
 msgid "Custom admin color schemes"
 msgstr "Aangepaste beheer kleur schema's"
 
-#: includes/features/admin-styles/admin-styles-ui.php:866
+#: includes/features/admin-styles/admin-styles-ui.php:884
 msgid "Replace the WordPress logo and favicon"
 msgstr "Vervang het WordPress logo en het favicon"
 
-#: includes/features/admin-styles/admin-styles-ui.php:867
+#: includes/features/admin-styles/admin-styles-ui.php:885
 msgid "Custom footer text"
 msgstr "Aangepast footer tekst"
 
-#: includes/features/admin-styles/admin-styles-ui.php:868
+#: includes/features/admin-styles/admin-styles-ui.php:886
 msgid "Replace \"Howdy\" text"
 msgstr "Vervang de tekst \"Hallo\""
 
-#: includes/features/admin-styles/admin-styles-ui.php:871
+#: includes/features/admin-styles/admin-styles-ui.php:889
 msgid "How to use Admin Styles"
 msgstr "Hoe beheer stijlen te gebruiken"
 
@@ -3100,8 +3163,8 @@ msgstr "Klassieke editor %s beperkingen"
 msgid "Select all %s editor restrictions"
 msgstr "Alle %s editor beperkingen selecteren"
 
-#: includes/features/editor-features-classic.php:162
-#: includes/features/editor-features-gutenberg.php:158
+#: includes/features/editor-features-classic.php:165
+#: includes/features/editor-features-gutenberg.php:161
 #, php-format
 msgid ""
 "No metaboxes found for %1s. %2s Click here %3s to visit the %4s screen and "
@@ -3120,14 +3183,14 @@ msgid "Editor Feature Restrictions"
 msgstr "Beperkingen van editor functie"
 
 #: includes/features/editor-features.php:116
-#: includes/features/editor-features.php:222
+#: includes/features/editor-features.php:231
 msgid "Save for all Post Types"
 msgstr "Opslaan voor alle berichttypen"
 
 #: includes/features/editor-features.php:120
 #: includes/features/editor-features.php:122
-#: includes/features/editor-features.php:226
-#: includes/features/editor-features.php:228
+#: includes/features/editor-features.php:235
+#: includes/features/editor-features.php:237
 #, php-format
 msgid "Save %s Restrictions"
 msgstr "Opslaan %s beperkingen"
@@ -3144,14 +3207,14 @@ msgstr "Klassiek"
 msgid "show Classic Editor controls"
 msgstr "toon klassieke editor besturingselementen"
 
-#: includes/features/editor-features.php:241
+#: includes/features/editor-features.php:250
 #: includes/functions-admin.php:433
 msgid "Editor Features allows you to remove elements from the post editing screen."
 msgstr ""
 "Met editor features kun je elementen uit het bericht bewerking scherm "
 "verwijderen."
 
-#: includes/features/editor-features.php:249
+#: includes/features/editor-features.php:258
 msgid "How to use Editor Features"
 msgstr "Hoe editor functies te gebruiken"
 
@@ -3162,7 +3225,7 @@ msgid "You do not have permission to manage frontend features."
 msgstr "Je hebt geen toestemming om front-end functies te beheren."
 
 #: includes/features/frontend-features/frontend-features-action.php:58
-#: includes/features/frontend-features/frontend-features-ui.php:151
+#: includes/features/frontend-features/frontend-features-ui.php:153
 msgid "All fields are required."
 msgstr "Alle velden zijn verplicht."
 
@@ -3253,23 +3316,23 @@ msgstr "Dit wordt alleen hier weergegeven in het beheer gebied van WordPress."
 msgid "Features:"
 msgstr "Functies:"
 
-#: includes/features/frontend-features/frontend-features-ui.php:73
+#: includes/features/frontend-features/frontend-features-ui.php:74
 msgid "Hide IDs or Classes"
 msgstr "Verberg ID's of klassen"
 
-#: includes/features/frontend-features/frontend-features-ui.php:74
+#: includes/features/frontend-features/frontend-features-ui.php:75
 msgid "Add Custom CSS"
 msgstr "Aangepaste CSS toevoegen"
 
-#: includes/features/frontend-features/frontend-features-ui.php:75
+#: includes/features/frontend-features/frontend-features-ui.php:76
 msgid "Add Body Class"
 msgstr "Toevoegen body klasse"
 
-#: includes/features/frontend-features/frontend-features-ui.php:79
+#: includes/features/frontend-features/frontend-features-ui.php:80
 msgid "IDs or classes to hide"
 msgstr "IDs of classes om te verbergen"
 
-#: includes/features/frontend-features/frontend-features-ui.php:81
+#: includes/features/frontend-features/frontend-features-ui.php:82
 msgid ""
 "Enter IDs or classes to hide. Separate multiple values with a comma "
 "(.custom-item-one, .custom-item-two, #new-item-id)."
@@ -3277,12 +3340,12 @@ msgstr ""
 "Voer ID's of klassen in om te verbergen. Scheid meerdere waarden met een "
 "komma (.custom item-one,.custom item-two, #new item-id)."
 
-#: includes/features/frontend-features/frontend-features-ui.php:87
-#: includes/features/frontend-features/frontend-features-ui.php:231
+#: includes/features/frontend-features/frontend-features-ui.php:88
+#: includes/features/frontend-features/frontend-features-ui.php:233
 msgid "Custom CSS"
 msgstr "Aangepaste CSS"
 
-#: includes/features/frontend-features/frontend-features-ui.php:92
+#: includes/features/frontend-features/frontend-features-ui.php:93
 msgid ""
 "Enter custom CSS to be added to frontend pages. Examples: .custom-style-1 { "
 "color: red; } #custom-header { background: red; } "
@@ -3291,27 +3354,27 @@ msgstr ""
 "front-end. Voorbeelden: .custom-style-1 { color: red; } #custom-header { "
 "background: red; } "
 
-#: includes/features/frontend-features/frontend-features-ui.php:96, fuzzy
+#: includes/features/frontend-features/frontend-features-ui.php:97, fuzzy
 msgid "Body classes"
 msgstr "Body classes"
 
-#: includes/features/frontend-features/frontend-features-ui.php:98
+#: includes/features/frontend-features/frontend-features-ui.php:99
 msgid "Enter classes to add the body HTML. Do not include the . before the HTML."
 msgstr "Voer klassen in om de body HTML toe te voegen. Zet de . niet voor de HTML."
 
-#: includes/features/frontend-features/frontend-features-ui.php:99
+#: includes/features/frontend-features/frontend-features-ui.php:100
 msgid "Separate multiple values with a space (custom-style-one custom-style-two)."
 msgstr ""
 "Scheid meerdere waarden met een spatie (aangepaste stijl één aangepaste "
 "stijl twee)."
 
-#: includes/features/frontend-features/frontend-features-ui.php:100
+#: includes/features/frontend-features/frontend-features-ui.php:101
 msgid "You can add the CSS for your classes by clicking \"Add Custom CSS\"."
 msgstr ""
 "Je kunt de CSS voor je klassen toevoegen door op \"Aangepast CSS "
 "toevoegen\" te klikken."
 
-#: includes/features/frontend-features/frontend-features-ui.php:101
+#: includes/features/frontend-features/frontend-features-ui.php:102
 msgid ""
 "Enter classes that should be added to the body HTML. Separate multiple "
 "values with a space (custom-item-one custom-item-two)."
@@ -3319,50 +3382,56 @@ msgstr ""
 "Voer klassen in die moeten worden toegevoegd aan de HTML-tekst. Scheid "
 "meerdere waarden met een spatie (custom item-one custom item-two)."
 
-#: includes/features/frontend-features/frontend-features-ui.php:109
+#: includes/features/frontend-features/frontend-features-ui.php:110
 msgid "Load on page types:"
 msgstr "Laden op paginatypes:"
 
-#: includes/features/frontend-features/frontend-features-ui.php:116
+#: includes/features/frontend-features/frontend-features-ui.php:118
 msgid "Whole Site"
 msgstr "Gehele site"
 
-#: includes/features/frontend-features/frontend-features-ui.php:117
+#: includes/features/frontend-features/frontend-features-ui.php:119
 msgid "Selected Pages"
 msgstr "Geselecteerde pagina's"
 
-#: includes/features/frontend-features/frontend-features-ui.php:125
+#: includes/features/frontend-features/frontend-features-ui.php:127
 msgid "This feature will be added to all pages."
 msgstr "Deze functie wordt toegevoegd aan alle pagina's."
 
-#: includes/features/frontend-features/frontend-features-ui.php:133
+#: includes/features/frontend-features/frontend-features-ui.php:135
 msgid "Add post metabox:"
 msgstr "Toevoegen bericht meta box:"
 
-#: includes/features/frontend-features/frontend-features-ui.php:148
+#: includes/features/frontend-features/frontend-features-ui.php:150
 msgid "Cancel Edit"
 msgstr "Bewerken annuleren"
 
-#: includes/features/frontend-features/frontend-features-ui.php:152
-#: includes/features/frontend-features/frontend-features-ui.php:155
+#: includes/features/frontend-features/frontend-features-ui.php:154
+#: includes/features/frontend-features/frontend-features-ui.php:157
 #: includes/features/restrict-editor-features.php:47
 #: includes/roles/roles.php:10
 msgid "Add New"
 msgstr "Toevoegen"
 
-#: includes/features/frontend-features/frontend-features-ui.php:153
+#: includes/features/frontend-features/frontend-features-ui.php:155
 msgid "Save Edit"
 msgstr "Bewerken opslaan"
 
-#: includes/features/frontend-features/frontend-features-ui.php:221
+#: includes/features/frontend-features/frontend-features-ui.php:160
+#. translators: %s: frontend feature title
+#, php-format
+msgid "%s deleted."
+msgstr "%s verwijderd."
+
+#: includes/features/frontend-features/frontend-features-ui.php:223
 msgid "Hidden IDs or Classes"
 msgstr "Verborgen ID's of klassen"
 
-#: includes/features/frontend-features/frontend-features-ui.php:226
+#: includes/features/frontend-features/frontend-features-ui.php:228
 msgid "Body Class"
 msgstr "Body klasse"
 
-#: includes/features/frontend-features/frontend-features-ui.php:248
+#: includes/features/frontend-features/frontend-features-ui.php:250
 msgid "Post Type Metabox"
 msgstr "Berichttype meta box"
 
@@ -3392,7 +3461,12 @@ msgstr "Hoe front-end functies te gebruiken"
 msgid "Navigation Menu Restrictions"
 msgstr "Beperkingen in het navigatiemenu"
 
-#: includes/features/nav-menus.php:276
+#: includes/features/nav-menus.php:257
+#, php-format
+msgid "Toggle %s submenu"
+msgstr "Submenu %s in- of uitschakelen"
+
+#: includes/features/nav-menus.php:288
 msgid ""
 "There are no frontend menu links. To control access to navigation menus, "
 "please add menu links."
@@ -3400,14 +3474,14 @@ msgstr ""
 "Er zijn geen front-end menu links. Om de toegang tot navigatie menu's te "
 "beheren, voeg je menu links toe."
 
-#: includes/features/nav-menus.php:302
+#: includes/features/nav-menus.php:314
 #: includes/functions-admin.php:469
 msgid "Navigation Menus allows you to block access to frontend menu links."
 msgstr ""
 "Navigatie menu's laat je toe om toegang tot front-end menulinks te "
 "blokkeren."
 
-#: includes/features/nav-menus.php:310
+#: includes/features/nav-menus.php:322
 msgid "How to use Navigation Menus"
 msgstr "Hoe navigatie menu's gebruiken"
 
@@ -3427,36 +3501,50 @@ msgstr ""
 "Er zijn geen gebruikers in deze rol. Selecteer een rol met gebruikers en "
 "toegang tot het \"Profiel\" scherm."
 
-#: includes/features/profile-features.php:244
+#: includes/features/profile-features.php:188
+#: includes/features/profile-features.php:222
+#. translators: %s: profile item name
+#, php-format
+msgid "Move %s up"
+msgstr "%s omhoog verplaatsen"
+
+#: includes/features/profile-features.php:192
+#: includes/features/profile-features.php:226
+#. translators: %s: profile item name
+#, php-format
+msgid "Move %s down"
+msgstr "%s omlaag verplaatsen"
+
+#: includes/features/profile-features.php:267
 msgid "Allow PublishPress to find profile items for this role."
 msgstr "Sta PublishPress toe om profiel items voor deze rol te vinden."
 
-#: includes/features/profile-features.php:245
+#: includes/features/profile-features.php:268
 msgid "Find profile items for this role"
 msgstr "Zoek profiel items voor deze rol"
 
-#: includes/features/profile-features.php:246
+#: includes/features/profile-features.php:269
 #, php-format
 msgid "The %s role is not enabled for editing. The Find button is disabled."
 msgstr ""
 "De rol %s is niet ingeschakeld voor bewerken. De knop Zoeken is "
 "uitgeschakeld."
 
-#: includes/features/profile-features.php:247
+#: includes/features/profile-features.php:270
 #, php-format
 msgid "This feature will test the \"Profile\" screen as a user in the %s role."
 msgstr "Deze functie test het scherm \"Profiel\" als gebruiker in de rol %s."
 
-#: includes/features/profile-features.php:249
+#: includes/features/profile-features.php:272
 msgid "Refresh Profile Features"
 msgstr "Ververs profiel functies"
 
-#: includes/features/profile-features.php:254
+#: includes/features/profile-features.php:277
 #: includes/functions-admin.php:454
 msgid "Profile Features allows you to remove elements from the Profile screen."
 msgstr "Met profiel functies kun je elementen uit het profiel scherm verwijderen."
 
-#: includes/features/profile-features.php:262
+#: includes/features/profile-features.php:285
 msgid "How to use Profile Features"
 msgstr "Hoe profiel functies te gebruiken"
 
@@ -3829,7 +3917,7 @@ msgstr "De geselecteerde rol kan niet worden bewerkt."
 
 #: includes/handler.php:108
 msgid "You do not have permission to grant this capability."
-msgstr "U hebt geen toestemming om deze bevoegdheid toe te kennen."
+msgstr "Je hebt geen toestemming om deze rechten toe te kennen."
 
 #: includes/handler.php:130
 msgid "Incorrect capability name."
@@ -3862,6 +3950,70 @@ msgstr "Netwerksynchronisatie vereist een netwerkbeheerder van de hoofdlocatie."
 #: includes/handler.php:381
 msgid "Choose an existing role and a synchronization operation."
 msgstr "Kies een bestaande rol en een synchronisatiebewerking."
+
+#: includes/hub-usage.php:78
+#. translators: %d: Number of roles.
+#, php-format
+msgid "%d registered role"
+msgid_plural "%d registered roles"
+msgstr[0] "%d geregistreerde rol"
+msgstr[1] "%d geregistreerde rollen"
+
+#: includes/hub-usage.php:84
+#. translators: %d: Number of editor restrictions.
+#, php-format
+msgid "%d editor restriction configuration"
+msgid_plural "%d editor restriction configurations"
+msgstr[0] "%d configuratie voor editorbeperking"
+msgstr[1] "%d configuraties voor editorbeperking"
+
+#: includes/hub-usage.php:90
+#. translators: %d: Number of admin features.
+#, php-format
+msgid "%d role with admin feature restrictions"
+msgid_plural "%d roles with admin feature restrictions"
+msgstr[0] "%d rol met beperkingen voor admin-functies"
+msgstr[1] "%d rollen met beperkingen voor admin-functies"
+
+#: includes/hub-usage.php:96
+#. translators: %d: Number of frontend features.
+#, php-format
+msgid "%d role with frontend feature restrictions"
+msgid_plural "%d roles with frontend feature restrictions"
+msgstr[0] "%d rol met beperkingen voor front-endfuncties"
+msgstr[1] "%d rollen met beperkingen voor front-endfuncties"
+
+#: includes/hub-usage.php:102
+#. translators: %d: Number of profile features.
+#, php-format
+msgid "%d role with profile feature restrictions"
+msgid_plural "%d roles with profile feature restrictions"
+msgstr[0] "%d rol met beperkingen voor profielfuncties"
+msgstr[1] "%d rollen met beperkingen voor profielfuncties"
+
+#: includes/hub-usage.php:108
+#. translators: %d: Number of admin menus.
+#, php-format
+msgid "%d role with admin menu restrictions"
+msgid_plural "%d roles with admin menu restrictions"
+msgstr[0] "%d rol met beperkingen voor admin-menu’s"
+msgstr[1] "%d rollen met beperkingen voor admin-menu’s"
+
+#: includes/hub-usage.php:114
+#. translators: %d: Number of nav menus.
+#, php-format
+msgid "%d role with navigation menu restrictions"
+msgid_plural "%d roles with navigation menu restrictions"
+msgstr[0] "%d rol met beperkingen voor navigatiemenu’s"
+msgstr[1] "%d rollen met beperkingen voor navigatiemenu’s"
+
+#: includes/hub-usage.php:120
+#. translators: %d: Number of redirects.
+#, php-format
+msgid "%d role with redirect settings"
+msgid_plural "%d roles with redirect settings"
+msgstr[0] "%d rol met omleidingsinstellingen"
+msgstr[1] "%d rollen met omleidingsinstellingen"
 
 #: includes/manager.php:251
 msgid "This capability is explicitly negated. Click to add/remove normally."
@@ -3961,7 +4113,7 @@ msgstr "Je bent niet gemachtigd om editor functies te beheren."
 
 #: includes/manager.php:663
 msgid "You do not have permission to manage editor features for this role."
-msgstr "U hebt geen toestemming om editorfuncties voor deze rol te beheren."
+msgstr "Je hebt geen toestemming om editorfuncties voor deze rol te beheren."
 
 #: includes/manager.php:736
 #: includes/manager.php:758
@@ -3972,11 +4124,11 @@ msgstr "Je hebt geen rechten om beheerdersfuncties te beheren."
 
 #: includes/manager.php:817
 msgid "You do not have permission to save these settings."
-msgstr "U hebt geen toestemming om deze instellingen op te slaan."
+msgstr "Je hebt geen toestemming om deze instellingen op te slaan."
 
 #: includes/manager.php:823
 msgid "You do not have permission to save settings for this role."
-msgstr "U hebt geen toestemming om instellingen voor deze rol op te slaan."
+msgstr "Je hebt geen toestemming om de instellingen voor deze rol op te slaan."
 
 #: includes/manager.php:1021
 #: includes/manager.php:1039
@@ -3985,7 +4137,7 @@ msgstr "Je hebt geen rechten om profiel functies te beheren."
 
 #: includes/manager.php:1026
 msgid "You do not have permission to manage profile features for this role."
-msgstr "U hebt geen toestemming om profielmogelijkheden voor deze rol te beheren."
+msgstr "Je hebt geen toestemming om de profielfuncties voor deze rol te beheren."
 
 #: includes/manager.php:1104
 msgid "You do not have permission to manage redirect."
@@ -4061,7 +4213,7 @@ msgstr "Als %s Je bevalt, wil je ons dan, dan een %s waardering geven? Bedankt!"
 
 #: includes/manager.php:1855
 msgid "five-star"
-msgstr "vijf sterren"
+msgstr "vijf-sterren"
 
 #: includes/manager.php:1864
 msgid "About PublishPress Capabilities"
@@ -4532,27 +4684,27 @@ msgstr "Kies een bewerkbare rol voor profielvastlegging."
 msgid "A post type or taxonomy does not exist."
 msgstr "Een berichttype of taxonomie bestaat niet."
 
-#: includes/mcp/advanced-operations.php:130
+#: includes/mcp/advanced-operations.php:123
 msgid "Post not found."
 msgstr "Bericht niet gevonden."
 
-#: includes/mcp/advanced-operations.php:136
+#: includes/mcp/advanced-operations.php:129
 msgid "A frontend element does not exist."
 msgstr "Een front-end element bestaat niet."
 
-#: includes/mcp/advanced-operations.php:153
+#: includes/mcp/advanced-operations.php:146
 msgid "Invalid menu slug."
 msgstr "Ongeldige menu'slug."
 
-#: includes/mcp/advanced-operations.php:157
+#: includes/mcp/advanced-operations.php:150
 msgid "Custom menu not found."
 msgstr "Aangepaste menu niet gevonden."
 
-#: includes/mcp/advanced-operations.php:162
+#: includes/mcp/advanced-operations.php:155
 msgid "Title, capability and submenu parent are required."
 msgstr "Titel, rechten en submenuhoofd zijn vereist."
 
-#: includes/mcp/advanced-operations.php:165
+#: includes/mcp/advanced-operations.php:158
 msgid "Unsupported menu URL."
 msgstr "Niet-ondersteunde menu-URL."
 
@@ -4622,22 +4774,10 @@ msgstr ""
 "niveau 10. Dry_run geeft een voorbeeld van rechtenwijzigingen."
 
 #: includes/mcp/advanced-registry.php:87
-msgid "Reset roles"
-msgstr "Reset rollen"
-
-#: includes/mcp/advanced-registry.php:88
-msgid ""
-"Role reset requires the native Backup screen. MCP refuses recovery hooks "
-"that could introduce administrator-level grants."
-msgstr ""
-"Rol reset vereist het native back-upscherm. MCP weigert herstelhooks die "
-"beheerderrechten kunnen introduceren."
-
-#: includes/mcp/advanced-registry.php:98
 msgid "Test user access"
 msgstr "Gebruikerstoegang testen"
 
-#: includes/mcp/advanced-registry.php:99
+#: includes/mcp/advanced-registry.php:88
 msgid ""
 "Test an eligible user’s permission through the User Testing access rules "
 "without switching cookies or the MCP identity."
@@ -4646,11 +4786,11 @@ msgstr ""
 "toegangsregels voor User Testing zonder cookies of de MCP-identiteit te "
 "wisselen."
 
-#: includes/mcp/advanced-registry.php:113
+#: includes/mcp/advanced-registry.php:102
 msgid "Sync role network"
 msgstr "Rolnetwerk synchroniseren"
 
-#: includes/mcp/advanced-registry.php:114
+#: includes/mcp/advanced-registry.php:103
 msgid ""
 "Queue the existing role/capability and option synchronization across "
 "network sites. Requires a main-site network administrator. MCP refuses "
@@ -4660,11 +4800,11 @@ msgstr ""
 "netwerk-sites. Vereist een netwerkbeheerder van de hoofd-site. MCP weigert "
 "synchronisatie van rollen met beheerderrechten."
 
-#: includes/mcp/advanced-registry.php:135
+#: includes/mcp/advanced-registry.php:124
 msgid "Get post frontend elements"
 msgstr "Verkrijg bericht front-end elementen"
 
-#: includes/mcp/advanced-registry.php:136
+#: includes/mcp/advanced-registry.php:125
 msgid ""
 "Read a post’s frontend element overrides (Pro), respecting edit_post "
 "permission."
@@ -4672,11 +4812,11 @@ msgstr ""
 "Lees de front-end elementoverschrijvingen van een bericht (Pro), rekening "
 "houdend met de edit_bericht-machtiging."
 
-#: includes/mcp/advanced-registry.php:144
+#: includes/mcp/advanced-registry.php:133
 msgid "Set post frontend elements"
 msgstr "Bericht front-end elementen instellen"
 
-#: includes/mcp/advanced-registry.php:145
+#: includes/mcp/advanced-registry.php:134
 msgid ""
 "Replace a post’s enabled frontend element overrides (Pro). Empty list "
 "clears them."
@@ -4684,11 +4824,11 @@ msgstr ""
 "Vervang de ingeschakelde front-end elementoverschrijvingen van een bericht "
 "(Pro). Een lege lijst wist ze."
 
-#: includes/mcp/advanced-registry.php:154
+#: includes/mcp/advanced-registry.php:143
 msgid "Manage custom admin menu"
 msgstr "Beheer aangepaste beheermenu"
 
-#: includes/mcp/advanced-registry.php:155
+#: includes/mcp/advanced-registry.php:144
 msgid ""
 "Create/update/delete a custom admin menu or separator (Pro). Menu data "
 "contains no executable callbacks. Refreshes menu snapshots."
@@ -4720,13 +4860,13 @@ msgstr "De configuratie bevat een niet-ondersteunde instelling."
 #: includes/mcp/backup-operations.php:122
 msgid "You do not have permission to restore or import Admin Menus settings."
 msgstr ""
-"Je hebt geen toestemming om de instellingen van de beheermenu's te "
-"herstellen of te importeren."
+"Je hebt geen toestemming om de beheermenu instellingen terug te zetten of "
+"te importeren."
 
 #: includes/mcp/backup-operations.php:124
 msgid "You do not have permission to restore or import these feature settings."
 msgstr ""
-"Je hebt geen toestemming om deze functie-instellingen te herstellen of te "
+"Je hebt geen toestemming om deze functiestellingen terug te zetten of te "
 "importeren."
 
 #: includes/mcp/backup-operations.php:130
@@ -5542,7 +5682,11 @@ msgstr ""
 msgid "Unique Post Type Capabilities"
 msgstr "Unieke berichttype rechten"
 
-#: includes/pp-ui.php:120
+#: includes/pp-ui.php:111
+msgid "Toggle Unique Post Type Capabilities panel"
+msgstr "Paneel met unieke post type-mogelijkheden in- of uitschakelen"
+
+#: includes/pp-ui.php:121
 #. translators: %1$s and %2$s are link tags for 'Find out more.'
 #, php-format
 msgid ""
@@ -5552,11 +5696,11 @@ msgstr ""
 "Zorg ervoor dat je de rechten voor berichttypes apart kunt regelen van "
 "andere delen van WordPress. %1$sMeer info.%2$s"
 
-#: includes/pp-ui.php:191
+#: includes/pp-ui.php:192
 msgid "Use the \"Create\" capability for selected post types"
 msgstr "Gebruik de \"Maak\" rechten voor geselecteerde berichttypen"
 
-#: includes/pp-ui.php:192
+#: includes/pp-ui.php:193
 msgid ""
 "This will cause a new capability to be required for creating posts, and "
 "enable a checkbox column here for role assignments. Normally, post creation "
@@ -5567,17 +5711,21 @@ msgstr ""
 "Normaal gesproken wordt het maken van berichten geregeld door het recht "
 "\"Bewerken\"."
 
-#: includes/pp-ui.php:200
-#: includes/pp-ui.php:286
-#: includes/pp-ui.php:365, fuzzy
+#: includes/pp-ui.php:201
+#: includes/pp-ui.php:288
+#: includes/pp-ui.php:368, fuzzy
 msgid "Update"
 msgstr "Update"
 
-#: includes/pp-ui.php:221
+#: includes/pp-ui.php:222
 msgid "Unique Taxonomy Capabilities"
 msgstr "Unieke taxonomie rechten"
 
-#: includes/pp-ui.php:230
+#: includes/pp-ui.php:225
+msgid "Toggle Unique Taxonomy Capabilities panel"
+msgstr "Paneel met unieke taxonomiemogelijkheden in- of uitschakelen"
+
+#: includes/pp-ui.php:232
 msgid ""
 "Allow taxonomy permissions to be controlled separately from other areas of "
 "WordPress."
@@ -5585,11 +5733,15 @@ msgstr ""
 "Toestaan dat taxonomie machtigingen afzonderlijk van andere gebieden van "
 "WordPress worden gecontroleerd."
 
-#: includes/pp-ui.php:301
+#: includes/pp-ui.php:303
 msgid "Detailed Taxonomy Capabilities"
 msgstr "Gedetailleerde taxonomie rechten"
 
-#: includes/pp-ui.php:311
+#: includes/pp-ui.php:306
+msgid "Toggle Detailed Taxonomy Capabilities panel"
+msgstr "Paneel met gedetailleerde taxonomiemogelijkheden in- of uitschakelen"
+
+#: includes/pp-ui.php:314
 msgid ""
 "Allow \"Edit\", \"Delete\" and \"Assign\" capabilities separately from the "
 "\"Manage\" capability."
@@ -5954,16 +6106,16 @@ msgstr "Kopieer rol"
 msgid "Create New Role"
 msgstr "Maak nieuwe rol"
 
-#: includes/roles/class/class-pp-roles-admin.php:682
+#: includes/roles/class/class-pp-roles-admin.php:686
 #, php-format
 msgid "These can be edited on the %1s Capabilities screen %2s"
 msgstr "Deze kunnen worden bewerkt in het %1s Rechten scherm %2s"
 
-#: includes/roles/class/class-pp-roles-admin.php:710
+#: includes/roles/class/class-pp-roles-admin.php:716
 msgid "Load More"
 msgstr "Meer laden"
 
-#: includes/roles/class/class-pp-roles-admin.php:713
+#: includes/roles/class/class-pp-roles-admin.php:719
 msgid "Load Less"
 msgstr "Minder laden"
 
@@ -6051,6 +6203,15 @@ msgstr "Uitgeschakeld"
 #: includes/roles/class/class-pp-roles-list-table.php:423
 msgid "WordPress Core"
 msgstr "WordPress core"
+
+#: includes/roles/class/class-pp-roles-list-table.php:441
+#: includes/roles/class/class-pp-roles-list-table.php:483
+msgid "Yes"
+msgstr "Ja"
+
+#: includes/roles/class/class-pp-roles-list-table.php:485
+msgid "No"
+msgstr "Nee"
 
 #: includes/roles/class/class-pp-roles-list-table.php:718
 msgid "Search Roles"
@@ -6229,7 +6390,7 @@ msgstr "Zoeken"
 
 #: includes/test-user-ui.php:54
 msgid "Searching..."
-msgstr "Zoeken..."
+msgstr "Aan het zoeken..."
 
 #: includes/test-user-ui.php:71
 msgid "No results found."
@@ -6436,21 +6597,27 @@ msgstr "Een uitgeschakelde rol kan niet worden toegewezen."
 msgid "You cannot remove your own roles through this action."
 msgstr "Je kunt je eigen rollen niet verwijderen via deze actie."
 
-#: common/js/admin.dev.js:1118
+#: common/js/admin.dev.js:885
+#. translators: 1: item name, 2: new position, 3: total number of items
+#, js-format
+msgid "%1$s moved to position %2$d of %3$d"
+msgstr "%1$s verplaatst naar positie %2$d van %3$d"
+
+#: common/js/admin.dev.js:1228
 #: includes/features/admin-menus/assets/js/admin-menus.js:184
 msgid "Updating Settings..."
 msgstr "Instellingen bijwerken..."
 
-#: common/js/admin.dev.js:1154
+#: common/js/admin.dev.js:1264
 msgid "Updating access..."
 msgstr "Toegang bijwerken..."
 
-#: common/js/admin.dev.js:1173
-#: common/js/admin.dev.js:1178
+#: common/js/admin.dev.js:1283
+#: common/js/admin.dev.js:1288
 msgid "Error updating access."
 msgstr "Fout bij het bijwerken van toegang."
 
-#: common/js/admin.dev.js:1276
+#: common/js/admin.dev.js:1386
 #: includes/features/admin-menus/assets/js/admin-menus.js:723
 msgid " Error: changes can't be saved."
 msgstr "Fout: wijzigingen kunnen niet worden opgeslagen."
@@ -6466,3 +6633,23 @@ msgstr "Je moet minstens één optie aanvinken om opnieuw in te stellen."
 #: includes/features/admin-menus/assets/js/admin-menus.js:220
 msgid "Resetting option..."
 msgstr "Optie aan het resetten..."
+
+#: includes/admin-notices/admin-notices.php:88
+msgctxt "admin notice type"
+msgid "success"
+msgstr "succes"
+
+#: includes/admin-notices/admin-notices.php:89
+msgctxt "admin notice type"
+msgid "error"
+msgstr "fout"
+
+#: includes/admin-notices/admin-notices.php:90
+msgctxt "admin notice type"
+msgid "warning"
+msgstr "waarschuwing"
+
+#: includes/admin-notices/admin-notices.php:91
+msgctxt "admin notice type"
+msgid "info"
+msgstr "informatie"

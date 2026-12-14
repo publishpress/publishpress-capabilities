@@ -2,8 +2,8 @@
 # This file is distributed under the GPLv3.
 msgid ""
 msgstr ""
-"Project-Id-Version: PublishPress Capabilities 2.42.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/project\n"
+"Project-Id-Version: PublishPress Capabilities 2.55.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/PublishPress-Capabilities\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Hebrew "
 "<https://weblate.publishpress.com/projects/publishpress-capabilities/"
@@ -12,13 +12,14 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2026-04-19T15:36:09+00:00\n"
-"PO-Revision-Date: 2026-11-27 14:02+0000\n"
+"PO-Revision-Date: 2026-12-14 09:27+0000\n"
 "X-Generator: Weblate 2026.6.1\n"
 "X-Domain: capability-manager-enhanced\n"
 "Language: he_IL\n"
 "Plural-Forms: nplurals=4; plural=(n == 1 ? 0 : (n == 2 ? 1 : ((n > 10 && n % 10 == 0) ? 2 : 3)));\n"
 
 #: capsman-enhanced.php:3
+#: includes/hub-usage.php:18
 #. Plugin Name of the plugin
 msgid "PublishPress Capabilities"
 msgstr "יכולות PublishPress"
@@ -50,7 +51,7 @@ msgstr "PublishPress"
 msgid "https://publishpress.com/"
 msgstr "https://publishpress.com/"
 
-#: capsman-enhanced.php:115
+#: capsman-enhanced.php:87
 #, php-format
 msgid ""
 "%1s Error: %2s  PublishPress Capabilities cannot function because another "
@@ -59,7 +60,7 @@ msgstr ""
 "%1s שגיאה: %2s  יכולות PublishPress אינן יכולות לפעול כי עותק אחר של התוסף "
 "פעיל."
 
-#: capsman-enhanced.php:144
+#: capsman-enhanced.php:116
 msgid "This plugin can be deleted."
 msgstr "תוסף זה ניתן למחיקה."
 
@@ -86,7 +87,7 @@ msgstr ""
 #: includes-core/frontend-features-promo.php:32
 #: includes/admin-load.php:1843
 #: includes/features/admin-menus/admin-menus.php:155
-#: includes/features/admin-styles/admin-styles-ui.php:354
+#: includes/features/admin-styles/admin-styles-ui.php:364
 msgid "Upgrade to Pro"
 msgstr "שדרג ל-Pro"
 
@@ -108,7 +109,7 @@ msgid "Block by URL"
 msgstr "חסום לפי URL"
 
 #: includes-core/CoreAdmin.php:128
-#: includes/features/frontend-features/frontend-features-ui.php:240
+#: includes/features/frontend-features/frontend-features-ui.php:242
 msgid "Pages"
 msgstr "עמודים"
 
@@ -191,6 +192,7 @@ msgstr ""
 "זמינה ב-PublishPress Capabilities Pro."
 
 #: includes-core/frontend-features-promo.php:39
+#: includes/features/editor-features.php:154
 msgid "Post types"
 msgstr "סוגי פוסטים"
 
@@ -230,7 +232,7 @@ msgstr "לא נמצאו תוצאות תואמות"
 #: includes/functions-admin.php:427
 #: includes/functions-admin.php:519
 #: includes/manager.php:446
-#: includes/roles/class/class-pp-roles-admin.php:667
+#: includes/roles/class/class-pp-roles-admin.php:671
 #: includes/settings-ui.php:35
 msgid "Capabilities"
 msgstr "יכולות"
@@ -255,18 +257,18 @@ msgid ""
 msgstr "שינויים נשמרו. סנכרון מצב הפיצ'רים הוזמן לכל אתרי הרשת."
 
 #: includes/admin-load.php:698
-#: common/js/admin.dev.js:1276
+#: common/js/admin.dev.js:1386
 #: includes/features/admin-menus/assets/js/admin-menus.js:723
 msgid "Changes saved!"
 msgstr "שינויים נשמרו!"
 
 #: includes/admin-load.php:709
-#: includes/admin-notices/admin-notices.php:265
+#: includes/admin-notices/admin-notices.php:274
 #: includes/features/admin-menus/admin-menus-filters.php:528
 #: includes/features/admin-menus/admin-menus-filters.php:559
 #: includes/features/admin-menus/admin-menus-filters.php:609
-#: includes/features/admin-menus/admin-menus-filters.php:650
-#: includes/features/admin-menus/admin-menus-filters.php:704
+#: includes/features/admin-menus/admin-menus-filters.php:646
+#: includes/features/admin-menus/admin-menus-filters.php:700
 #: includes/features/frontend-features/frontend-features-action.php:41
 #: includes/features/frontend-features/frontend-features-action.php:110
 #: includes/features/restrict-profile-features.php:29
@@ -277,8 +279,8 @@ msgstr "אירעה שגיאה!"
 #: includes/features/admin-menus/admin-menus-filters.php:533
 #: includes/features/admin-menus/admin-menus-filters.php:564
 #: includes/features/admin-menus/admin-menus-filters.php:614
-#: includes/features/admin-menus/admin-menus-filters.php:655
-#: includes/features/admin-menus/admin-menus-filters.php:709
+#: includes/features/admin-menus/admin-menus-filters.php:651
+#: includes/features/admin-menus/admin-menus-filters.php:705
 msgid "Security check failed"
 msgstr "בדיקת אבטחה נכשלה"
 
@@ -286,8 +288,8 @@ msgstr "בדיקת אבטחה נכשלה"
 #: includes/features/admin-menus/admin-menus-filters.php:535
 #: includes/features/admin-menus/admin-menus-filters.php:566
 #: includes/features/admin-menus/admin-menus-filters.php:616
-#: includes/features/admin-menus/admin-menus-filters.php:657
-#: includes/features/admin-menus/admin-menus-filters.php:711
+#: includes/features/admin-menus/admin-menus-filters.php:653
+#: includes/features/admin-menus/admin-menus-filters.php:707
 msgid "Permission denied"
 msgstr "גישה נדחתה"
 
@@ -442,9 +444,10 @@ msgid "Current Role"
 msgstr "תפקיד נוכחי"
 
 #: includes/admin-notices/admin-notices-settings.php:33
-#: includes/admin-notices/admin-notices.php:212
-#: includes/admin-notices/admin-notices.php:250
-#: includes/admin-notices/admin-notices.php:253
+#: includes/admin-notices/admin-notices.php:220
+#: includes/admin-notices/admin-notices.php:240
+#: includes/admin-notices/admin-notices.php:258
+#: includes/admin-notices/admin-notices.php:261
 #: includes/functions-admin.php:242
 #: includes/functions-admin.php:478
 #: includes/functions-admin.php:547
@@ -476,20 +479,20 @@ msgid "Switch Role"
 msgstr "החלפת תפקיד"
 
 #: includes/admin-notices/admin-notices-settings.php:61
-#: includes/admin-notices/admin-notices-settings.php:153
+#: includes/admin-notices/admin-notices-settings.php:159
 #: includes/features/admin-styles/admin-styles-ui.php:181
-#: includes/features/admin-styles/admin-styles-ui.php:843
+#: includes/features/admin-styles/admin-styles-ui.php:861
 #: includes/redirects/redirects.php:117
 #: includes/redirects/redirects.php:325
 msgid "Save for all Roles"
 msgstr "שמור עבור כל התפקידים"
 
 #: includes/admin-notices/admin-notices-settings.php:65
-#: includes/admin-notices/admin-notices-settings.php:157
+#: includes/admin-notices/admin-notices-settings.php:163
 #: includes/features/admin-menus/admin-menus.php:133
 #: includes/features/admin-menus/admin-menus.php:733
 #: includes/features/admin-styles/admin-styles-ui.php:185
-#: includes/features/admin-styles/admin-styles-ui.php:847
+#: includes/features/admin-styles/admin-styles-ui.php:865
 #: includes/features/admin-styles/admin-styles.php:1204
 #, php-format
 msgid "Save for %s"
@@ -505,10 +508,11 @@ msgid "Enable %1$s access to the Admin Notices area."
 msgstr "אפשר גישה ל-%1$s לאזור הודעות המנהל."
 
 #: includes/admin-notices/admin-notices-settings.php:97
+#: includes/admin-notices/admin-notices-settings.php:100
 msgid "Notifications to remove from WordPress admin pages"
 msgstr "התראות להסרה מעמודי ניהול WordPress"
 
-#: includes/admin-notices/admin-notices-settings.php:114
+#: includes/admin-notices/admin-notices-settings.php:117
 #, php-format
 msgid ""
 "Select the notification types that should be hidden when a user in the %1$s "
@@ -517,16 +521,17 @@ msgstr ""
 "בחר את סוגי ההודעות שצריכים להיות מוסתרים כאשר משתמש בתפקיד %1$s צופה "
 "במסכים של WordPress admin."
 
-#: includes/admin-notices/admin-notices-settings.php:114
-#: includes/admin-notices/admin-notices-settings.php:137
+#: includes/admin-notices/admin-notices-settings.php:117
+#: includes/admin-notices/admin-notices-settings.php:143
 msgid "Click here for more on notice types."
 msgstr "לחץ כאן למידע נוסף על סוגי ההודעות."
 
-#: includes/admin-notices/admin-notices-settings.php:120
+#: includes/admin-notices/admin-notices-settings.php:123
+#: includes/admin-notices/admin-notices-settings.php:126
 msgid "Notifications to display in the Admin Notices area."
 msgstr "הודעות שיוצגו באזור הודעות המנהל."
 
-#: includes/admin-notices/admin-notices-settings.php:137
+#: includes/admin-notices/admin-notices-settings.php:143
 msgid ""
 "Select the notification types that should be displayed in the Admin Notices "
 "area after been removed from the WordPress admin screens."
@@ -534,7 +539,7 @@ msgstr ""
 "בחר את סוגי ההודעות שצריכים להיות מוצגים באזור הודעות המנהל לאחר שהוסרו "
 "ממסכים של WordPress admin."
 
-#: includes/admin-notices/admin-notices-settings.php:171
+#: includes/admin-notices/admin-notices-settings.php:177
 msgid ""
 "Admin Notices allows you to clean up the WordPress admin area by organizing "
 "extra messages and advertisements into one place."
@@ -542,37 +547,37 @@ msgstr ""
 "הודעות המנהל מאפשרות לך לנקות את אזור המנהל של WordPress על ידי ארגון "
 "הודעות נוספות ופרסומות במקום אחד."
 
-#: includes/admin-notices/admin-notices-settings.php:173
-#: includes/features/admin-styles/admin-styles-ui.php:863
+#: includes/admin-notices/admin-notices-settings.php:179
+#: includes/features/admin-styles/admin-styles-ui.php:881
 msgid "Features include:"
 msgstr "המאפיינים כוללים:"
 
-#: includes/admin-notices/admin-notices-settings.php:175
+#: includes/admin-notices/admin-notices-settings.php:181
 msgid "Move selected notice types out of admin pages"
 msgstr "העבר סוגי הודעות שנבחרו מתוך דפי המנהל"
 
-#: includes/admin-notices/admin-notices-settings.php:176
+#: includes/admin-notices/admin-notices-settings.php:182
 msgid "Show selected notices in a dedicated Admin Notices panel"
 msgstr "הצג הודעות שנבחרו בלוח הודעות המנהל המיועד"
 
-#: includes/admin-notices/admin-notices-settings.php:177
+#: includes/admin-notices/admin-notices-settings.php:183
 msgid "Configure notice visibility by user role"
 msgstr "הגדר את נראות ההודעה לפי תפקיד המשתמש"
 
-#: includes/admin-notices/admin-notices-settings.php:179
-#: includes/admin.php:2073
-#: includes/features/admin-features.php:353
+#: includes/admin-notices/admin-notices-settings.php:185
+#: includes/admin.php:2091
+#: includes/features/admin-features.php:368
 #: includes/features/admin-menus/admin-menus.php:755
-#: includes/features/admin-styles/admin-styles-ui.php:870
-#: includes/features/editor-features.php:248
+#: includes/features/admin-styles/admin-styles-ui.php:888
+#: includes/features/editor-features.php:257
 #: includes/features/frontend-features/frontend-features.php:257
-#: includes/features/nav-menus.php:309
-#: includes/features/profile-features.php:261
+#: includes/features/nav-menus.php:321
+#: includes/features/profile-features.php:284
 #: includes/redirects/redirects.php:340
 msgid "View Documentation"
 msgstr "צפה בתיעוד"
 
-#: includes/admin-notices/admin-notices-settings.php:180
+#: includes/admin-notices/admin-notices-settings.php:186
 msgid "How to use Admin Notices"
 msgstr "איך להשתמש בהודעות המנהל"
 
@@ -604,39 +609,55 @@ msgstr ""
 "הודעה זו תועבר ללשונית \"הודעות מושתקות\" ואתה לא תקבל הודעה אם היא תופיע "
 "שוב."
 
-#: includes/admin-notices/admin-notices.php:237
+#: includes/admin-notices/admin-notices.php:87
+msgid "Help"
+msgstr "עזרה"
+
+#: includes/admin-notices/admin-notices.php:92
+msgid "Notice will be displayed on admin pages."
+msgstr "ההודעה תוצג בדפי admin."
+
+#: includes/admin-notices/admin-notices.php:93
+msgid "Notice moved to Silenced Notices."
+msgstr "ההודעה הועברה להודעות מושתקות."
+
+#: includes/admin-notices/admin-notices.php:94
+msgid "Notice moved to Hidden Notices."
+msgstr "ההודעה הועברה להודעות מוסתרות."
+
+#: includes/admin-notices/admin-notices.php:245
 msgid "Hidden Notices"
 msgstr "הודעות מוסתרות"
 
-#: includes/admin-notices/admin-notices.php:241
+#: includes/admin-notices/admin-notices.php:249
 msgid "Silenced Notices"
 msgstr "הודעות מושתקות"
 
-#: includes/admin-notices/admin-notices.php:251
+#: includes/admin-notices/admin-notices.php:259
 msgid "There are currently no admin notices."
 msgstr "נכון לעכשיו אין הודעות מנהל."
 
-#: includes/admin-notices/admin-notices.php:251
+#: includes/admin-notices/admin-notices.php:259
 msgid "Edit the settings."
 msgstr "ערוך את ההגדרות."
 
-#: includes/admin-notices/admin-notices.php:274
+#: includes/admin-notices/admin-notices.php:283
 #: includes/manager.php:914
 #: includes/manager.php:938
 msgid "You do not have permission to manage admin notices."
 msgstr "אין לך הרשאה לנהל הודעות ניהול."
 
-#: includes/admin-notices/admin-notices.php:276
+#: includes/admin-notices/admin-notices.php:285
 #: includes/features/frontend-features/frontend-features-action.php:56
 #: includes/features/frontend-features/frontend-features-action.php:119
 msgid "Invalid action. Reload this page and try again."
 msgstr "פעולה לא חוקית. טען מחדש את הדף הזה וניסיון שוב."
 
-#: includes/admin-notices/admin-notices.php:278
+#: includes/admin-notices/admin-notices.php:287
 msgid "Invalid form."
 msgstr "טופס לא חוקי."
 
-#: includes/admin-notices/admin-notices.php:302
+#: includes/admin-notices/admin-notices.php:311
 msgid "Admin notice status updated successfully."
 msgstr "סטטוס הודעת הניהול עודכן בהצלחה."
 
@@ -815,23 +836,23 @@ msgid "Capability sections"
 msgstr "קטעי יכולות"
 
 #: includes/admin.php:730
-#: includes/admin.php:1258
-#: includes/admin.php:2167, fuzzy
+#: includes/admin.php:1264
+#: includes/admin.php:2185, fuzzy
 msgid "Multisite"
 msgstr "Multisite"
 
 #: includes/admin.php:734
-#: includes/admin.php:1262
+#: includes/admin.php:1268
 msgid "Admin"
 msgstr "Admin"
 
 #: includes/admin.php:820
-#: includes/admin.php:1707
+#: includes/admin.php:1721
 msgid "Invalid Capabilities"
 msgstr "יכולות לא חוקיות"
 
 #: includes/admin.php:826
-#: includes/admin.php:1855
+#: includes/admin.php:1869
 msgid "Additional"
 msgstr "נוסף"
 
@@ -863,14 +884,14 @@ msgid "Filter by post type"
 msgstr "סנן לפי post type"
 
 #: includes/admin.php:885
-#: includes/admin.php:1295
-#: includes/admin.php:1375
-#: includes/admin.php:1411
-#: includes/admin.php:1417
-#: includes/admin.php:1570
-#: includes/admin.php:1691
-#: includes/admin.php:1835
-#: includes/admin.php:2013
+#: includes/admin.php:1301
+#: includes/admin.php:1385
+#: includes/admin.php:1421
+#: includes/admin.php:1427
+#: includes/admin.php:1580
+#: includes/admin.php:1705
+#: includes/admin.php:1849
+#: includes/admin.php:2031
 msgid "check / uncheck / negate all"
 msgstr "סמן / הסר סימון / שלול הכל"
 
@@ -884,14 +905,14 @@ msgid "Toggle all %s capabilities"
 msgstr "החלף את כל יכולות %s"
 
 #: includes/admin.php:998
-#: includes/pp-ui.php:263
-#: includes/pp-ui.php:342
+#: includes/pp-ui.php:265
+#: includes/pp-ui.php:345
 #, php-format
 msgid "The slug for this taxonomy is %s"
 msgstr "ה-slug עבור taxonomy זה הוא %s"
 
 #: includes/admin.php:1000
-#: includes/pp-ui.php:163
+#: includes/pp-ui.php:164
 #, php-format
 msgid "The slug for this post type is %s"
 msgstr "ה-slug עבור post type זה הוא %s"
@@ -901,30 +922,37 @@ msgstr "ה-slug עבור post type זה הוא %s"
 msgid "Toggle all capabilities for %s"
 msgstr "החלף את כל היכולות עבור %s"
 
-#: includes/admin.php:1077
-#: includes/admin.php:1328
-#: includes/admin.php:1627
-#: includes/admin.php:1938
-#: includes/admin.php:1939
+#: includes/admin.php:1078
+#: includes/admin.php:1337
+#: includes/admin.php:1640
+#: includes/admin.php:1955
+#: includes/admin.php:1956
 #, php-format
 msgid "%s: assigned by Permission Group"
 msgstr "%s: הוקצה על ידי קבוצת הרשאות"
 
 #: includes/admin.php:1080
-#: includes/admin.php:1330
-#: includes/admin.php:1629
-#: includes/admin.php:1756
-#: includes/admin.php:1941
+#: includes/admin.php:1336
+#: includes/admin.php:1639
+#: includes/admin.php:1954
+msgid "(via Permission Group)"
+msgstr "(דרך קבוצת הרשאות)"
+
+#: includes/admin.php:1082
+#: includes/admin.php:1339
+#: includes/admin.php:1642
+#: includes/admin.php:1770
+#: includes/admin.php:1958
 #, php-format
 msgid "This capability is %s"
 msgstr "היכולת הזו היא %s"
 
-#: includes/admin.php:1111
+#: includes/admin.php:1116
 #, php-format
 msgid "This capability is controlled by %s"
 msgstr "היכולת הזו נשלטת על ידי %s"
 
-#: includes/admin.php:1114
+#: includes/admin.php:1119
 #, php-format
 msgid ""
 "This capability is controlled by %s Use the sidebar settings to allow this "
@@ -933,16 +961,20 @@ msgstr ""
 "היכולת הזו נשלטת על ידי %s השתמש בהגדרות הצד כדי לאפשר זאת להיות נשלט באופן "
 "עצמאי."
 
-#: includes/admin.php:1131
+#: includes/admin.php:1137
 msgid "Use the sidebar settings to allow this to be controlled independently."
 msgstr "שימוש בהגדרות הצד כדי לאפשר זאת להיות נשלט באופן עצמאי."
 
-#: includes/admin.php:1133
-#: includes/admin.php:1137
+#: includes/admin.php:1139
+#: includes/admin.php:1143
 msgid "This capability is not available for this post type."
 msgstr "היכולת הזו אינה זמינה עבור post type זה."
 
-#: includes/admin.php:1201
+#: includes/admin.php:1145
+msgid "Not available"
+msgstr "לא זמין"
+
+#: includes/admin.php:1207
 msgid ""
 "Admin listing access is normally provided by the \"Edit\" capabilities. "
 "These \"List\" capabilities only apply if the corresponding \"Edit\" "
@@ -953,60 +985,64 @@ msgstr ""
 "אלו חלות רק אם היכולת \"עריכה\" המתאימה חסרה. כמו כן, יכולות \"רשימה\" אלו "
 "יכולות להעניק גישה, אך לא לשלול גישה."
 
-#: includes/admin.php:1280
-#: includes/admin.php:1396
-#: includes/admin.php:1555
-#: includes/admin.php:1825
+#: includes/admin.php:1286
+#: includes/admin.php:1406
+#: includes/admin.php:1565
+#: includes/admin.php:1839
 msgid "Filter capabilities in this section"
 msgstr "סנן יכולות במקטע זה"
 
-#: includes/admin.php:1281
-#: includes/admin.php:1397
-#: includes/admin.php:1556
-#: includes/admin.php:1826
+#: includes/admin.php:1287
+#: includes/admin.php:1407
+#: includes/admin.php:1566
+#: includes/admin.php:1840
 msgid "Filter by capability"
 msgstr "סנן לפי יכולת"
 
-#: includes/admin.php:1284
-#: includes/admin.php:1400
-#: includes/admin.php:1559
-#: includes/admin.php:1829
+#: includes/admin.php:1290
+#: includes/admin.php:1410
+#: includes/admin.php:1569
+#: includes/admin.php:1843
 msgid "No results found. Please try again with a different word."
 msgstr "לא נמצאו תוצאות. אנא נסה שוב עם מילה אחרת."
 
-#: includes/admin.php:1295
-#: includes/admin.php:1375
-#: includes/admin.php:1411
-#: includes/admin.php:1417
-#: includes/admin.php:1570
-#: includes/admin.php:1691
-#: includes/admin.php:1835
-#: includes/admin.php:2013
+#: includes/admin.php:1301
+#: includes/admin.php:1385
+#: includes/admin.php:1421
+#: includes/admin.php:1427
+#: includes/admin.php:1580
+#: includes/admin.php:1705
+#: includes/admin.php:1849
+#: includes/admin.php:2031
 msgid "Capability Name"
 msgstr "שם היכולת"
 
-#: includes/admin.php:1392
+#: includes/admin.php:1402
 msgid "WordPress Core Capabilities"
 msgstr "יכולות הליבה של WordPress"
 
-#: includes/admin.php:1533
-#: includes/admin.php:1591
+#: includes/admin.php:1543
+#: includes/admin.php:1601
 #: includes/features/admin-styles/admin-styles.php:2093
 #: includes/roles/class/class-pp-roles-admin.php:106
 msgid "General"
 msgstr "כללי"
 
-#: includes/admin.php:1551
+#: includes/admin.php:1561
 #, php-format
 msgid "Plugin Capabilities &ndash; %s"
 msgstr "יכולות פלאגין &ndash; %s"
 
-#: includes/admin.php:1633
+#: includes/admin.php:1646
+msgid "More information"
+msgstr "מידע נוסף"
+
+#: includes/admin.php:1646
 #, php-format
 msgid "The User Testing feature also requires the %1$s edit_users %2$s capability."
 msgstr "תכונת בדיקות המשתמשים דורשת גם את %1$s edit_users %2$s capability."
 
-#: includes/admin.php:1712
+#: includes/admin.php:1726
 msgid ""
 "The following entries have no effect. Please assign desired capabilities on "
 "the Editing / Deletion / Private tabs."
@@ -1014,73 +1050,73 @@ msgstr ""
 "הכניסות הבאות אינן משפיעות. אנא הקצו את ההרשאות הרצויות בלשוניות עריכה / "
 "מחיקה / פרטיות."
 
-#: includes/admin.php:1821
+#: includes/admin.php:1835
 msgid "Additional Capabilities"
 msgstr "הרשאות נוספות"
 
-#: includes/admin.php:2006
+#: includes/admin.php:2024
 msgid "You have no additional capabilities."
 msgstr "אין לך הרשאות נוספות."
 
-#: includes/admin.php:2027
+#: includes/admin.php:2045
 msgid "Capabilities allows you change the permissions for any user role."
 msgstr "הרשאות מאפשרות לך לשנות את ההרשאות עבור כל תפקיד משתמש."
 
-#: includes/admin.php:2028
+#: includes/admin.php:2046
 #, php-format
 msgid "%1$s = Capability granted %2$s"
 msgstr "%1$s = הרשאה שניתנה %2$s"
 
-#: includes/admin.php:2028
-#: includes/admin.php:2029
-#: includes/admin.php:2030
-#: includes/features/admin-features.php:348
-#: includes/features/admin-features.php:350
+#: includes/admin.php:2046
+#: includes/admin.php:2047
+#: includes/admin.php:2048
+#: includes/features/admin-features.php:363
+#: includes/features/admin-features.php:365
 #: includes/features/admin-menus/admin-menus.php:750
 #: includes/features/admin-menus/admin-menus.php:752
-#: includes/features/editor-features.php:243
-#: includes/features/editor-features.php:245
+#: includes/features/editor-features.php:252
+#: includes/features/editor-features.php:254
 #: includes/features/frontend-features/frontend-features.php:252
 #: includes/features/frontend-features/frontend-features.php:254
-#: includes/features/nav-menus.php:304
-#: includes/features/nav-menus.php:306
-#: includes/features/profile-features.php:256
-#: includes/features/profile-features.php:258
+#: includes/features/nav-menus.php:316
+#: includes/features/nav-menus.php:318
+#: includes/features/profile-features.php:279
+#: includes/features/profile-features.php:281
 msgid "usage key"
 msgstr "מפתח שימוש"
 
-#: includes/admin.php:2029
+#: includes/admin.php:2047
 #, php-format
 msgid "%1$s = Capability not granted %2$s"
 msgstr "%1$s = הרשאה לא ניתנה %2$s"
 
-#: includes/admin.php:2030
+#: includes/admin.php:2048
 #, php-format
 msgid "%1$s = Capability denied, even if granted by another role %2$s"
 msgstr "%1$s = הרשאה נדחתה, גם אם ניתנה על ידי תפקיד אחר %2$s"
 
-#: includes/admin.php:2038
+#: includes/admin.php:2056
 #, php-format
 msgid "You can also configure this role as a %sPermission Group%s."
 msgstr "אתה יכול גם להגדיר תפקיד זה כ-%sקבוצת הרשאות%s."
 
-#: includes/admin.php:2058
+#: includes/admin.php:2076
 msgid "How to use Capabilities"
 msgstr "איך להשתמש בהרשאות"
 
-#: includes/admin.php:2061
+#: includes/admin.php:2079
 msgid "Toggle How to use Capabilities panel"
 msgstr "החלף את פאנל כיצד להשתמש ביכולות"
 
-#: includes/admin.php:2097
+#: includes/admin.php:2115
 msgid "Capabilities is Safe to Use"
 msgstr "הרשאות בטוחות לשימוש"
 
-#: includes/admin.php:2100
+#: includes/admin.php:2118
 msgid "Toggle Capabilities is Safe to Use panel"
 msgstr "החלף את פאנל יכולות זה בטוח לשימוש"
 
-#: includes/admin.php:2111
+#: includes/admin.php:2129
 msgid ""
 "WordPress stores role capabilities in your database, where they remain even "
 "if the plugin is deactivated."
@@ -1088,7 +1124,7 @@ msgstr ""
 "WordPress שומרת הרשאות תפקידים במסד הנתונים שלך, שם הן נשארות גם אם הפלאגין "
 "מושבת."
 
-#: includes/admin.php:2112
+#: includes/admin.php:2130
 msgid ""
 "Whenever you use PublishPress Capabilities to save changes, it also creates "
 "a backup which you can use to restore a previous configuration."
@@ -1096,40 +1132,40 @@ msgstr ""
 "בכל פעם שאתה משתמש בהרשאות PublishPress כדי לשמור שינויים, הוא גם יוצר "
 "גיבוי שבו תוכל להשתמש כדי לשחזר קונפיגורציה קודמת."
 
-#: includes/admin.php:2115
+#: includes/admin.php:2133
 msgid "Go to the Backup feature"
 msgstr "לך לתכונת הגיבוי"
 
-#: includes/admin.php:2135
+#: includes/admin.php:2153
 msgid "Add a New Capability"
 msgstr "הוסף הרשאה חדשה"
 
-#: includes/admin.php:2138
+#: includes/admin.php:2156
 msgid "Toggle Add a New Capability panel"
 msgstr "החלף את פאנל הוסף יכולת חדשה"
 
-#: includes/admin.php:2145
+#: includes/admin.php:2163
 msgid "New capability name"
 msgstr "שם יכולת חדשה"
 
-#: includes/admin.php:2147
+#: includes/admin.php:2165
 msgid "Add to role"
 msgstr "הוסף לתפקיד"
 
-#: includes/admin.php:2150
+#: includes/admin.php:2168
 msgid "New capabilities are controlled on the Additonal tab."
 msgstr "הרשאות חדשות נשלטות בלשונית נוספות."
 
-#: includes/admin.php:2170
+#: includes/admin.php:2188
 msgid "Toggle Multisite panel"
 msgstr "החלף את פאנל מולטיסייט"
 
-#: includes/admin.php:2208
+#: includes/admin.php:2226
 #: includes/user-capabilities-view.php:169
 msgid "PublishPress Permissions"
 msgstr "הרשאות PublishPress"
 
-#: includes/admin.php:2210
+#: includes/admin.php:2228
 msgid ""
 "Automatically define type-specific capabilities for your custom post types "
 "and taxonomies"
@@ -1137,51 +1173,51 @@ msgstr ""
 "מגדיר אוטומטית הרשאות ספציפיות לסוג עבור סוגי הפוסטים והטקסונומיות המותאמות "
 "שלך"
 
-#: includes/admin.php:2211
+#: includes/admin.php:2229
 msgid "Watch the post type capabilities tutorial"
 msgstr "צפה במדריך יכולות סוג הפוסט"
 
-#: includes/admin.php:2214
+#: includes/admin.php:2232
 msgid "Assign standard WP roles supplementally for a specific post type"
 msgstr "הקצה תפקידי WP סטנדרטיים בנוסף עבור סוג פוסט ספציפי"
 
-#: includes/admin.php:2215
+#: includes/admin.php:2233
 msgid "Watch the supplemental role tutorial"
 msgstr "צפה במדריך תפקידים משלימים"
 
-#: includes/admin.php:2218
+#: includes/admin.php:2236
 msgid ""
 "Assign custom WP roles supplementally for a specific post type "
 "<em>(Pro)</em>"
 msgstr "הקצה תפקידים מותאמים אישית של WP בנוסף לסוג פוסט ספציפי <em>(Pro)</em>"
 
-#: includes/admin.php:2222
+#: includes/admin.php:2240
 msgid "Customize reading permissions per-category or per-post"
 msgstr "התאם אישית הרשאות קריאה לפי קטגוריה או לפי פוסט"
 
-#: includes/admin.php:2223
+#: includes/admin.php:2241
 msgid "Watch the category permissions tutorial"
 msgstr "צפה במדריך הרשאות קטגוריה"
 
-#: includes/admin.php:2226
+#: includes/admin.php:2244
 msgid "Customize editing permissions per-category or per-post <em>(Pro)</em>"
 msgstr "התאם אישית הרשאות עריכה לפי קטגוריה או לפי פוסט <em>(Pro)</em>"
 
-#: includes/admin.php:2227
+#: includes/admin.php:2245
 msgid "Watch the page editing permissions tutorial"
 msgstr "צפה במדריך הרשאות עריכת עמודים"
 
-#: includes/admin.php:2230
+#: includes/admin.php:2248
 msgid ""
 "Custom Post Visibility statuses, fully implemented throughout wp-admin "
 "<em>(Pro)</em>"
 msgstr "סטטוסי נראות פוסט מותאמים, מיושמים לחלוטין ברחבי wp-admin <em>(Pro)</em>"
 
-#: includes/admin.php:2231
+#: includes/admin.php:2249
 msgid "Watch the custom post visibility tutorial"
 msgstr "צפה במדריך על נראות פוסטים מותאמים אישית"
 
-#: includes/admin.php:2234
+#: includes/admin.php:2252
 msgid ""
 "Custom Moderation statuses for access-controlled, multi-step publishing "
 "workflow <em>(Pro)</em>"
@@ -1189,19 +1225,19 @@ msgstr ""
 "סטטוסי מ moderation מותאמים לעבודה עם זרימת פרסום בשלבים עם בקרת גישה "
 "<em>(Pro)</em>"
 
-#: includes/admin.php:2235
+#: includes/admin.php:2253
 msgid "Watch the multi-step moderation tutorial"
 msgstr "צפה במדריך על אכיפת תהליכים מרובי שלבים"
 
-#: includes/admin.php:2238
+#: includes/admin.php:2256
 msgid "Regulate permissions for Edit Flow post statuses <em>(Pro)</em>"
 msgstr "הוסדר הרשאות עבור סטטוסים של Edit Flow <em>(Pro)</em>"
 
-#: includes/admin.php:2239
+#: includes/admin.php:2257
 msgid "Watch the Edit Flow integration tutorial"
 msgstr "צפה במדריך על אינטגרציית Edit Flow"
 
-#: includes/admin.php:2242
+#: includes/admin.php:2260
 msgid ""
 "Customize the moderated editing of published content with Revisionary or "
 "Post Forking <em>(Pro)</em>"
@@ -1209,11 +1245,11 @@ msgstr ""
 "התאם אישית את העריכה המנוהלת של תוכן שפורסם עם Revisionary או Post Forking "
 "<em>(Pro)</em>"
 
-#: includes/admin.php:2243
+#: includes/admin.php:2261
 msgid "Watch the published content revisions tutorial"
 msgstr "צפה במדריך על גרסאות התוכן שפורסמו"
 
-#: includes/admin.php:2246
+#: includes/admin.php:2264
 msgid ""
 "Grant Spectator, Participant or Moderator access to specific bbPress forums "
 "<em>(Pro)</em>"
@@ -1221,43 +1257,43 @@ msgstr ""
 "הענק גישה לספקן, משתתף או מודרטור לפורומים ספציפיים של bbPress "
 "<em>(Pro)</em>"
 
-#: includes/admin.php:2250
+#: includes/admin.php:2268
 msgid "Grant supplemental content permissions to a BuddyPress group <em>(Pro)</em>"
 msgstr "הענק הרשאות תוכן נוספות לקבוצת BuddyPress <em>(Pro)</em>"
 
-#: includes/admin.php:2251
+#: includes/admin.php:2269
 msgid "Watch the BuddyPress content permissions tutorial"
 msgstr "צפה במדריך על הרשאות תוכן ב-BuddyPress"
 
-#: includes/admin.php:2254
+#: includes/admin.php:2272
 msgid "WPML integration to mirror permissions to translations <em>(Pro)</em>"
 msgstr "אינטגרציה של WPML לשכפול הרשאות לתרגומים <em>(Pro)</em>"
 
-#: includes/admin.php:2258
+#: includes/admin.php:2276
 msgid "Member support forum"
 msgstr "פורום תמיכה לחברים"
 
-#: includes/admin.php:2265
+#: includes/admin.php:2283
 #, fuzzy, php-format
 msgid "%1$sgrab%2$s %3$s"
 msgstr "%1$sgrab%2$s %3$s"
 
-#: includes/admin.php:2265
+#: includes/admin.php:2283
 #, php-format
 msgid "%s (free install)"
 msgstr "%s (התקנה חינם)"
 
-#: includes/admin.php:2267
+#: includes/admin.php:2285
 #, fuzzy, php-format
 msgid "%1$sbuy%2$s %3$s"
 msgstr "%1$sbuy%2$s %3$s"
 
-#: includes/admin.php:2267
+#: includes/admin.php:2285
 #, php-format
 msgid "%s info/purchase"
 msgstr "%s מידע/רכישה"
 
-#: includes/admin.php:2300
+#: includes/admin.php:2324
 msgid ""
 "Role level is mostly deprecated. However, it still determines eligibility "
 "for Post Author assignment and limits the application of user editing "
@@ -1266,31 +1302,31 @@ msgstr ""
 "רמת התפקיד בדרך כלל אינה בשימוש. עם זאת, היא עדיין קובעת את הזכאות להקצאת "
 "מחבר פוסט ומגבילה את יישום יכולות העריכה של משתמשים."
 
-#: includes/admin.php:2302
+#: includes/admin.php:2326
 msgid "Level:"
 msgstr "רמה:"
 
-#: includes/admin.php:2346
+#: includes/admin.php:2370
 msgid "Create this role definition in new (future) sites"
 msgstr "צור את הגדרת התפקיד הזו באתרי (עתיד) חדשים"
 
-#: includes/admin.php:2346
+#: includes/admin.php:2370
 msgid "Include in new sites."
 msgstr "כלול באתרי חדשים."
 
-#: includes/admin.php:2349
+#: includes/admin.php:2373
 msgid "Copy / update this role definition to all sites now"
 msgstr "העתק / עדכן את הגדרת התפקיד הזו לכל האתרים עכשיו"
 
-#: includes/admin.php:2349
+#: includes/admin.php:2373
 msgid "Sync role to all sites."
 msgstr "סנכרן תפקידים לכל האתרים."
 
-#: includes/admin.php:2352
+#: includes/admin.php:2376
 msgid "Copy option settings to all sites now"
 msgstr "העתק הגדרות אפשרויות לכל האתרים עכשיו"
 
-#: includes/admin.php:2352
+#: includes/admin.php:2376
 msgid "Sync options to all sites."
 msgstr "סנכרן אפשרויות לכל האתרים."
 
@@ -1540,8 +1576,8 @@ msgstr "מחק"
 #: includes/features/admin-menus/admin-menus.php:502
 #: includes/features/admin-menus/admin-menus.php:642
 #: includes/features/admin-menus/admin-menus.php:659
-#: includes/features/admin-styles/admin-styles-ui.php:474
-#: includes/features/admin-styles/admin-styles-ui.php:489
+#: includes/features/admin-styles/admin-styles-ui.php:491
+#: includes/features/admin-styles/admin-styles-ui.php:507
 msgid "Cancel"
 msgstr "ביטול"
 
@@ -1607,7 +1643,7 @@ msgstr "איפוס ברירות המחדל של WordPress"
 
 #: includes/backup.php:351
 #: includes/backup.php:432
-#: includes/features/profile-features.php:246
+#: includes/features/profile-features.php:269
 msgid "Warning:"
 msgstr "אזהרה:"
 
@@ -1711,9 +1747,15 @@ msgstr "הפעלת או השבתת תכונה תיישם את הסטטוס הח�
 msgid "Admin Feature Restrictions"
 msgstr "מגבלות תכונת מנהל"
 
-#: includes/features/admin-features.php:176
+#: includes/features/admin-features.php:96
+msgid "Admin Feature sections"
+msgstr "מקטעי תכונות admin"
+
+#: includes/features/admin-features.php:190
 #: includes/features/admin-menus/admin-menus.php:264
 #: includes/features/admin-menus/admin-menus.php:287
+#: includes/features/frontend-features/frontend-features.php:171
+#: includes/features/frontend-features/frontend-features.php:188
 #: includes/features/nav-menus.php:128
 #: includes/features/nav-menus.php:148
 #: includes/features/profile-features.php:111
@@ -1721,80 +1763,88 @@ msgstr "מגבלות תכונת מנהל"
 msgid "Toggle all"
 msgstr "הפעל הכל"
 
-#: includes/features/admin-features.php:251
+#: includes/features/admin-features.php:265
 msgid "Wildcard enabled"
 msgstr "אופציית תו-דונק מופעלת"
 
-#: includes/features/admin-features.php:253
+#: includes/features/admin-features.php:267
 msgid "URL targeted"
 msgstr "כתובת URL ממוקדת"
 
-#: includes/features/admin-features.php:255
+#: includes/features/admin-features.php:269
 msgid "URL wildcard"
 msgstr "כתובת URL עם תו-דונק"
 
-#: includes/features/admin-features.php:278
-#: includes/features/editor-features-classic.php:123
-#: includes/features/editor-features-gutenberg.php:120
+#: includes/features/admin-features.php:292
+#: includes/features/editor-features-classic.php:124
+#: includes/features/editor-features-gutenberg.php:121
 msgid "Edit"
 msgstr "עריכה"
 
-#: includes/features/admin-features.php:346
+#: includes/features/admin-features.php:296
+#: includes/features/editor-features-classic.php:128
+#: includes/features/editor-features-gutenberg.php:125
+#: includes/features/frontend-features/frontend-features-ui.php:275
+#, php-format
+msgid "Delete %s"
+msgstr "מחיקת %s"
+
+#: includes/features/admin-features.php:361
 #: includes/functions-admin.php:438
 msgid ""
 "Admin Features allows you to remove elements from the admin area and "
 "toolbar."
 msgstr "תכונות מנהל מאפשרות לך להסיר אלמנטים מאזור המנהל ופס הכלים."
 
-#: includes/features/admin-features.php:349
+#: includes/features/admin-features.php:364
 #: includes/features/admin-menus/admin-menus.php:751
-#: includes/features/editor-features.php:244
+#: includes/features/editor-features.php:253
 #: includes/features/frontend-features/frontend-features.php:253
-#: includes/features/nav-menus.php:305
-#: includes/features/profile-features.php:257
+#: includes/features/nav-menus.php:317
+#: includes/features/profile-features.php:280
 msgid "No change"
 msgstr "אין שינוי"
 
-#: includes/features/admin-features.php:351
+#: includes/features/admin-features.php:366
 #: includes/features/admin-menus/admin-menus.php:753
-#: includes/features/editor-features.php:246
-#: includes/features/nav-menus.php:307
-#: includes/features/profile-features.php:259
+#: includes/features/editor-features.php:255
+#: includes/features/nav-menus.php:319
+#: includes/features/profile-features.php:282
 msgid "This feature is denied"
 msgstr "תכונה זו נדחתה"
 
-#: includes/features/admin-features.php:354
+#: includes/features/admin-features.php:369
 msgid "How to use Admin Features"
 msgstr "איך להשתמש בתכונות מנהל"
 
-#: includes/features/admin-features.php:358
+#: includes/features/admin-features.php:373
 msgid "Admin Features Settings"
 msgstr "הגדרות תכונות מנהל"
 
-#: includes/features/admin-features.php:360
-#: includes/features/admin-features.php:361
+#: includes/features/admin-features.php:375
+#: includes/features/admin-features.php:376
 #: includes/features/admin-menus/admin-menus.php:762
 msgid "Hide Submenus"
 msgstr "הסתר תפריטים משנה"
 
-#: includes/features/admin-menus/admin-menus-controller.php:80
-#: includes/features/admin-menus/admin-menus-controller.php:124
+#: includes/features/admin-menus/admin-menus-controller.php:109
+#: includes/features/admin-menus/admin-menus-controller.php:153
 msgid "You do not have permission to manage menu restrictions."
 msgstr "אין לך הרשאה לנהל את הגבלות התפריט."
 
-#: includes/features/admin-menus/admin-menus-controller.php:85
+#: includes/features/admin-menus/admin-menus-controller.php:114
 msgid "You do not have permission to manage menu restrictions for this role."
 msgstr "אינך מורשה לנהל הגבלות תפריט עבור תפקיד זה."
 
-#: includes/features/admin-menus/admin-menus-controller.php:130
+#: includes/features/admin-menus/admin-menus-controller.php:159
 msgid "You do not have permission to manage menu restrictions for any role."
 msgstr "אינך מורשה לנהל הגבלות תפריט עבור אף תפקיד."
 
-#: includes/features/admin-menus/admin-menus-controller.php:197
+#: includes/features/admin-menus/admin-menus-controller.php:228
 msgid "Settings updated for all editable roles."
 msgstr "ההגדרות עודכנו עבור כל התפקידים שניתן לערוך."
 
-#: includes/features/admin-menus/admin-menus-controller.php:203
+#: includes/features/admin-menus/admin-menus-controller.php:234
 #: includes/manager.php:721
 #: includes/manager.php:774
 #: includes/manager.php:870
@@ -1805,39 +1855,39 @@ msgstr "ההגדרות עודכנו עבור כל התפקידים שניתן ל
 msgid "Settings updated."
 msgstr "הגדרות עודכנו."
 
-#: includes/features/admin-menus/admin-menus-controller.php:222
+#: includes/features/admin-menus/admin-menus-controller.php:253
 msgid "Saving Menu Order..."
 msgstr "שומר סדר תפריט..."
 
-#: includes/features/admin-menus/admin-menus-controller.php:223
+#: includes/features/admin-menus/admin-menus-controller.php:254
 msgid "Saving Menu Name..."
 msgstr "שומר שם תפריט..."
 
-#: includes/features/admin-menus/admin-menus-controller.php:224
+#: includes/features/admin-menus/admin-menus-controller.php:255
 msgid "Menu Name can not be empty."
 msgstr "שם התפריט לא יכול להיות ריק."
 
-#: includes/features/admin-menus/admin-menus-controller.php:225
+#: includes/features/admin-menus/admin-menus-controller.php:256
 msgid "Change Icon"
 msgstr "שנה אייקון"
 
-#: includes/features/admin-menus/admin-menus-controller.php:226
+#: includes/features/admin-menus/admin-menus-controller.php:257
 msgid "Search icons..."
 msgstr "מחפש אייקונים..."
 
-#: includes/features/admin-menus/admin-menus-controller.php:227
+#: includes/features/admin-menus/admin-menus-controller.php:258
 msgid "Menu icon updated"
 msgstr "אייקון התפריט עודכן"
 
-#: includes/features/admin-menus/admin-menus-controller.php:228
+#: includes/features/admin-menus/admin-menus-controller.php:259
 msgid "Error updating menu icon"
 msgstr "שגיאה בעדכון אייקון התפריט"
 
-#: includes/features/admin-menus/admin-menus-controller.php:229
+#: includes/features/admin-menus/admin-menus-controller.php:261
 msgid "Duplicate menu with this Menu URL already exists"
 msgstr "תפריט כפול עם כתובת ה-URL של התפריט הזה כבר קיים"
 
-#: includes/features/admin-menus/admin-menus-controller.php:230
+#: includes/features/admin-menus/admin-menus-controller.php:262
 msgid "Duplicate submenu with the menu url already exist"
 msgstr "תפריט משנה כפול עם כתובת ה-URL של התפריט כבר קיים"
 
@@ -1857,32 +1907,32 @@ msgstr "מטמון תפריט המנהל הוחזר בהצלחה. טוען מח�
 msgid "Admin Menu reset successfully. Reloading page..."
 msgstr "תפריט המנהל הוחזר בהצלחה. טוען מחדש את הדף..."
 
-#: includes/features/admin-menus/admin-menus-filters.php:639
+#: includes/features/admin-menus/admin-menus-filters.php:635
 msgid "Menu deleted successfully."
 msgstr "התפריט נמחק בהצלחה."
 
-#: includes/features/admin-menus/admin-menus-filters.php:667
-#: includes/features/admin-menus/admin-menus-filters.php:716
+#: includes/features/admin-menus/admin-menus-filters.php:663
+#: includes/features/admin-menus/admin-menus-filters.php:712
 msgid "Invalid data"
 msgstr "נתונים לא חוקיים"
 
-#: includes/features/admin-menus/admin-menus-filters.php:672
+#: includes/features/admin-menus/admin-menus-filters.php:668
 msgid "You do not have permission to rename menus for the selected roles."
 msgstr "אינך מורשה לשנות את שמות התפריטים עבור התפקידים שנבחרו."
 
-#: includes/features/admin-menus/admin-menus-filters.php:688
+#: includes/features/admin-menus/admin-menus-filters.php:684
 msgid "Menu Name Updated for all editable roles."
 msgstr "שם התפריט עודכן עבור כל התפקידים שניתן לערוך."
 
-#: includes/features/admin-menus/admin-menus-filters.php:689
+#: includes/features/admin-menus/admin-menus-filters.php:685
 msgid "Menu Name Updated."
 msgstr "שם התפריט עודכן."
 
-#: includes/features/admin-menus/admin-menus-filters.php:720
+#: includes/features/admin-menus/admin-menus-filters.php:716
 msgid "Menu Order Updated."
 msgstr "סדר התפריט עודכן."
 
-#: includes/features/admin-menus/admin-menus-functions.php:65
+#: includes/features/admin-menus/admin-menus-functions.php:138
 #: includes/functions.php:805
 msgid "You do not have permission to access this page."
 msgstr "אין לך הרשאה לגשת לדף זה."
@@ -1966,7 +2016,7 @@ msgid "Empty Space"
 msgstr "מרווח ריק"
 
 #: includes/features/admin-menus/admin-menus.php:196
-#: includes/features/admin-styles/admin-styles-ui.php:397
+#: includes/features/admin-styles/admin-styles-ui.php:409
 msgid "Text"
 msgstr "טקסט"
 
@@ -2162,10 +2212,10 @@ msgid "Custom style not found."
 msgstr "הסגנון המותאם אישית לא נמצא."
 
 #: includes/features/admin-styles/admin-styles-ui.php:55
-#: includes/features/admin-styles/admin-styles-ui.php:654
-#: includes/features/admin-styles/admin-styles-ui.php:655
-#: includes/features/admin-styles/admin-styles-ui.php:741
-#: includes/features/admin-styles/admin-styles-ui.php:742
+#: includes/features/admin-styles/admin-styles-ui.php:672
+#: includes/features/admin-styles/admin-styles-ui.php:673
+#: includes/features/admin-styles/admin-styles-ui.php:759
+#: includes/features/admin-styles/admin-styles-ui.php:760
 #: includes/features/admin-styles/admin-styles.php:2378
 #: includes/features/admin-styles/admin-styles.php:2616
 msgid "Default"
@@ -2205,6 +2255,7 @@ msgid "Value"
 msgstr "ערך"
 
 #: includes/features/admin-styles/admin-styles-ui.php:216
+#: includes/features/admin-styles/admin-styles-ui.php:245
 msgid "Admin Color Scheme"
 msgstr "שיטת צבעים של מנהל"
 
@@ -2222,25 +2273,33 @@ msgstr "התחל מתבנית"
 msgid "Blank Template"
 msgstr "תבנית ריקה"
 
-#: includes/features/admin-styles/admin-styles-ui.php:237
+#: includes/features/admin-styles/admin-styles-ui.php:239
 msgid "Add Custom Style"
 msgstr "הוסף סגנון מותאם אישית"
 
-#: includes/features/admin-styles/admin-styles-ui.php:267
+#: includes/features/admin-styles/admin-styles-ui.php:270
 msgid "Edit custom style"
 msgstr "ערוך סגנון מותאם אישית"
 
-#: includes/features/admin-styles/admin-styles-ui.php:315
+#: includes/features/admin-styles/admin-styles-ui.php:318
 msgid "Edit Color Style"
 msgstr "ערוך סגנון צבע"
 
-#: includes/features/admin-styles/admin-styles-ui.php:318
+#: includes/features/admin-styles/admin-styles-ui.php:321
 msgid ""
 "Customize colors for different admin elements. Changes are previewed "
 "instantly."
 msgstr "התאם צבעים עבור אלמנטים שונים של הניהול. השינויים מוצגים מיד."
 
-#: includes/features/admin-styles/admin-styles-ui.php:349
+#: includes/features/admin-styles/admin-styles-ui.php:324
+msgid "Fields marked * are required."
+msgstr "שדות המסומנים בכוכבית (*) הם שדות חובה."
+
+#: includes/features/admin-styles/admin-styles-ui.php:332
+msgid "Color style sections"
+msgstr "מקטעי סגנון צבע"
+
+#: includes/features/admin-styles/admin-styles-ui.php:359
 msgid ""
 "Add more than one custom admin styles. This feature is available in "
 "PublishPress Capabilities Pro."
@@ -2248,81 +2307,81 @@ msgstr ""
 "הוסף יותר מסגנון ניהול מותאם אחד. תכונה זו זמינה ב-PublishPress "
 "Capabilities Pro."
 
-#: includes/features/admin-styles/admin-styles-ui.php:373
+#: includes/features/admin-styles/admin-styles-ui.php:385
 msgid ""
 "Add CSS selectors (class or ID), choose a style variation, and set a brand "
 "color."
 msgstr "הוסף בוחרי CSS (מחלקה או מזהה), בחר גרסת סגנון, וקבע צבע מותג."
 
-#: includes/features/admin-styles/admin-styles-ui.php:379
+#: includes/features/admin-styles/admin-styles-ui.php:391
 msgid "Add New Element"
 msgstr "הוסף אלמנט חדש"
 
-#: includes/features/admin-styles/admin-styles-ui.php:385
-#: includes/features/admin-styles/admin-styles-ui.php:387
+#: includes/features/admin-styles/admin-styles-ui.php:397
+#: includes/features/admin-styles/admin-styles-ui.php:399
 msgid "Selector"
 msgstr "בחר"
 
-#: includes/features/admin-styles/admin-styles-ui.php:390
+#: includes/features/admin-styles/admin-styles-ui.php:402
 msgid "e.g. .publishpress-wrap h1, #my-plugin-header"
 msgstr "למשל .publishpress-wrap h1, #my-plugin-header"
 
-#: includes/features/admin-styles/admin-styles-ui.php:393
-#: includes/features/admin-styles/admin-styles-ui.php:394
+#: includes/features/admin-styles/admin-styles-ui.php:405
+#: includes/features/admin-styles/admin-styles-ui.php:406
 msgid "Variation"
 msgstr "גרסה"
 
-#: includes/features/admin-styles/admin-styles-ui.php:396
+#: includes/features/admin-styles/admin-styles-ui.php:408
 msgid "Background"
 msgstr "רקע"
 
-#: includes/features/admin-styles/admin-styles-ui.php:398
+#: includes/features/admin-styles/admin-styles-ui.php:410
 msgid "Border"
 msgstr "גבול"
 
-#: includes/features/admin-styles/admin-styles-ui.php:402
-#: includes/features/admin-styles/admin-styles-ui.php:404
+#: includes/features/admin-styles/admin-styles-ui.php:414
+#: includes/features/admin-styles/admin-styles-ui.php:416
 msgid "Brand Color"
 msgstr "צבע מותג"
 
-#: includes/features/admin-styles/admin-styles-ui.php:413
-#: includes/features/admin-styles/admin-styles-ui.php:551
-#: includes/features/admin-styles/admin-styles-ui.php:587
+#: includes/features/admin-styles/admin-styles-ui.php:425
+#: includes/features/admin-styles/admin-styles-ui.php:569
+#: includes/features/admin-styles/admin-styles-ui.php:605
 msgid "Remove"
 msgstr "הסר"
 
-#: includes/features/admin-styles/admin-styles-ui.php:429
+#: includes/features/admin-styles/admin-styles-ui.php:441
 #: includes/features/admin-styles/admin-styles.php:1222
 msgid "Custom Style Name"
 msgstr "שם סגנון מותאם"
 
-#: includes/features/admin-styles/admin-styles-ui.php:437
+#: includes/features/admin-styles/admin-styles-ui.php:450
 msgid "e.g., Company Branding, Dark Mode"
 msgstr "למשל, מיתוג חברה, מצב כהה"
 
-#: includes/features/admin-styles/admin-styles-ui.php:480
-#: includes/features/admin-styles/admin-styles-ui.php:488
+#: includes/features/admin-styles/admin-styles-ui.php:498
+#: includes/features/admin-styles/admin-styles-ui.php:506
 msgid "Delete Custom Style"
 msgstr "מחק סגנון מותאם אישית"
 
-#: includes/features/admin-styles/admin-styles-ui.php:486
+#: includes/features/admin-styles/admin-styles-ui.php:504
 #, php-format
 msgid "Are you sure you want to delete this %1s? %2s %3s"
 msgstr "האם אתה בטוח שברצונך למחוק את ה-%1s הזה? %2s %3s"
 
-#: includes/features/admin-styles/admin-styles-ui.php:487
+#: includes/features/admin-styles/admin-styles-ui.php:505
 msgid "Custom Style"
 msgstr "סגנון מותאם אישית"
 
-#: includes/features/admin-styles/admin-styles-ui.php:512
+#: includes/features/admin-styles/admin-styles-ui.php:530
 msgid "Save Custom Style"
 msgstr "שמור סגנון מותאם אישית"
 
-#: includes/features/admin-styles/admin-styles-ui.php:526
+#: includes/features/admin-styles/admin-styles-ui.php:544
 msgid "Custom Admin Logo"
 msgstr "לוגו מנהל מותאם אישית"
 
-#: includes/features/admin-styles/admin-styles-ui.php:529
+#: includes/features/admin-styles/admin-styles-ui.php:547
 msgid ""
 "Upload a custom logo to replace the WordPress icon in the admin bar. "
 "Recommended: 20px by 20px in SVG or PNG format."
@@ -2330,22 +2389,22 @@ msgstr ""
 "העלא לוגו מותאם אישית כדי להחליף את סמל WordPress בשורת הניהול. מומלץ: 20px "
 "על 20px בפורמט SVG או PNG."
 
-#: includes/features/admin-styles/admin-styles-ui.php:540
+#: includes/features/admin-styles/admin-styles-ui.php:558
 #: includes/features/admin-styles/admin-styles.php:1206
 msgid "Admin logo preview"
 msgstr "תצוגה מקדימה של הלוגו של המנהל"
 
-#: includes/features/admin-styles/admin-styles-ui.php:546
-#: includes/features/admin-styles/admin-styles-ui.php:582
+#: includes/features/admin-styles/admin-styles-ui.php:564
+#: includes/features/admin-styles/admin-styles-ui.php:600
 #: includes/features/admin-styles/admin-styles.php:1200
 msgid "Select Image"
 msgstr "בחר תמונה"
 
-#: includes/features/admin-styles/admin-styles-ui.php:561
+#: includes/features/admin-styles/admin-styles-ui.php:579
 msgid "Custom Favicon"
 msgstr "favicon מותאם אישית"
 
-#: includes/features/admin-styles/admin-styles-ui.php:564
+#: includes/features/admin-styles/admin-styles-ui.php:582
 msgid ""
 "Upload a custom favicon for the admin area. Recommended: 16px by 16px or "
 "32px by 32px in SVG or PNG format."
@@ -2353,40 +2412,40 @@ msgstr ""
 "העלא favicon מותאם אישית לאזור הניהול. מומלץ: 16px על 16px או 32px על 32px "
 "בפורמט SVG או PNG."
 
-#: includes/features/admin-styles/admin-styles-ui.php:575
+#: includes/features/admin-styles/admin-styles-ui.php:593
 #: includes/features/admin-styles/admin-styles.php:1207
 msgid "Admin favicon preview"
 msgstr "תצוגה מקדימה של ה-favicon של המנהל"
 
-#: includes/features/admin-styles/admin-styles-ui.php:596
+#: includes/features/admin-styles/admin-styles-ui.php:614
 msgid "Admin Font Family"
 msgstr "משפחת גופנים של מנהל"
 
-#: includes/features/admin-styles/admin-styles-ui.php:599
+#: includes/features/admin-styles/admin-styles-ui.php:617
 msgid "Set a font stack for the admin area, for example \"Segoe UI\", sans-serif."
 msgstr "קבע ערימת גופנים לאזור הניהול, לדוגמה \"Segoe UI\", sans-serif."
 
-#: includes/features/admin-styles/admin-styles-ui.php:606
+#: includes/features/admin-styles/admin-styles-ui.php:624
 msgid "Preset Fonts"
 msgstr "גופנים מוכנים"
 
-#: includes/features/admin-styles/admin-styles-ui.php:607
+#: includes/features/admin-styles/admin-styles-ui.php:625
 msgid "Custom Value"
 msgstr "ערך מותאם אישית"
 
-#: includes/features/admin-styles/admin-styles-ui.php:611
+#: includes/features/admin-styles/admin-styles-ui.php:629
 msgid "Admin font family preset"
 msgstr "הגדרת משפחת גופן עבור מנהל"
 
-#: includes/features/admin-styles/admin-styles-ui.php:622
+#: includes/features/admin-styles/admin-styles-ui.php:640
 msgid "Custom admin font family"
 msgstr "משפחת גופן מותאמת אישית עבור מנהל"
 
-#: includes/features/admin-styles/admin-styles-ui.php:634
+#: includes/features/admin-styles/admin-styles-ui.php:652
 msgid "Admin Font Size"
 msgstr "גודל גופן מנהל"
 
-#: includes/features/admin-styles/admin-styles-ui.php:637
+#: includes/features/admin-styles/admin-styles-ui.php:655
 msgid ""
 "Set a base font size for the admin area. Leave empty to use the default "
 "WordPress size."
@@ -2394,125 +2453,125 @@ msgstr ""
 "קבע גודל גופן בסיסי לאזור הניהול. השאר ריק כדי להשתמש בגודל ברירת המחדל של "
 "WordPress."
 
-#: includes/features/admin-styles/admin-styles-ui.php:657
-#: includes/features/admin-styles/admin-styles-ui.php:744
+#: includes/features/admin-styles/admin-styles-ui.php:675
+#: includes/features/admin-styles/admin-styles-ui.php:762
 msgid "Named Sizes"
 msgstr "גדלים עם שם"
 
-#: includes/features/admin-styles/admin-styles-ui.php:663
-#: includes/features/admin-styles/admin-styles-ui.php:750
+#: includes/features/admin-styles/admin-styles-ui.php:681
+#: includes/features/admin-styles/admin-styles-ui.php:768
 msgid "Pixel Sizes"
 msgstr "גדלים בפיקסלים"
 
-#: includes/features/admin-styles/admin-styles-ui.php:676
+#: includes/features/admin-styles/admin-styles-ui.php:694
 msgid "Typography Overrides"
 msgstr "הגדרות טיפוגרפיה"
 
-#: includes/features/admin-styles/admin-styles-ui.php:678
+#: includes/features/admin-styles/admin-styles-ui.php:696
 msgid "Optional target-specific typography rules for common admin elements."
 msgstr "כללים אופציונליים ספציפיים למטרה עבור אלמנטים נפוצים במנהל."
 
-#: includes/features/admin-styles/admin-styles-ui.php:684
+#: includes/features/admin-styles/admin-styles-ui.php:702
 msgid "Body Text"
 msgstr "טקסט גוף"
 
-#: includes/features/admin-styles/admin-styles-ui.php:685
+#: includes/features/admin-styles/admin-styles-ui.php:703
 #: includes/features/admin-styles/admin-styles.php:2119
 msgid "Links"
 msgstr "קישורים"
 
-#: includes/features/admin-styles/admin-styles-ui.php:686
+#: includes/features/admin-styles/admin-styles-ui.php:704
 msgid "Headings"
 msgstr "כותרות"
 
-#: includes/features/admin-styles/admin-styles-ui.php:687
+#: includes/features/admin-styles/admin-styles-ui.php:705
 #: includes/features/admin-styles/admin-styles.php:2243
 #: includes/functions-admin.php:270
 #: includes/settings-ui.php:53
 msgid "Admin Menu"
 msgstr "תפריט מנהל"
 
-#: includes/features/admin-styles/admin-styles-ui.php:688
+#: includes/features/admin-styles/admin-styles-ui.php:706
 #: includes/features/admin-styles/admin-styles.php:2285
 msgid "Admin Bar"
 msgstr "שורת מנהל"
 
-#: includes/features/admin-styles/admin-styles-ui.php:689
+#: includes/features/admin-styles/admin-styles-ui.php:707
 msgid "Form Fields"
 msgstr "שדות טופס"
 
-#: includes/features/admin-styles/admin-styles-ui.php:690
+#: includes/features/admin-styles/admin-styles-ui.php:708
 #: includes/features/admin-styles/admin-styles.php:2213
 msgid "Buttons"
 msgstr "כפתורים"
 
-#: includes/features/admin-styles/admin-styles-ui.php:696
+#: includes/features/admin-styles/admin-styles-ui.php:714
 msgid "Target"
 msgstr "מטרה"
 
-#: includes/features/admin-styles/admin-styles-ui.php:697
+#: includes/features/admin-styles/admin-styles-ui.php:715
 msgid "Font Family"
 msgstr "משפחת גופנים"
 
-#: includes/features/admin-styles/admin-styles-ui.php:698
+#: includes/features/admin-styles/admin-styles-ui.php:716
 msgid "Font Size"
 msgstr "גודל גופן"
 
-#: includes/features/admin-styles/admin-styles-ui.php:717
+#: includes/features/admin-styles/admin-styles-ui.php:735
 msgid "Preset"
 msgstr "הגדרה מראש"
 
-#: includes/features/admin-styles/admin-styles-ui.php:718
+#: includes/features/admin-styles/admin-styles-ui.php:736
 #: includes/roles/class/class-pp-roles-list-table.php:425
 msgid "Custom"
 msgstr "מותאם אישית"
 
-#: includes/features/admin-styles/admin-styles-ui.php:722
+#: includes/features/admin-styles/admin-styles-ui.php:740
 #, php-format
 msgid "Font family for %s"
 msgstr "משפחת גופן עבור %s"
 
-#: includes/features/admin-styles/admin-styles-ui.php:732
+#: includes/features/admin-styles/admin-styles-ui.php:750
 #, php-format
 msgid "Custom font family for %s"
 msgstr "משפחת גופן מותאמת אישית עבור %s"
 
-#: includes/features/admin-styles/admin-styles-ui.php:740
+#: includes/features/admin-styles/admin-styles-ui.php:758
 #, php-format
 msgid "Font size for %s"
 msgstr "גודל גופן עבור %s"
 
-#: includes/features/admin-styles/admin-styles-ui.php:767
+#: includes/features/admin-styles/admin-styles-ui.php:785
 msgid "Admin Footer Text"
 msgstr "טקסט תחתון למנהל"
 
-#: includes/features/admin-styles/admin-styles-ui.php:770
+#: includes/features/admin-styles/admin-styles-ui.php:788
 msgid ""
 "Replace the default \"Thanks for creating with WordPress\" message in the "
 "admin footer."
 msgstr "החלף את הודעת ברירת המחדל \"תודה על היצירה עם WordPress\" בתחתית המנהל."
 
-#: includes/features/admin-styles/admin-styles-ui.php:784
+#: includes/features/admin-styles/admin-styles-ui.php:802
 msgid "Replace \"Howdy\""
 msgstr "החלף \"שלום\""
 
-#: includes/features/admin-styles/admin-styles-ui.php:787
+#: includes/features/admin-styles/admin-styles-ui.php:805
 msgid "Replace \"Howdy\" in the admin bar."
 msgstr "החלף \"שלום\" בשורת המנהל."
 
-#: includes/features/admin-styles/admin-styles-ui.php:800
+#: includes/features/admin-styles/admin-styles-ui.php:818
 msgid "Control Settings"
 msgstr "הגדרות בקרת"
 
-#: includes/features/admin-styles/admin-styles-ui.php:802
+#: includes/features/admin-styles/admin-styles-ui.php:820
 msgid "Control how admin styles are applied to users."
 msgstr "בקרת איך סגנונות המנהל מוחלים על משתמשים."
 
-#: includes/features/admin-styles/admin-styles-ui.php:811
+#: includes/features/admin-styles/admin-styles-ui.php:829
 msgid "Hide Admin Color Scheme settings in user profile"
 msgstr "הסתר הגדרות סקימת צבעי מנהל בפרופיל המשתמש"
 
-#: includes/features/admin-styles/admin-styles-ui.php:813
+#: includes/features/admin-styles/admin-styles-ui.php:831
 msgid ""
 "When enabled, users cannot see or change color scheme settings in their "
 "profile. Role-based settings will be applied."
@@ -2520,11 +2579,11 @@ msgstr ""
 "כאשר זה מופעל, משתמשים לא יכולים לראות או לשנות הגדרות סקימת צבעים בפרופיל "
 "שלהם. הגדרות מבוססות תפקיד ייושמו."
 
-#: includes/features/admin-styles/admin-styles-ui.php:821
+#: includes/features/admin-styles/admin-styles-ui.php:839
 msgid "Force role settings (override user selection)"
 msgstr "כפה הגדרות תפקיד (עזוב את בחירת המשתמש)"
 
-#: includes/features/admin-styles/admin-styles-ui.php:823
+#: includes/features/admin-styles/admin-styles-ui.php:841
 msgid ""
 "When enabled, role settings will always apply, overriding any user "
 "selection even if the color scheme UI is visible to them."
@@ -2532,7 +2591,7 @@ msgstr ""
 "כאשר זה מופעל, הגדרות התפקיד יחולו תמיד, עבירות כל בחירת משתמש גם אם ממשק "
 "הצבעים גלוי להם."
 
-#: includes/features/admin-styles/admin-styles-ui.php:861
+#: includes/features/admin-styles/admin-styles-ui.php:879
 msgid ""
 "Admin Styles allows you to customize the WordPress admin area with your own "
 "branding."
@@ -2540,23 +2599,23 @@ msgstr ""
 "Admin Styles מאפשר לך להתאים אישית את אזור הניהול של WordPress עם המיתוג "
 "שלך."
 
-#: includes/features/admin-styles/admin-styles-ui.php:865
+#: includes/features/admin-styles/admin-styles-ui.php:883
 msgid "Custom admin color schemes"
 msgstr "סקימות צבע מותאמות אישית לניהול"
 
-#: includes/features/admin-styles/admin-styles-ui.php:866
+#: includes/features/admin-styles/admin-styles-ui.php:884
 msgid "Replace the WordPress logo and favicon"
 msgstr "החלף את הלוגו של WordPress ואת ה-favicon"
 
-#: includes/features/admin-styles/admin-styles-ui.php:867
+#: includes/features/admin-styles/admin-styles-ui.php:885
 msgid "Custom footer text"
 msgstr "טקסט תחתון מותאם אישית"
 
-#: includes/features/admin-styles/admin-styles-ui.php:868
+#: includes/features/admin-styles/admin-styles-ui.php:886
 msgid "Replace \"Howdy\" text"
 msgstr "החלף את טקסט \"Howdy\""
 
-#: includes/features/admin-styles/admin-styles-ui.php:871
+#: includes/features/admin-styles/admin-styles-ui.php:889
 msgid "How to use Admin Styles"
 msgstr "איך להשתמש ב-Admin Styles"
 
@@ -3046,8 +3105,8 @@ msgstr "מגבלות עורך הקלאסי %s"
 msgid "Select all %s editor restrictions"
 msgstr "בחר את כל ההגבלות של העורך %s"
 
-#: includes/features/editor-features-classic.php:162
-#: includes/features/editor-features-gutenberg.php:158
+#: includes/features/editor-features-classic.php:165
+#: includes/features/editor-features-gutenberg.php:161
 #, php-format
 msgid ""
 "No metaboxes found for %1s. %2s Click here %3s to visit the %4s screen and "
@@ -3066,14 +3125,14 @@ msgid "Editor Feature Restrictions"
 msgstr "מגבלות תכונות העורך"
 
 #: includes/features/editor-features.php:116
-#: includes/features/editor-features.php:222
+#: includes/features/editor-features.php:231
 msgid "Save for all Post Types"
 msgstr "שמור עבור כל סוגי הפוסטים"
 
 #: includes/features/editor-features.php:120
 #: includes/features/editor-features.php:122
-#: includes/features/editor-features.php:226
-#: includes/features/editor-features.php:228
+#: includes/features/editor-features.php:235
+#: includes/features/editor-features.php:237
 #, php-format
 msgid "Save %s Restrictions"
 msgstr "שמור %s מגבלות"
@@ -3090,12 +3149,12 @@ msgstr "קלאסי"
 msgid "show Classic Editor controls"
 msgstr "הצג את בקרי עורך הקלאסי"
 
-#: includes/features/editor-features.php:241
+#: includes/features/editor-features.php:250
 #: includes/functions-admin.php:433
 msgid "Editor Features allows you to remove elements from the post editing screen."
 msgstr "תכונות העורך מאפשרות לך להסיר רכיבים מעמוד עריכת הפוסט."
 
-#: includes/features/editor-features.php:249
+#: includes/features/editor-features.php:258
 msgid "How to use Editor Features"
 msgstr "איך להשתמש בתכונות העורך"
 
@@ -3106,7 +3165,7 @@ msgid "You do not have permission to manage frontend features."
 msgstr "אין לך הרשאה לנהל תכונות צד קדמי."
 
 #: includes/features/frontend-features/frontend-features-action.php:58
-#: includes/features/frontend-features/frontend-features-ui.php:151
+#: includes/features/frontend-features/frontend-features-ui.php:153
 msgid "All fields are required."
 msgstr "כל השדות נדרשים."
 
@@ -3192,23 +3251,23 @@ msgstr "זה יופיע כאן רק באזור הניהול של WordPress."
 msgid "Features:"
 msgstr "תכונות:"
 
-#: includes/features/frontend-features/frontend-features-ui.php:73
+#: includes/features/frontend-features/frontend-features-ui.php:74
 msgid "Hide IDs or Classes"
 msgstr "הסתר מזהים או מחלקות"
 
-#: includes/features/frontend-features/frontend-features-ui.php:74
+#: includes/features/frontend-features/frontend-features-ui.php:75
 msgid "Add Custom CSS"
 msgstr "הוסף CSS מותאם אישית"
 
-#: includes/features/frontend-features/frontend-features-ui.php:75
+#: includes/features/frontend-features/frontend-features-ui.php:76
 msgid "Add Body Class"
 msgstr "הוסף מחלקת גוף"
 
-#: includes/features/frontend-features/frontend-features-ui.php:79
+#: includes/features/frontend-features/frontend-features-ui.php:80
 msgid "IDs or classes to hide"
 msgstr "מזהים או מחלקות להסתיר"
 
-#: includes/features/frontend-features/frontend-features-ui.php:81
+#: includes/features/frontend-features/frontend-features-ui.php:82
 msgid ""
 "Enter IDs or classes to hide. Separate multiple values with a comma "
 "(.custom-item-one, .custom-item-two, #new-item-id)."
@@ -3216,12 +3275,12 @@ msgstr ""
 "הזן מזהים או מחלקות להסתיר. הפרד ערכים מרובים באמצעות פסיקים "
 "(.custom-item-one, .custom-item-two, #new-item-id)."
 
-#: includes/features/frontend-features/frontend-features-ui.php:87
-#: includes/features/frontend-features/frontend-features-ui.php:231
+#: includes/features/frontend-features/frontend-features-ui.php:88
+#: includes/features/frontend-features/frontend-features-ui.php:233
 msgid "Custom CSS"
 msgstr "CSS מותאם"
 
-#: includes/features/frontend-features/frontend-features-ui.php:92
+#: includes/features/frontend-features/frontend-features-ui.php:93
 msgid ""
 "Enter custom CSS to be added to frontend pages. Examples: .custom-style-1 { "
 "color: red; } #custom-header { background: red; } "
@@ -3229,23 +3288,23 @@ msgstr ""
 "הזן CSS מותאם אישית שיתווסף לדפי הקצה הקדמי. דוגמאות: .custom-style-1 { "
 "color: red; } #custom-header { background: red; } "
 
-#: includes/features/frontend-features/frontend-features-ui.php:96
+#: includes/features/frontend-features/frontend-features-ui.php:97
 msgid "Body classes"
 msgstr "מחלקות גוף"
 
-#: includes/features/frontend-features/frontend-features-ui.php:98
+#: includes/features/frontend-features/frontend-features-ui.php:99
 msgid "Enter classes to add the body HTML. Do not include the . before the HTML."
 msgstr "הזינו מחלקות כדי להוסיף את HTML של הגוף. אל תכללו את ה-. לפני ה-HTML."
 
-#: includes/features/frontend-features/frontend-features-ui.php:99
+#: includes/features/frontend-features/frontend-features-ui.php:100
 msgid "Separate multiple values with a space (custom-style-one custom-style-two)."
 msgstr "פרידו בין ערכים מרובים עם רווח (custom-style-one custom-style-two)."
 
-#: includes/features/frontend-features/frontend-features-ui.php:100
+#: includes/features/frontend-features/frontend-features-ui.php:101
 msgid "You can add the CSS for your classes by clicking \"Add Custom CSS\"."
 msgstr "אתם יכולים להוסיף את ה-CSS למחלקות שלכם על ידי לחיצה על \"הוסף CSS מותאם\"."
 
-#: includes/features/frontend-features/frontend-features-ui.php:101
+#: includes/features/frontend-features/frontend-features-ui.php:102
 msgid ""
 "Enter classes that should be added to the body HTML. Separate multiple "
 "values with a space (custom-item-one custom-item-two)."
@@ -3253,50 +3312,56 @@ msgstr ""
 "הזינו מחלקות שצריכות להתווסף ל-HTML של הגוף. פרידו בין ערכים מרובים עם רווח "
 "(custom-item-one custom-item-two)."
 
-#: includes/features/frontend-features/frontend-features-ui.php:109
+#: includes/features/frontend-features/frontend-features-ui.php:110
 msgid "Load on page types:"
 msgstr "טעינה על סוגי עמודים:"
 
-#: includes/features/frontend-features/frontend-features-ui.php:116
+#: includes/features/frontend-features/frontend-features-ui.php:118
 msgid "Whole Site"
 msgstr "כל האתר"
 
-#: includes/features/frontend-features/frontend-features-ui.php:117
+#: includes/features/frontend-features/frontend-features-ui.php:119
 msgid "Selected Pages"
 msgstr "עמודים נבחרים"
 
-#: includes/features/frontend-features/frontend-features-ui.php:125
+#: includes/features/frontend-features/frontend-features-ui.php:127
 msgid "This feature will be added to all pages."
 msgstr "תכונה זו תתוסף לכל העמודים."
 
-#: includes/features/frontend-features/frontend-features-ui.php:133
+#: includes/features/frontend-features/frontend-features-ui.php:135
 msgid "Add post metabox:"
 msgstr "הוסף תיבת מטא פוסט:"
 
-#: includes/features/frontend-features/frontend-features-ui.php:148
+#: includes/features/frontend-features/frontend-features-ui.php:150
 msgid "Cancel Edit"
 msgstr "בטל עריכה"
 
-#: includes/features/frontend-features/frontend-features-ui.php:152
-#: includes/features/frontend-features/frontend-features-ui.php:155
+#: includes/features/frontend-features/frontend-features-ui.php:154
+#: includes/features/frontend-features/frontend-features-ui.php:157
 #: includes/features/restrict-editor-features.php:47
 #: includes/roles/roles.php:10
 msgid "Add New"
 msgstr "הוסף חדש"
 
-#: includes/features/frontend-features/frontend-features-ui.php:153
+#: includes/features/frontend-features/frontend-features-ui.php:155
 msgid "Save Edit"
 msgstr "שמור עריכה"
 
-#: includes/features/frontend-features/frontend-features-ui.php:221
+#: includes/features/frontend-features/frontend-features-ui.php:160
+#. translators: %s: frontend feature title
+#, php-format
+msgid "%s deleted."
+msgstr "הפריט %s נמחק."
+
+#: includes/features/frontend-features/frontend-features-ui.php:223
 msgid "Hidden IDs or Classes"
 msgstr "זיהויים או מחלקות מוסתרות"
 
-#: includes/features/frontend-features/frontend-features-ui.php:226
+#: includes/features/frontend-features/frontend-features-ui.php:228
 msgid "Body Class"
 msgstr "מחלקת גוף"
 
-#: includes/features/frontend-features/frontend-features-ui.php:248
+#: includes/features/frontend-features/frontend-features-ui.php:250
 msgid "Post Type Metabox"
 msgstr "תיבת מטא סוג פוסט"
 
@@ -3324,7 +3389,12 @@ msgstr "איך להשתמש בתכונות צד קדמי"
 msgid "Navigation Menu Restrictions"
 msgstr "הגבלות על תפריטי ניווט"
 
-#: includes/features/nav-menus.php:276
+#: includes/features/nav-menus.php:257
+#, php-format
+msgid "Toggle %s submenu"
+msgstr "הצגה או הסתרה של תפריט המשנה %s"
+
+#: includes/features/nav-menus.php:288
 msgid ""
 "There are no frontend menu links. To control access to navigation menus, "
 "please add menu links."
@@ -3332,12 +3402,12 @@ msgstr ""
 "אין קישורי תפריט צד קדמי. כדי לשלוט בגישה לתפריטי ניווט, אנא הוסף קישורי "
 "תפריט."
 
-#: includes/features/nav-menus.php:302
+#: includes/features/nav-menus.php:314
 #: includes/functions-admin.php:469
 msgid "Navigation Menus allows you to block access to frontend menu links."
 msgstr "תפריטי ניווט מאפשרים לך לחסום גישה לקישורי תפריט צד קדמי."
 
-#: includes/features/nav-menus.php:310
+#: includes/features/nav-menus.php:322
 msgid "How to use Navigation Menus"
 msgstr "איך להשתמש בתפריטי ניווט"
 
@@ -3357,34 +3427,48 @@ msgstr ""
 "אין משתמשים בתפקיד זה. אנא בחר תפקיד שיש בו משתמשים ויכול לגשת למסך "
 "\"פרופיל\"."
 
-#: includes/features/profile-features.php:244
+#: includes/features/profile-features.php:188
+#: includes/features/profile-features.php:222
+#. translators: %s: profile item name
+#, php-format
+msgid "Move %s up"
+msgstr "העברת %s למעלה"
+
+#: includes/features/profile-features.php:192
+#: includes/features/profile-features.php:226
+#. translators: %s: profile item name
+#, php-format
+msgid "Move %s down"
+msgstr "העברת %s למטה"
+
+#: includes/features/profile-features.php:267
 msgid "Allow PublishPress to find profile items for this role."
 msgstr "אפשר ל-PublishPress למצוא פריטי פרופיל עבור תפקיד זה."
 
-#: includes/features/profile-features.php:245
+#: includes/features/profile-features.php:268
 msgid "Find profile items for this role"
 msgstr "מצא פריטי פרופיל עבור תפקיד זה"
 
-#: includes/features/profile-features.php:246
+#: includes/features/profile-features.php:269
 #, php-format
 msgid "The %s role is not enabled for editing. The Find button is disabled."
 msgstr "תפקיד %s לא מופעל לעריכה. כפתור החיפוש מושבת."
 
-#: includes/features/profile-features.php:247
+#: includes/features/profile-features.php:270
 #, php-format
 msgid "This feature will test the \"Profile\" screen as a user in the %s role."
 msgstr "תכונה זו תבדוק את מסך \"פרופיל\" כמשתמש בתפקיד %s."
 
-#: includes/features/profile-features.php:249
+#: includes/features/profile-features.php:272
 msgid "Refresh Profile Features"
 msgstr "רענן תכונות פרופיל"
 
-#: includes/features/profile-features.php:254
+#: includes/features/profile-features.php:277
 #: includes/functions-admin.php:454
 msgid "Profile Features allows you to remove elements from the Profile screen."
 msgstr "תכונות פרופיל מאפשרות לך להסיר אלמנטים ממסך הפרופיל."
 
-#: includes/features/profile-features.php:262
+#: includes/features/profile-features.php:285
 msgid "How to use Profile Features"
 msgstr "איך להשתמש בתכונות פרופיל"
 
@@ -3780,6 +3864,86 @@ msgstr "סנכרון רשת דורש מנהל רשת של האתר הראשי."
 #: includes/handler.php:381
 msgid "Choose an existing role and a synchronization operation."
 msgstr "בחר תפקיד קיים ופעולת סנכרון."
+
+#: includes/hub-usage.php:78
+#. translators: %d: Number of roles.
+#, php-format
+msgid "%d registered role"
+msgid_plural "%d registered roles"
+msgstr[0] "%d תפקיד רשום"
+msgstr[1] "%d תפקידים רשומים"
+msgstr[2] "%d תפקידים רשומים"
+msgstr[3] "%d תפקידים רשומים"
+
+#: includes/hub-usage.php:84
+#. translators: %d: Number of editor restrictions.
+#, php-format
+msgid "%d editor restriction configuration"
+msgid_plural "%d editor restriction configurations"
+msgstr[0] "%d תצורת הגבלת עורך"
+msgstr[1] "%d תצורות הגבלת עורך"
+msgstr[2] "%d תצורות הגבלת עורך"
+msgstr[3] "%d תצורות הגבלת עורך"
+
+#: includes/hub-usage.php:90
+#. translators: %d: Number of admin features.
+#, php-format
+msgid "%d role with admin feature restrictions"
+msgid_plural "%d roles with admin feature restrictions"
+msgstr[0] "%d תפקיד עם הגבלות על תכונות admin"
+msgstr[1] "%d תפקידים עם הגבלות על תכונות admin"
+msgstr[2] "%d תפקידים עם הגבלות על תכונות admin"
+msgstr[3] "%d תפקידים עם הגבלות על תכונות admin"
+
+#: includes/hub-usage.php:96
+#. translators: %d: Number of frontend features.
+#, php-format
+msgid "%d role with frontend feature restrictions"
+msgid_plural "%d roles with frontend feature restrictions"
+msgstr[0] "%d תפקיד עם הגבלות על תכונות בממשק האתר"
+msgstr[1] "%d תפקידים עם הגבלות על תכונות בממשק האתר"
+msgstr[2] "%d תפקידים עם הגבלות על תכונות בממשק האתר"
+msgstr[3] "%d תפקידים עם הגבלות על תכונות בממשק האתר"
+
+#: includes/hub-usage.php:102
+#. translators: %d: Number of profile features.
+#, php-format
+msgid "%d role with profile feature restrictions"
+msgid_plural "%d roles with profile feature restrictions"
+msgstr[0] "%d תפקיד עם הגבלות על תכונות הפרופיל"
+msgstr[1] "%d תפקידים עם הגבלות על תכונות הפרופיל"
+msgstr[2] "%d תפקידים עם הגבלות על תכונות הפרופיל"
+msgstr[3] "%d תפקידים עם הגבלות על תכונות הפרופיל"
+
+#: includes/hub-usage.php:108
+#. translators: %d: Number of admin menus.
+#, php-format
+msgid "%d role with admin menu restrictions"
+msgid_plural "%d roles with admin menu restrictions"
+msgstr[0] "%d תפקיד עם הגבלות על תפריטי admin"
+msgstr[1] "%d תפקידים עם הגבלות על תפריטי admin"
+msgstr[2] "%d תפקידים עם הגבלות על תפריטי admin"
+msgstr[3] "%d תפקידים עם הגבלות על תפריטי admin"
+
+#: includes/hub-usage.php:114
+#. translators: %d: Number of nav menus.
+#, php-format
+msgid "%d role with navigation menu restrictions"
+msgid_plural "%d roles with navigation menu restrictions"
+msgstr[0] "%d תפקיד עם הגבלות על תפריטי ניווט"
+msgstr[1] "%d תפקידים עם הגבלות על תפריטי ניווט"
+msgstr[2] "%d תפקידים עם הגבלות על תפריטי ניווט"
+msgstr[3] "%d תפקידים עם הגבלות על תפריטי ניווט"
+
+#: includes/hub-usage.php:120
+#. translators: %d: Number of redirects.
+#, php-format
+msgid "%d role with redirect settings"
+msgid_plural "%d roles with redirect settings"
+msgstr[0] "%d תפקיד עם הגדרות הפניה מחדש"
+msgstr[1] "%d תפקידים עם הגדרות הפניה מחדש"
+msgstr[2] "%d תפקידים עם הגדרות הפניה מחדש"
+msgstr[3] "%d תפקידים עם הגדרות הפניה מחדש"
 
 #: includes/manager.php:251
 msgid "This capability is explicitly negated. Click to add/remove normally."
@@ -4422,27 +4586,27 @@ msgstr "בחר תפקיד שניתן לעריכה לצורך לכידת פרופ
 msgid "A post type or taxonomy does not exist."
 msgstr "post type או taxonomy אינם קיימים."
 
-#: includes/mcp/advanced-operations.php:130
+#: includes/mcp/advanced-operations.php:123
 msgid "Post not found."
 msgstr "הפוסט לא נמצא."
 
-#: includes/mcp/advanced-operations.php:136
+#: includes/mcp/advanced-operations.php:129
 msgid "A frontend element does not exist."
 msgstr "רכיב בממשק הקדמי אינו קיים."
 
-#: includes/mcp/advanced-operations.php:153
+#: includes/mcp/advanced-operations.php:146
 msgid "Invalid menu slug."
 msgstr "קיצור הדרך של התפריט אינו תקין."
 
-#: includes/mcp/advanced-operations.php:157
+#: includes/mcp/advanced-operations.php:150
 msgid "Custom menu not found."
 msgstr "התפריט המותאם אישית לא נמצא."
 
-#: includes/mcp/advanced-operations.php:162
+#: includes/mcp/advanced-operations.php:155
 msgid "Title, capability and submenu parent are required."
 msgstr "נדרשים כותרת, יכולת ואב לתפריט משנה."
 
-#: includes/mcp/advanced-operations.php:165
+#: includes/mcp/advanced-operations.php:158
 msgid "Unsupported menu URL."
 msgstr "כתובת ה-URL של התפריט אינה נתמכת."
 
@@ -4508,22 +4672,10 @@ msgstr ""
 "dry_run מציג תצוגה מקדימה של שינויי היכולות."
 
 #: includes/mcp/advanced-registry.php:87
-msgid "Reset roles"
-msgstr "איפוס תפקידים"
-
-#: includes/mcp/advanced-registry.php:88
-msgid ""
-"Role reset requires the native Backup screen. MCP refuses recovery hooks "
-"that could introduce administrator-level grants."
-msgstr ""
-"איפוס תפקידים מחייב שימוש במסך הגיבוי המקורי. MCP מסרב להשתמש ב-hooks "
-"לשחזור שעלולים להעניק הרשאות ברמת מנהל."
-
-#: includes/mcp/advanced-registry.php:98
 msgid "Test user access"
 msgstr "בדיקת גישת משתמש"
 
-#: includes/mcp/advanced-registry.php:99
+#: includes/mcp/advanced-registry.php:88
 msgid ""
 "Test an eligible user’s permission through the User Testing access rules "
 "without switching cookies or the MCP identity."
@@ -4531,11 +4683,11 @@ msgstr ""
 "בדיקת ההרשאות של משתמש שעומד בתנאים באמצעות כללי הגישה של בדיקת משתמש, בלי "
 "להחליף קובצי Cookie או את זהות MCP."
 
-#: includes/mcp/advanced-registry.php:113
+#: includes/mcp/advanced-registry.php:102
 msgid "Sync role network"
 msgstr "סנכרון רשת תפקידים"
 
-#: includes/mcp/advanced-registry.php:114
+#: includes/mcp/advanced-registry.php:103
 msgid ""
 "Queue the existing role/capability and option synchronization across "
 "network sites. Requires a main-site network administrator. MCP refuses "
@@ -4544,21 +4696,21 @@ msgstr ""
 "הוספה לתור של סנכרון התפקידים/יכולות והאפשרויות הקיים בין אתרי הרשת. נדרש "
 "מנהל רשת באתר הראשי. MCP מסרב לסנכרן תפקידים בעלי יכולות ברמת מנהל."
 
-#: includes/mcp/advanced-registry.php:135
+#: includes/mcp/advanced-registry.php:124
 msgid "Get post frontend elements"
 msgstr "קבלת רכיבי חזית של פוסט"
 
-#: includes/mcp/advanced-registry.php:136
+#: includes/mcp/advanced-registry.php:125
 msgid ""
 "Read a post’s frontend element overrides (Pro), respecting edit_post "
 "permission."
 msgstr "קריאת ההגדרות העוקפות של רכיבי החזית של פוסט (Pro), בכפוף להרשאת edit_post."
 
-#: includes/mcp/advanced-registry.php:144
+#: includes/mcp/advanced-registry.php:133
 msgid "Set post frontend elements"
 msgstr "הגדרת רכיבי חזית של פוסט"
 
-#: includes/mcp/advanced-registry.php:145
+#: includes/mcp/advanced-registry.php:134
 msgid ""
 "Replace a post’s enabled frontend element overrides (Pro). Empty list "
 "clears them."
@@ -4566,11 +4718,11 @@ msgstr ""
 "החלפת ההגדרות העוקפות המופעלות של רכיבי החזית של פוסט (Pro). רשימה ריקה "
 "מסירה אותן."
 
-#: includes/mcp/advanced-registry.php:154
+#: includes/mcp/advanced-registry.php:143
 msgid "Manage custom admin menu"
 msgstr "ניהול תפריט admin מותאם אישית"
 
-#: includes/mcp/advanced-registry.php:155
+#: includes/mcp/advanced-registry.php:144
 msgid ""
 "Create/update/delete a custom admin menu or separator (Pro). Menu data "
 "contains no executable callbacks. Refreshes menu snapshots."
@@ -5384,7 +5536,11 @@ msgstr ""
 msgid "Unique Post Type Capabilities"
 msgstr "יכולות ייחודיות לסוג פוסט"
 
-#: includes/pp-ui.php:120
+#: includes/pp-ui.php:111
+msgid "Toggle Unique Post Type Capabilities panel"
+msgstr "הצגה או הסתרה של חלונית היכולות הייחודיות של סוג הפוסט"
+
+#: includes/pp-ui.php:121
 #. translators: %1$s and %2$s are link tags for 'Find out more.'
 #, php-format
 msgid ""
@@ -5394,11 +5550,11 @@ msgstr ""
 "אפשר להפעיל את הרשאות סוג הפוסט בנפרד מאזורים אחרים של WordPress. %1$sלמד "
 "עוד.%2$s"
 
-#: includes/pp-ui.php:191
+#: includes/pp-ui.php:192
 msgid "Use the \"Create\" capability for selected post types"
 msgstr "השתמש ביכולת \"צור\" עבור סוגי הפוסטים הנבחרים"
 
-#: includes/pp-ui.php:192
+#: includes/pp-ui.php:193
 msgid ""
 "This will cause a new capability to be required for creating posts, and "
 "enable a checkbox column here for role assignments. Normally, post creation "
@@ -5407,27 +5563,35 @@ msgstr ""
 "זה ידרוש יכולת חדשה ליצירת פוסטים, ויפעיל עמודת תיבת סימון כאן עבור הקצאות "
 "תפקידים. בדרך כלל, יצירת פוסטים נשלטת על ידי היכולת \"ערוך\"."
 
-#: includes/pp-ui.php:200
-#: includes/pp-ui.php:286
-#: includes/pp-ui.php:365
+#: includes/pp-ui.php:201
+#: includes/pp-ui.php:288
+#: includes/pp-ui.php:368
 msgid "Update"
 msgstr "עדכון"
 
-#: includes/pp-ui.php:221
+#: includes/pp-ui.php:222
 msgid "Unique Taxonomy Capabilities"
 msgstr "יכולות ייחודיות לטקסונומיה"
 
-#: includes/pp-ui.php:230
+#: includes/pp-ui.php:225
+msgid "Toggle Unique Taxonomy Capabilities panel"
+msgstr "הצגה או הסתרה של חלונית היכולות הייחודיות של taxonomy"
+
+#: includes/pp-ui.php:232
 msgid ""
 "Allow taxonomy permissions to be controlled separately from other areas of "
 "WordPress."
 msgstr "אפשר להפעיל את הרשאות הטקסונומיה בנפרד מאזורים אחרים של WordPress."
 
-#: includes/pp-ui.php:301
+#: includes/pp-ui.php:303
 msgid "Detailed Taxonomy Capabilities"
 msgstr "יכולות מסווג מפורטות"
 
-#: includes/pp-ui.php:311
+#: includes/pp-ui.php:306
+msgid "Toggle Detailed Taxonomy Capabilities panel"
+msgstr "הצגה או הסתרה של חלונית היכולות המפורטות של taxonomy"
+
+#: includes/pp-ui.php:314
 msgid ""
 "Allow \"Edit\", \"Delete\" and \"Assign\" capabilities separately from the "
 "\"Manage\" capability."
@@ -5770,16 +5934,16 @@ msgstr "העתק תפקיד"
 msgid "Create New Role"
 msgstr "צור תפקיד חדש"
 
-#: includes/roles/class/class-pp-roles-admin.php:682
+#: includes/roles/class/class-pp-roles-admin.php:686
 #, php-format
 msgid "These can be edited on the %1s Capabilities screen %2s"
 msgstr "אלה יכולים להיות ערוכים במסך %1s אפשרויות %2s"
 
-#: includes/roles/class/class-pp-roles-admin.php:710
+#: includes/roles/class/class-pp-roles-admin.php:716
 msgid "Load More"
 msgstr "טען עוד"
 
-#: includes/roles/class/class-pp-roles-admin.php:713
+#: includes/roles/class/class-pp-roles-admin.php:719
 msgid "Load Less"
 msgstr "טען פחות"
 
@@ -5883,6 +6047,15 @@ msgstr "מושבת"
 #: includes/roles/class/class-pp-roles-list-table.php:423, fuzzy
 msgid "WordPress Core"
 msgstr "WordPress Core"
+
+#: includes/roles/class/class-pp-roles-list-table.php:441
+#: includes/roles/class/class-pp-roles-list-table.php:483
+msgid "Yes"
+msgstr "כן"
+
+#: includes/roles/class/class-pp-roles-list-table.php:485
+msgid "No"
+msgstr "לא"
 
 #: includes/roles/class/class-pp-roles-list-table.php:718
 msgid "Search Roles"
@@ -6255,21 +6428,27 @@ msgstr "אי אפשר להקצות תפקיד מושבת."
 msgid "You cannot remove your own roles through this action."
 msgstr "אי אפשר להסיר את התפקידים שלך באמצעות הפעולה הזאת."
 
-#: common/js/admin.dev.js:1118
+#: common/js/admin.dev.js:885
+#. translators: 1: item name, 2: new position, 3: total number of items
+#, js-format
+msgid "%1$s moved to position %2$d of %3$d"
+msgstr "%1$s הועבר למיקום %2$d מתוך %3$d"
+
+#: common/js/admin.dev.js:1228
 #: includes/features/admin-menus/assets/js/admin-menus.js:184
 msgid "Updating Settings..."
 msgstr "עדכון הגדרות..."
 
-#: common/js/admin.dev.js:1154
+#: common/js/admin.dev.js:1264
 msgid "Updating access..."
 msgstr "עדכון גישה..."
 
-#: common/js/admin.dev.js:1173
-#: common/js/admin.dev.js:1178
+#: common/js/admin.dev.js:1283
+#: common/js/admin.dev.js:1288
 msgid "Error updating access."
 msgstr "שגיאה בעדכון גישה."
 
-#: common/js/admin.dev.js:1276
+#: common/js/admin.dev.js:1386
 #: includes/features/admin-menus/assets/js/admin-menus.js:723
 msgid " Error: changes can't be saved."
 msgstr "שגיאה: לא ניתן לשמור שינויים."
@@ -6285,3 +6464,23 @@ msgstr "עליך לבחור לפחות אפשרות אחת לאיפוס."
 #: includes/features/admin-menus/assets/js/admin-menus.js:220
 msgid "Resetting option..."
 msgstr "מאפס אפשרות..."
+
+#: includes/admin-notices/admin-notices.php:88
+msgctxt "admin notice type"
+msgid "success"
+msgstr "הצלחה"
+
+#: includes/admin-notices/admin-notices.php:89
+msgctxt "admin notice type"
+msgid "error"
+msgstr "שגיאה"
+
+#: includes/admin-notices/admin-notices.php:90
+msgctxt "admin notice type"
+msgid "warning"
+msgstr "אזהרה"
+
+#: includes/admin-notices/admin-notices.php:91
+msgctxt "admin notice type"
+msgid "info"
+msgstr "מידע"

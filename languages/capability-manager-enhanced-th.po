@@ -2,8 +2,8 @@
 # This file is distributed under the GPLv3.
 msgid ""
 msgstr ""
-"Project-Id-Version: PublishPress Capabilities 2.42.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/project\n"
+"Project-Id-Version: PublishPress Capabilities 2.55.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/PublishPress-Capabilities\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Thai "
 "<https://weblate.publishpress.com/projects/publishpress-capabilities/"
@@ -12,13 +12,14 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2026-11-27T08:35:46+00:00\n"
-"PO-Revision-Date: 2026-11-27 14:07+0000\n"
+"PO-Revision-Date: 2026-12-14 09:29+0000\n"
 "X-Generator: Weblate 2026.6.1\n"
 "X-Domain: capability-manager-enhanced\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
 "Language: th\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 
 #: capsman-enhanced.php:3
+#: includes/hub-usage.php:18
 #. Plugin Name of the plugin
 msgid "PublishPress Capabilities"
 msgstr "ความสามารถของ PublishPress"
@@ -51,7 +52,7 @@ msgstr "PublishPress"
 msgid "https://publishpress.com/"
 msgstr "https://publishpress.com/"
 
-#: capsman-enhanced.php:115
+#: capsman-enhanced.php:87
 #, php-format
 msgid ""
 "%1s Error: %2s  PublishPress Capabilities cannot function because another "
@@ -60,7 +61,7 @@ msgstr ""
 "%1s ข้อผิดพลาด: %2s  PublishPress Capabilities "
 "ไม่สามารถทำงานได้เนื่องจากมีสำเนาอื่นของปลั๊กอินที่เปิดใช้งานอยู่。"
 
-#: capsman-enhanced.php:144
+#: capsman-enhanced.php:116
 msgid "This plugin can be deleted."
 msgstr "สามารถลบปลั๊กอินนี้ได้"
 
@@ -87,7 +88,7 @@ msgstr ""
 #: includes-core/frontend-features-promo.php:32
 #: includes/admin-load.php:1843
 #: includes/features/admin-menus/admin-menus.php:155
-#: includes/features/admin-styles/admin-styles-ui.php:354
+#: includes/features/admin-styles/admin-styles-ui.php:364
 msgid "Upgrade to Pro"
 msgstr "อัปเกรดเป็น Pro"
 
@@ -109,7 +110,7 @@ msgid "Block by URL"
 msgstr "บล็อกตาม URL"
 
 #: includes-core/CoreAdmin.php:128
-#: includes/features/frontend-features/frontend-features-ui.php:240
+#: includes/features/frontend-features/frontend-features-ui.php:242
 msgid "Pages"
 msgstr "หน้า"
 
@@ -192,6 +193,7 @@ msgstr ""
 "ฟีเจอร์นี้มีใน PublishPress Capabilities Pro。"
 
 #: includes-core/frontend-features-promo.php:39
+#: includes/features/editor-features.php:154
 msgid "Post types"
 msgstr "ประเภทโพสต์"
 
@@ -231,7 +233,7 @@ msgstr "ไม่มีผลลัพธ์ที่ตรงกัน"
 #: includes/functions-admin.php:427
 #: includes/functions-admin.php:519
 #: includes/manager.php:446
-#: includes/roles/class/class-pp-roles-admin.php:667
+#: includes/roles/class/class-pp-roles-admin.php:671
 #: includes/settings-ui.php:35
 msgid "Capabilities"
 msgstr "ความสามารถ"
@@ -258,18 +260,18 @@ msgstr ""
 "สถานะฟีเจอร์ถูกจัดคิวสำหรับทุกเว็บไซต์ในเครือข่าย"
 
 #: includes/admin-load.php:698
-#: common/js/admin.dev.js:1276
+#: common/js/admin.dev.js:1386
 #: includes/features/admin-menus/assets/js/admin-menus.js:723
 msgid "Changes saved!"
 msgstr "บันทึกการเปลี่ยนแปลงเรียบร้อย!"
 
 #: includes/admin-load.php:709
-#: includes/admin-notices/admin-notices.php:265
+#: includes/admin-notices/admin-notices.php:274
 #: includes/features/admin-menus/admin-menus-filters.php:528
 #: includes/features/admin-menus/admin-menus-filters.php:559
 #: includes/features/admin-menus/admin-menus-filters.php:609
-#: includes/features/admin-menus/admin-menus-filters.php:650
-#: includes/features/admin-menus/admin-menus-filters.php:704
+#: includes/features/admin-menus/admin-menus-filters.php:646
+#: includes/features/admin-menus/admin-menus-filters.php:700
 #: includes/features/frontend-features/frontend-features-action.php:41
 #: includes/features/frontend-features/frontend-features-action.php:110
 #: includes/features/restrict-profile-features.php:29
@@ -280,8 +282,8 @@ msgstr "เกิดข้อผิดพลาด!"
 #: includes/features/admin-menus/admin-menus-filters.php:533
 #: includes/features/admin-menus/admin-menus-filters.php:564
 #: includes/features/admin-menus/admin-menus-filters.php:614
-#: includes/features/admin-menus/admin-menus-filters.php:655
-#: includes/features/admin-menus/admin-menus-filters.php:709
+#: includes/features/admin-menus/admin-menus-filters.php:651
+#: includes/features/admin-menus/admin-menus-filters.php:705
 msgid "Security check failed"
 msgstr "การตรวจสอบความปลอดภัยล้มเหลว"
 
@@ -289,8 +291,8 @@ msgstr "การตรวจสอบความปลอดภัยล้ม
 #: includes/features/admin-menus/admin-menus-filters.php:535
 #: includes/features/admin-menus/admin-menus-filters.php:566
 #: includes/features/admin-menus/admin-menus-filters.php:616
-#: includes/features/admin-menus/admin-menus-filters.php:657
-#: includes/features/admin-menus/admin-menus-filters.php:711
+#: includes/features/admin-menus/admin-menus-filters.php:653
+#: includes/features/admin-menus/admin-menus-filters.php:707
 msgid "Permission denied"
 msgstr "การเข้าถึงถูกปฏิเสธ"
 
@@ -445,9 +447,10 @@ msgid "Current Role"
 msgstr "บทบาทปัจจุบัน"
 
 #: includes/admin-notices/admin-notices-settings.php:33
-#: includes/admin-notices/admin-notices.php:212
-#: includes/admin-notices/admin-notices.php:250
-#: includes/admin-notices/admin-notices.php:253
+#: includes/admin-notices/admin-notices.php:220
+#: includes/admin-notices/admin-notices.php:240
+#: includes/admin-notices/admin-notices.php:258
+#: includes/admin-notices/admin-notices.php:261
 #: includes/functions-admin.php:242
 #: includes/functions-admin.php:478
 #: includes/functions-admin.php:547
@@ -479,20 +482,20 @@ msgid "Switch Role"
 msgstr "สลับบทบาท"
 
 #: includes/admin-notices/admin-notices-settings.php:61
-#: includes/admin-notices/admin-notices-settings.php:153
+#: includes/admin-notices/admin-notices-settings.php:159
 #: includes/features/admin-styles/admin-styles-ui.php:181
-#: includes/features/admin-styles/admin-styles-ui.php:843
+#: includes/features/admin-styles/admin-styles-ui.php:861
 #: includes/redirects/redirects.php:117
 #: includes/redirects/redirects.php:325
 msgid "Save for all Roles"
 msgstr "บันทึกสำหรับทุกบทบาท"
 
 #: includes/admin-notices/admin-notices-settings.php:65
-#: includes/admin-notices/admin-notices-settings.php:157
+#: includes/admin-notices/admin-notices-settings.php:163
 #: includes/features/admin-menus/admin-menus.php:133
 #: includes/features/admin-menus/admin-menus.php:733
 #: includes/features/admin-styles/admin-styles-ui.php:185
-#: includes/features/admin-styles/admin-styles-ui.php:847
+#: includes/features/admin-styles/admin-styles-ui.php:865
 #: includes/features/admin-styles/admin-styles.php:1204
 #, php-format
 msgid "Save for %s"
@@ -508,10 +511,11 @@ msgid "Enable %1$s access to the Admin Notices area."
 msgstr "เปิดใช้งาน %1$s การเข้าถึงพื้นที่การแจ้งเตือนของผู้ดูแลระบบ."
 
 #: includes/admin-notices/admin-notices-settings.php:97
+#: includes/admin-notices/admin-notices-settings.php:100
 msgid "Notifications to remove from WordPress admin pages"
 msgstr "การแจ้งเตือนที่จะลบจากหน้าแอดมินของ WordPress"
 
-#: includes/admin-notices/admin-notices-settings.php:114
+#: includes/admin-notices/admin-notices-settings.php:117
 #, php-format
 msgid ""
 "Select the notification types that should be hidden when a user in the %1$s "
@@ -520,16 +524,17 @@ msgstr ""
 "เลือกประเภทการแจ้งเตือนที่ควรซ่อนเมื่อผู้ใช้ที่มีบทบาท %1$s "
 "กำลังดูหน้าจอผู้ดูแลระบบของ WordPress。"
 
-#: includes/admin-notices/admin-notices-settings.php:114
-#: includes/admin-notices/admin-notices-settings.php:137
+#: includes/admin-notices/admin-notices-settings.php:117
+#: includes/admin-notices/admin-notices-settings.php:143
 msgid "Click here for more on notice types."
 msgstr "คลิกที่นี่เพื่อดูข้อมูลเพิ่มเติมเกี่ยวกับประเภทการแจ้งเตือน."
 
-#: includes/admin-notices/admin-notices-settings.php:120
+#: includes/admin-notices/admin-notices-settings.php:123
+#: includes/admin-notices/admin-notices-settings.php:126
 msgid "Notifications to display in the Admin Notices area."
 msgstr "การแจ้งเตือนที่จะแสดงในพื้นที่การแจ้งเตือนของแอดมิน."
 
-#: includes/admin-notices/admin-notices-settings.php:137
+#: includes/admin-notices/admin-notices-settings.php:143
 msgid ""
 "Select the notification types that should be displayed in the Admin Notices "
 "area after been removed from the WordPress admin screens."
@@ -537,7 +542,7 @@ msgstr ""
 "เลือกประเภทการแจ้งเตือนที่ควรแสดงในพื้นที่การแจ้งเตือนของผู้ดูแลระบบหลังจากถ"
 "ูกลบออกจากหน้าจอผู้ดูแลระบบของ WordPress。"
 
-#: includes/admin-notices/admin-notices-settings.php:171
+#: includes/admin-notices/admin-notices-settings.php:177
 msgid ""
 "Admin Notices allows you to clean up the WordPress admin area by organizing "
 "extra messages and advertisements into one place."
@@ -545,37 +550,37 @@ msgstr ""
 "Admin Notices ช่วยให้คุณจัดระเบียบพื้นที่ผู้ดูแลระบบของ WordPress "
 "โดยการจัดระเบียบข้อความและโฆษณาเพิ่มเติมให้อยู่ในที่เดียว。"
 
-#: includes/admin-notices/admin-notices-settings.php:173
-#: includes/features/admin-styles/admin-styles-ui.php:863
+#: includes/admin-notices/admin-notices-settings.php:179
+#: includes/features/admin-styles/admin-styles-ui.php:881
 msgid "Features include:"
 msgstr "ฟีเจอร์รวมถึง:"
 
-#: includes/admin-notices/admin-notices-settings.php:175
+#: includes/admin-notices/admin-notices-settings.php:181
 msgid "Move selected notice types out of admin pages"
 msgstr "ย้ายประเภทการแจ้งเตือนที่เลือกออกจากหน้าของแอดมิน"
 
-#: includes/admin-notices/admin-notices-settings.php:176
+#: includes/admin-notices/admin-notices-settings.php:182
 msgid "Show selected notices in a dedicated Admin Notices panel"
 msgstr "แสดงการแจ้งเตือนที่เลือกในแผงการแจ้งเตือนของแอดมินที่เฉพาะเจาะจง"
 
-#: includes/admin-notices/admin-notices-settings.php:177
+#: includes/admin-notices/admin-notices-settings.php:183
 msgid "Configure notice visibility by user role"
 msgstr "กำหนดการมองเห็นการแจ้งเตือนตามบทบาทผู้ใช้"
 
-#: includes/admin-notices/admin-notices-settings.php:179
-#: includes/admin.php:2073
-#: includes/features/admin-features.php:353
+#: includes/admin-notices/admin-notices-settings.php:185
+#: includes/admin.php:2091
+#: includes/features/admin-features.php:368
 #: includes/features/admin-menus/admin-menus.php:755
-#: includes/features/admin-styles/admin-styles-ui.php:870
-#: includes/features/editor-features.php:248
+#: includes/features/admin-styles/admin-styles-ui.php:888
+#: includes/features/editor-features.php:257
 #: includes/features/frontend-features/frontend-features.php:257
-#: includes/features/nav-menus.php:309
-#: includes/features/profile-features.php:261
+#: includes/features/nav-menus.php:321
+#: includes/features/profile-features.php:284
 #: includes/redirects/redirects.php:340
 msgid "View Documentation"
 msgstr "ดูเอกสาร"
 
-#: includes/admin-notices/admin-notices-settings.php:180
+#: includes/admin-notices/admin-notices-settings.php:186
 msgid "How to use Admin Notices"
 msgstr "วิธีการใช้การแจ้งเตือนของแอดมิน"
 
@@ -607,39 +612,55 @@ msgstr ""
 "การแจ้งเตือนนี้จะถูกย้ายไปยังแท็บ \"การแจ้งเตือนที่เงียบ\" "
 "และคุณจะไม่ได้รับการแจ้งเตือนหากมันปรากฏอีกครั้ง。"
 
-#: includes/admin-notices/admin-notices.php:237
+#: includes/admin-notices/admin-notices.php:87
+msgid "Help"
+msgstr "ความช่วยเหลือ"
+
+#: includes/admin-notices/admin-notices.php:92
+msgid "Notice will be displayed on admin pages."
+msgstr "ข้อความแจ้งเตือนจะแสดงบนหน้า admin"
+
+#: includes/admin-notices/admin-notices.php:93
+msgid "Notice moved to Silenced Notices."
+msgstr "ย้ายข้อความแจ้งเตือนไปยังข้อความแจ้งเตือนที่ปิดเสียงแล้ว"
+
+#: includes/admin-notices/admin-notices.php:94
+msgid "Notice moved to Hidden Notices."
+msgstr "ย้ายข้อความแจ้งเตือนไปยังข้อความแจ้งเตือนที่ซ่อนไว้"
+
+#: includes/admin-notices/admin-notices.php:245
 msgid "Hidden Notices"
 msgstr "การแจ้งเตือนที่ซ่อน"
 
-#: includes/admin-notices/admin-notices.php:241
+#: includes/admin-notices/admin-notices.php:249
 msgid "Silenced Notices"
 msgstr "การแจ้งเตือนที่ปิดเสียง"
 
-#: includes/admin-notices/admin-notices.php:251
+#: includes/admin-notices/admin-notices.php:259
 msgid "There are currently no admin notices."
 msgstr "ขณะนี้ไม่มีการแจ้งเตือนของแอดมิน."
 
-#: includes/admin-notices/admin-notices.php:251
+#: includes/admin-notices/admin-notices.php:259
 msgid "Edit the settings."
 msgstr "แก้ไขการตั้งค่า."
 
-#: includes/admin-notices/admin-notices.php:274
+#: includes/admin-notices/admin-notices.php:283
 #: includes/manager.php:914
 #: includes/manager.php:938
 msgid "You do not have permission to manage admin notices."
 msgstr "คุณไม่มีสิทธิ์ในการจัดการประกาศของผู้ดูแลระบบ."
 
-#: includes/admin-notices/admin-notices.php:276
+#: includes/admin-notices/admin-notices.php:285
 #: includes/features/frontend-features/frontend-features-action.php:56
 #: includes/features/frontend-features/frontend-features-action.php:119
 msgid "Invalid action. Reload this page and try again."
 msgstr "การดำเนินการไม่ถูกต้อง โปรดโหลดหน้านี้ใหม่และลองอีกครั้ง."
 
-#: includes/admin-notices/admin-notices.php:278
+#: includes/admin-notices/admin-notices.php:287
 msgid "Invalid form."
 msgstr "แบบฟอร์มไม่ถูกต้อง."
 
-#: includes/admin-notices/admin-notices.php:302
+#: includes/admin-notices/admin-notices.php:311
 msgid "Admin notice status updated successfully."
 msgstr "สถานะประกาศผู้ดูแลระบบได้รับการอัปเดตเรียบร้อยแล้ว."
 
@@ -818,23 +839,23 @@ msgid "Capability sections"
 msgstr "Capability sections"
 
 #: includes/admin.php:730
-#: includes/admin.php:1258
-#: includes/admin.php:2167, fuzzy
+#: includes/admin.php:1264
+#: includes/admin.php:2185, fuzzy
 msgid "Multisite"
 msgstr "Multisite"
 
 #: includes/admin.php:734
-#: includes/admin.php:1262
+#: includes/admin.php:1268
 msgid "Admin"
 msgstr "Admin"
 
 #: includes/admin.php:820
-#: includes/admin.php:1707
+#: includes/admin.php:1721
 msgid "Invalid Capabilities"
 msgstr "ความสามารถที่ไม่ถูกต้อง"
 
 #: includes/admin.php:826
-#: includes/admin.php:1855
+#: includes/admin.php:1869
 msgid "Additional"
 msgstr "เพิ่มเติม"
 
@@ -866,14 +887,14 @@ msgid "Filter by post type"
 msgstr "กรองตาม post type"
 
 #: includes/admin.php:885
-#: includes/admin.php:1295
-#: includes/admin.php:1375
-#: includes/admin.php:1411
-#: includes/admin.php:1417
-#: includes/admin.php:1570
-#: includes/admin.php:1691
-#: includes/admin.php:1835
-#: includes/admin.php:2013
+#: includes/admin.php:1301
+#: includes/admin.php:1385
+#: includes/admin.php:1421
+#: includes/admin.php:1427
+#: includes/admin.php:1580
+#: includes/admin.php:1705
+#: includes/admin.php:1849
+#: includes/admin.php:2031
 msgid "check / uncheck / negate all"
 msgstr "เลือก / ไม่เลือก / ลบทั้งหมด"
 
@@ -887,14 +908,14 @@ msgid "Toggle all %s capabilities"
 msgstr "Toggle all %s capabilities"
 
 #: includes/admin.php:998
-#: includes/pp-ui.php:263
-#: includes/pp-ui.php:342
+#: includes/pp-ui.php:265
+#: includes/pp-ui.php:345
 #, php-format
 msgid "The slug for this taxonomy is %s"
 msgstr "slug สำหรับ taxonomy นี้คือ %s"
 
 #: includes/admin.php:1000
-#: includes/pp-ui.php:163
+#: includes/pp-ui.php:164
 #, php-format
 msgid "The slug for this post type is %s"
 msgstr "slug สำหรับ post type นี้คือ %s"
@@ -904,30 +925,37 @@ msgstr "slug สำหรับ post type นี้คือ %s"
 msgid "Toggle all capabilities for %s"
 msgstr "Toggle all capabilities for %s"
 
-#: includes/admin.php:1077
-#: includes/admin.php:1328
-#: includes/admin.php:1627
-#: includes/admin.php:1938
-#: includes/admin.php:1939
+#: includes/admin.php:1078
+#: includes/admin.php:1337
+#: includes/admin.php:1640
+#: includes/admin.php:1955
+#: includes/admin.php:1956
 #, php-format
 msgid "%s: assigned by Permission Group"
 msgstr "%s: กำหนดโดย Permission Group"
 
 #: includes/admin.php:1080
-#: includes/admin.php:1330
-#: includes/admin.php:1629
-#: includes/admin.php:1756
-#: includes/admin.php:1941
+#: includes/admin.php:1336
+#: includes/admin.php:1639
+#: includes/admin.php:1954
+msgid "(via Permission Group)"
+msgstr "(ผ่านกลุ่มสิทธิ์)"
+
+#: includes/admin.php:1082
+#: includes/admin.php:1339
+#: includes/admin.php:1642
+#: includes/admin.php:1770
+#: includes/admin.php:1958
 #, php-format
 msgid "This capability is %s"
 msgstr "ความสามารถนี้คือ %s"
 
-#: includes/admin.php:1111
+#: includes/admin.php:1116
 #, php-format
 msgid "This capability is controlled by %s"
 msgstr "ความสามารถนี้ถูกควบคุมโดย %s"
 
-#: includes/admin.php:1114
+#: includes/admin.php:1119
 #, php-format
 msgid ""
 "This capability is controlled by %s Use the sidebar settings to allow this "
@@ -936,16 +964,20 @@ msgstr ""
 "ความสามารถนี้ถูกควบคุมโดย %s "
 "ใช้การตั้งค่าด้านข้างเพื่ออนุญาตให้ควบคุมได้อย่างอิสระ。"
 
-#: includes/admin.php:1131
+#: includes/admin.php:1137
 msgid "Use the sidebar settings to allow this to be controlled independently."
 msgstr "ใช้การตั้งค่าข้างแถบเพื่ออนุญาตให้ควบคุมได้อย่างอิสระ"
 
-#: includes/admin.php:1133
-#: includes/admin.php:1137
+#: includes/admin.php:1139
+#: includes/admin.php:1143
 msgid "This capability is not available for this post type."
 msgstr "ความสามารถนี้ไม่สามารถใช้ได้สำหรับ post type นี้"
 
-#: includes/admin.php:1201
+#: includes/admin.php:1145
+msgid "Not available"
+msgstr "ไม่พร้อมใช้งาน"
+
+#: includes/admin.php:1207
 msgid ""
 "Admin listing access is normally provided by the \"Edit\" capabilities. "
 "These \"List\" capabilities only apply if the corresponding \"Edit\" "
@@ -957,60 +989,64 @@ msgstr ""
 "ที่สอดคล้องกันขาดหายไป นอกจากนี้ ความสามารถ \"รายการ\" "
 "เหล่านี้สามารถให้การเข้าถึง แต่ไม่สามารถปฏิเสธการเข้าถึงได้。"
 
-#: includes/admin.php:1280
-#: includes/admin.php:1396
-#: includes/admin.php:1555
-#: includes/admin.php:1825, fuzzy
+#: includes/admin.php:1286
+#: includes/admin.php:1406
+#: includes/admin.php:1565
+#: includes/admin.php:1839, fuzzy
 msgid "Filter capabilities in this section"
 msgstr "Filter capabilities in this section"
 
-#: includes/admin.php:1281
-#: includes/admin.php:1397
-#: includes/admin.php:1556
-#: includes/admin.php:1826
+#: includes/admin.php:1287
+#: includes/admin.php:1407
+#: includes/admin.php:1566
+#: includes/admin.php:1840
 msgid "Filter by capability"
 msgstr "กรองตามความสามารถ"
 
-#: includes/admin.php:1284
-#: includes/admin.php:1400
-#: includes/admin.php:1559
-#: includes/admin.php:1829
+#: includes/admin.php:1290
+#: includes/admin.php:1410
+#: includes/admin.php:1569
+#: includes/admin.php:1843
 msgid "No results found. Please try again with a different word."
 msgstr "ไม่พบผลลัพธ์ โปรดลองอีกครั้งด้วยคำที่แตกต่างกัน"
 
-#: includes/admin.php:1295
-#: includes/admin.php:1375
-#: includes/admin.php:1411
-#: includes/admin.php:1417
-#: includes/admin.php:1570
-#: includes/admin.php:1691
-#: includes/admin.php:1835
-#: includes/admin.php:2013
+#: includes/admin.php:1301
+#: includes/admin.php:1385
+#: includes/admin.php:1421
+#: includes/admin.php:1427
+#: includes/admin.php:1580
+#: includes/admin.php:1705
+#: includes/admin.php:1849
+#: includes/admin.php:2031
 msgid "Capability Name"
 msgstr "ชื่อความสามารถ"
 
-#: includes/admin.php:1392
+#: includes/admin.php:1402
 msgid "WordPress Core Capabilities"
 msgstr "ความสามารถหลักของ WordPress"
 
-#: includes/admin.php:1533
-#: includes/admin.php:1591
+#: includes/admin.php:1543
+#: includes/admin.php:1601
 #: includes/features/admin-styles/admin-styles.php:2093
 #: includes/roles/class/class-pp-roles-admin.php:106
 msgid "General"
 msgstr "ทั่วไป"
 
-#: includes/admin.php:1551
+#: includes/admin.php:1561
 #, php-format
 msgid "Plugin Capabilities &ndash; %s"
 msgstr "ความสามารถของปลั๊กอิน &ndash; %s"
 
-#: includes/admin.php:1633
+#: includes/admin.php:1646
+msgid "More information"
+msgstr "ข้อมูลเพิ่มเติม"
+
+#: includes/admin.php:1646
 #, php-format
 msgid "The User Testing feature also requires the %1$s edit_users %2$s capability."
 msgstr "ฟีเจอร์การทดสอบผู้ใช้ยังต้องการความสามารถ %1$s edit_users %2$s"
 
-#: includes/admin.php:1712
+#: includes/admin.php:1726
 msgid ""
 "The following entries have no effect. Please assign desired capabilities on "
 "the Editing / Deletion / Private tabs."
@@ -1018,73 +1054,73 @@ msgstr ""
 "รายการต่อไปนี้ไม่มีผล กรุณามอบความสามารถที่ต้องการในแท็บการแก้ไข / การลบ / "
 "ส่วนตัว。"
 
-#: includes/admin.php:1821
+#: includes/admin.php:1835
 msgid "Additional Capabilities"
 msgstr "ความสามารถเพิ่มเติม"
 
-#: includes/admin.php:2006
+#: includes/admin.php:2024
 msgid "You have no additional capabilities."
 msgstr "คุณไม่มีความสามารถเพิ่มเติม。"
 
-#: includes/admin.php:2027
+#: includes/admin.php:2045
 msgid "Capabilities allows you change the permissions for any user role."
 msgstr "ความสามารถช่วยให้คุณเปลี่ยนแปลงสิทธิ์สำหรับบทบาทผู้ใช้ใด ๆ。"
 
-#: includes/admin.php:2028
+#: includes/admin.php:2046
 #, php-format
 msgid "%1$s = Capability granted %2$s"
 msgstr "%1$s = สิทธิ์ได้รับการอนุญาต %2$s"
 
-#: includes/admin.php:2028
-#: includes/admin.php:2029
-#: includes/admin.php:2030
-#: includes/features/admin-features.php:348
-#: includes/features/admin-features.php:350
+#: includes/admin.php:2046
+#: includes/admin.php:2047
+#: includes/admin.php:2048
+#: includes/features/admin-features.php:363
+#: includes/features/admin-features.php:365
 #: includes/features/admin-menus/admin-menus.php:750
 #: includes/features/admin-menus/admin-menus.php:752
-#: includes/features/editor-features.php:243
-#: includes/features/editor-features.php:245
+#: includes/features/editor-features.php:252
+#: includes/features/editor-features.php:254
 #: includes/features/frontend-features/frontend-features.php:252
 #: includes/features/frontend-features/frontend-features.php:254
-#: includes/features/nav-menus.php:304
-#: includes/features/nav-menus.php:306
-#: includes/features/profile-features.php:256
-#: includes/features/profile-features.php:258
+#: includes/features/nav-menus.php:316
+#: includes/features/nav-menus.php:318
+#: includes/features/profile-features.php:279
+#: includes/features/profile-features.php:281
 msgid "usage key"
 msgstr "คีย์การใช้งาน"
 
-#: includes/admin.php:2029
+#: includes/admin.php:2047
 #, php-format
 msgid "%1$s = Capability not granted %2$s"
 msgstr "%1$s = สิทธิ์ไม่ได้รับการอนุญาต %2$s"
 
-#: includes/admin.php:2030
+#: includes/admin.php:2048
 #, php-format
 msgid "%1$s = Capability denied, even if granted by another role %2$s"
 msgstr "%1$s = สิทธิ์ถูกปฏิเสธ แม้ว่าจะได้รับการอนุญาตจากบทบาทอื่น %2$s"
 
-#: includes/admin.php:2038
+#: includes/admin.php:2056
 #, php-format
 msgid "You can also configure this role as a %sPermission Group%s."
 msgstr "คุณยังสามารถกำหนดบทบาทนี้เป็น %sPermission Group%s ได้。"
 
-#: includes/admin.php:2058
+#: includes/admin.php:2076
 msgid "How to use Capabilities"
 msgstr "วิธีการใช้ความสามารถ"
 
-#: includes/admin.php:2061, fuzzy
+#: includes/admin.php:2079, fuzzy
 msgid "Toggle How to use Capabilities panel"
 msgstr "Toggle How to use Capabilities panel"
 
-#: includes/admin.php:2097
+#: includes/admin.php:2115
 msgid "Capabilities is Safe to Use"
 msgstr "ความสามารถปลอดภัยต่อการใช้งาน"
 
-#: includes/admin.php:2100, fuzzy
+#: includes/admin.php:2118, fuzzy
 msgid "Toggle Capabilities is Safe to Use panel"
 msgstr "Toggle Capabilities is Safe to Use panel"
 
-#: includes/admin.php:2111
+#: includes/admin.php:2129
 msgid ""
 "WordPress stores role capabilities in your database, where they remain even "
 "if the plugin is deactivated."
@@ -1092,7 +1128,7 @@ msgstr ""
 "WordPress เก็บความสามารถของบทบาทในฐานข้อมูลของคุณ "
 "ซึ่งจะคงอยู่แม้ว่าปลั๊กอินจะถูกปิดใช้งาน。"
 
-#: includes/admin.php:2112
+#: includes/admin.php:2130
 msgid ""
 "Whenever you use PublishPress Capabilities to save changes, it also creates "
 "a backup which you can use to restore a previous configuration."
@@ -1100,40 +1136,40 @@ msgstr ""
 "เมื่อใดก็ตามที่คุณใช้ PublishPress Capabilities เพื่อบันทึกการเปลี่ยนแปลง "
 "มันจะสร้างสำเนาสำรองซึ่งคุณสามารถใช้เพื่อกู้คืนการกำหนดค่าก่อนหน้าได้。"
 
-#: includes/admin.php:2115
+#: includes/admin.php:2133
 msgid "Go to the Backup feature"
 msgstr "ไปที่ฟีเจอร์การสำรองข้อมูล"
 
-#: includes/admin.php:2135
+#: includes/admin.php:2153
 msgid "Add a New Capability"
 msgstr "เพิ่มความสามารถใหม่"
 
-#: includes/admin.php:2138, fuzzy
+#: includes/admin.php:2156, fuzzy
 msgid "Toggle Add a New Capability panel"
 msgstr "Toggle Add a New Capability panel"
 
-#: includes/admin.php:2145
+#: includes/admin.php:2163
 msgid "New capability name"
 msgstr "ชื่อความสามารถใหม่"
 
-#: includes/admin.php:2147
+#: includes/admin.php:2165
 msgid "Add to role"
 msgstr "เพิ่มไปยังบทบาท"
 
-#: includes/admin.php:2150
+#: includes/admin.php:2168
 msgid "New capabilities are controlled on the Additonal tab."
 msgstr "ความสามารถใหม่จะถูกควบคุมในแท็บเพิ่มเติม。"
 
-#: includes/admin.php:2170, fuzzy
+#: includes/admin.php:2188, fuzzy
 msgid "Toggle Multisite panel"
 msgstr "Toggle Multisite panel"
 
-#: includes/admin.php:2208
+#: includes/admin.php:2226
 #: includes/user-capabilities-view.php:169, fuzzy
 msgid "PublishPress Permissions"
 msgstr "PublishPress Permissions"
 
-#: includes/admin.php:2210
+#: includes/admin.php:2228
 msgid ""
 "Automatically define type-specific capabilities for your custom post types "
 "and taxonomies"
@@ -1141,41 +1177,41 @@ msgstr ""
 "กำหนดความสามารถเฉพาะประเภทโดยอัตโนมัติสำหรับประเภทโพสต์และ taxonomies "
 "ที่กำหนดเองของคุณ"
 
-#: includes/admin.php:2211, fuzzy
+#: includes/admin.php:2229, fuzzy
 msgid "Watch the post type capabilities tutorial"
 msgstr "Watch the post type capabilities tutorial"
 
-#: includes/admin.php:2214
+#: includes/admin.php:2232
 msgid "Assign standard WP roles supplementally for a specific post type"
 msgstr "กำหนดบทบาท WP มาตรฐานเพิ่มเติมสำหรับประเภทโพสต์เฉพาะ"
 
-#: includes/admin.php:2215, fuzzy
+#: includes/admin.php:2233, fuzzy
 msgid "Watch the supplemental role tutorial"
 msgstr "Watch the supplemental role tutorial"
 
-#: includes/admin.php:2218
+#: includes/admin.php:2236
 msgid ""
 "Assign custom WP roles supplementally for a specific post type "
 "<em>(Pro)</em>"
 msgstr "กำหนดบทบาท WP แบบกำหนดเองเพิ่มเติมสำหรับประเภทโพสต์เฉพาะ <em>(Pro)</em>"
 
-#: includes/admin.php:2222
+#: includes/admin.php:2240
 msgid "Customize reading permissions per-category or per-post"
 msgstr "ปรับแต่งสิทธิ์ในการอ่านตามหมวดหมู่หรือโพสต์"
 
-#: includes/admin.php:2223, fuzzy
+#: includes/admin.php:2241, fuzzy
 msgid "Watch the category permissions tutorial"
 msgstr "Watch the category permissions tutorial"
 
-#: includes/admin.php:2226
+#: includes/admin.php:2244
 msgid "Customize editing permissions per-category or per-post <em>(Pro)</em>"
 msgstr "ปรับแต่งสิทธิ์ในการแก้ไขตามหมวดหมู่หรือโพสต์ <em>(Pro)</em>"
 
-#: includes/admin.php:2227, fuzzy
+#: includes/admin.php:2245, fuzzy
 msgid "Watch the page editing permissions tutorial"
 msgstr "Watch the page editing permissions tutorial"
 
-#: includes/admin.php:2230
+#: includes/admin.php:2248
 msgid ""
 "Custom Post Visibility statuses, fully implemented throughout wp-admin "
 "<em>(Pro)</em>"
@@ -1183,11 +1219,11 @@ msgstr ""
 "สถานะการมองเห็นโพสต์แบบกำหนดเอง ที่มีการใช้งานเต็มรูปแบบใน wp-admin "
 "<em>(Pro)</em>"
 
-#: includes/admin.php:2231
+#: includes/admin.php:2249
 msgid "Watch the custom post visibility tutorial"
 msgstr "ดูการสอนการมองเห็นโพสต์แบบกำหนดเอง"
 
-#: includes/admin.php:2234
+#: includes/admin.php:2252
 msgid ""
 "Custom Moderation statuses for access-controlled, multi-step publishing "
 "workflow <em>(Pro)</em>"
@@ -1195,19 +1231,19 @@ msgstr ""
 "สถานะการตรวจสอบแบบกำหนดเองสำหรับการเข้าถึงที่ควบคุมได้ "
 "การทำงานหลายขั้นตอนในการเผยแพร่ <em>(Pro)</em>"
 
-#: includes/admin.php:2235
+#: includes/admin.php:2253
 msgid "Watch the multi-step moderation tutorial"
 msgstr "ดูการสอนการดูแลหลายขั้นตอน"
 
-#: includes/admin.php:2238
+#: includes/admin.php:2256
 msgid "Regulate permissions for Edit Flow post statuses <em>(Pro)</em>"
 msgstr "ควบคุมสิทธิ์สำหรับสถานะโพสต์ Edit Flow <em>(Pro)</em>"
 
-#: includes/admin.php:2239
+#: includes/admin.php:2257
 msgid "Watch the Edit Flow integration tutorial"
 msgstr "ดูการสอนการรวม Edit Flow"
 
-#: includes/admin.php:2242
+#: includes/admin.php:2260
 msgid ""
 "Customize the moderated editing of published content with Revisionary or "
 "Post Forking <em>(Pro)</em>"
@@ -1215,11 +1251,11 @@ msgstr ""
 "ปรับแต่งการแก้ไขที่มีการตรวจสอบของเนื้อหาที่เผยแพร่ด้วย Revisionary หรือ "
 "Post Forking <em>(Pro)</em>"
 
-#: includes/admin.php:2243
+#: includes/admin.php:2261
 msgid "Watch the published content revisions tutorial"
 msgstr "ดูการสอนการแก้ไขเนื้อหาที่เผยแพร่"
 
-#: includes/admin.php:2246
+#: includes/admin.php:2264
 msgid ""
 "Grant Spectator, Participant or Moderator access to specific bbPress forums "
 "<em>(Pro)</em>"
@@ -1227,43 +1263,43 @@ msgstr ""
 "ให้สิทธิ์การเข้าถึง Spectator, Participant หรือ Moderator สำหรับฟอรัม "
 "bbPress ที่เฉพาะเจาะจง <em>(Pro)</em>"
 
-#: includes/admin.php:2250
+#: includes/admin.php:2268
 msgid "Grant supplemental content permissions to a BuddyPress group <em>(Pro)</em>"
 msgstr "ให้สิทธิ์เนื้อหาเพิ่มเติมกับกลุ่ม BuddyPress <em>(Pro)</em>"
 
-#: includes/admin.php:2251
+#: includes/admin.php:2269
 msgid "Watch the BuddyPress content permissions tutorial"
 msgstr "ดูการสอนการอนุญาตเนื้อหา BuddyPress"
 
-#: includes/admin.php:2254
+#: includes/admin.php:2272
 msgid "WPML integration to mirror permissions to translations <em>(Pro)</em>"
 msgstr "การรวม WPML เพื่อสะท้อนสิทธิ์ไปยังการแปล <em>(Pro)</em>"
 
-#: includes/admin.php:2258
+#: includes/admin.php:2276
 msgid "Member support forum"
 msgstr "ฟอรัมสนับสนุนสมาชิก"
 
-#: includes/admin.php:2265
+#: includes/admin.php:2283
 #, fuzzy, php-format
 msgid "%1$sgrab%2$s %3$s"
 msgstr "%1$sgrab%2$s %3$s"
 
-#: includes/admin.php:2265
+#: includes/admin.php:2283
 #, php-format
 msgid "%s (free install)"
 msgstr "%s (ติดตั้งฟรี)"
 
-#: includes/admin.php:2267
+#: includes/admin.php:2285
 #, fuzzy, php-format
 msgid "%1$sbuy%2$s %3$s"
 msgstr "%1$sbuy%2$s %3$s"
 
-#: includes/admin.php:2267
+#: includes/admin.php:2285
 #, php-format
 msgid "%s info/purchase"
 msgstr "%s ข้อมูล/ซื้อ"
 
-#: includes/admin.php:2300
+#: includes/admin.php:2324
 msgid ""
 "Role level is mostly deprecated. However, it still determines eligibility "
 "for Post Author assignment and limits the application of user editing "
@@ -1273,31 +1309,31 @@ msgstr ""
 "มันยังคงกำหนดคุณสมบัติในการมอบหมายผู้เขียนโพสต์และจำกัดการใช้ความสามารถในการ"
 "แก้ไขของผู้ใช้。"
 
-#: includes/admin.php:2302
+#: includes/admin.php:2326
 msgid "Level:"
 msgstr "ระดับ:"
 
-#: includes/admin.php:2346
+#: includes/admin.php:2370
 msgid "Create this role definition in new (future) sites"
 msgstr "สร้างการกำหนดบทบาทนี้ในไซต์ใหม่ (ในอนาคต)"
 
-#: includes/admin.php:2346
+#: includes/admin.php:2370
 msgid "Include in new sites."
 msgstr "รวมอยู่ในไซต์ใหม่."
 
-#: includes/admin.php:2349
+#: includes/admin.php:2373
 msgid "Copy / update this role definition to all sites now"
 msgstr "คัดลอก/อัปเดตการกำหนดบทบาทนี้ไปยังไซต์ทั้งหมดในขณะนี้"
 
-#: includes/admin.php:2349
+#: includes/admin.php:2373
 msgid "Sync role to all sites."
 msgstr "ซิงค์บทบาทไปยังทุกไซต์."
 
-#: includes/admin.php:2352
+#: includes/admin.php:2376
 msgid "Copy option settings to all sites now"
 msgstr "คัดลอกการตั้งค่าไปยังทุกไซต์ตอนนี้"
 
-#: includes/admin.php:2352
+#: includes/admin.php:2376
 msgid "Sync options to all sites."
 msgstr "ซิงค์ตัวเลือกไปยังทุกไซต์."
 
@@ -1551,8 +1587,8 @@ msgstr "ลบ"
 #: includes/features/admin-menus/admin-menus.php:502
 #: includes/features/admin-menus/admin-menus.php:642
 #: includes/features/admin-menus/admin-menus.php:659
-#: includes/features/admin-styles/admin-styles-ui.php:474
-#: includes/features/admin-styles/admin-styles-ui.php:489
+#: includes/features/admin-styles/admin-styles-ui.php:491
+#: includes/features/admin-styles/admin-styles-ui.php:507
 msgid "Cancel"
 msgstr "ยกเลิก"
 
@@ -1620,7 +1656,7 @@ msgstr "รีเซ็ตค่าเริ่มต้นของ WordPress"
 
 #: includes/backup.php:351
 #: includes/backup.php:432
-#: includes/features/profile-features.php:246
+#: includes/features/profile-features.php:269
 msgid "Warning:"
 msgstr "คำเตือน:"
 
@@ -1726,9 +1762,15 @@ msgstr "การเปิดใช้งานหรือปิดใช้ง
 msgid "Admin Feature Restrictions"
 msgstr "ข้อจำกัดฟีเจอร์ผู้ดูแลระบบ"
 
-#: includes/features/admin-features.php:176
+#: includes/features/admin-features.php:96
+msgid "Admin Feature sections"
+msgstr "ส่วนคุณสมบัติ admin"
+
+#: includes/features/admin-features.php:190
 #: includes/features/admin-menus/admin-menus.php:264
 #: includes/features/admin-menus/admin-menus.php:287
+#: includes/features/frontend-features/frontend-features.php:171
+#: includes/features/frontend-features/frontend-features.php:188
 #: includes/features/nav-menus.php:128
 #: includes/features/nav-menus.php:148
 #: includes/features/profile-features.php:111
@@ -1736,25 +1778,33 @@ msgstr "ข้อจำกัดฟีเจอร์ผู้ดูแลระ
 msgid "Toggle all"
 msgstr "เปิด/ปิดทั้งหมด"
 
-#: includes/features/admin-features.php:251
+#: includes/features/admin-features.php:265
 msgid "Wildcard enabled"
 msgstr "เปิดใช้งานตัวอักษรแทน"
 
-#: includes/features/admin-features.php:253
+#: includes/features/admin-features.php:267
 msgid "URL targeted"
 msgstr "เป้าหมาย URL"
 
-#: includes/features/admin-features.php:255
+#: includes/features/admin-features.php:269
 msgid "URL wildcard"
 msgstr "ตัวอักษรแทน URL"
 
-#: includes/features/admin-features.php:278
-#: includes/features/editor-features-classic.php:123
-#: includes/features/editor-features-gutenberg.php:120
+#: includes/features/admin-features.php:292
+#: includes/features/editor-features-classic.php:124
+#: includes/features/editor-features-gutenberg.php:121
 msgid "Edit"
 msgstr "แก้ไข"
 
-#: includes/features/admin-features.php:346
+#: includes/features/admin-features.php:296
+#: includes/features/editor-features-classic.php:128
+#: includes/features/editor-features-gutenberg.php:125
+#: includes/features/frontend-features/frontend-features-ui.php:275
+#, php-format
+msgid "Delete %s"
+msgstr "ลบ %s"
+
+#: includes/features/admin-features.php:361
 #: includes/functions-admin.php:438
 msgid ""
 "Admin Features allows you to remove elements from the admin area and "
@@ -1763,55 +1813,55 @@ msgstr ""
 "ฟีเจอร์ของผู้ดูแลระบบช่วยให้คุณลบองค์ประกอบจากพื้นที่ผู้ดูแลระบบและแถบเครื่อ"
 "งมือได้。"
 
-#: includes/features/admin-features.php:349
+#: includes/features/admin-features.php:364
 #: includes/features/admin-menus/admin-menus.php:751
-#: includes/features/editor-features.php:244
+#: includes/features/editor-features.php:253
 #: includes/features/frontend-features/frontend-features.php:253
-#: includes/features/nav-menus.php:305
-#: includes/features/profile-features.php:257
+#: includes/features/nav-menus.php:317
+#: includes/features/profile-features.php:280
 msgid "No change"
 msgstr "ไม่มีการเปลี่ยนแปลง"
 
-#: includes/features/admin-features.php:351
+#: includes/features/admin-features.php:366
 #: includes/features/admin-menus/admin-menus.php:753
-#: includes/features/editor-features.php:246
-#: includes/features/nav-menus.php:307
-#: includes/features/profile-features.php:259
+#: includes/features/editor-features.php:255
+#: includes/features/nav-menus.php:319
+#: includes/features/profile-features.php:282
 msgid "This feature is denied"
 msgstr "ฟีเจอร์นี้ถูกปฏิเสธ"
 
-#: includes/features/admin-features.php:354
+#: includes/features/admin-features.php:369
 msgid "How to use Admin Features"
 msgstr "วิธีใช้ฟีเจอร์ผู้ดูแลระบบ"
 
-#: includes/features/admin-features.php:358
+#: includes/features/admin-features.php:373
 msgid "Admin Features Settings"
 msgstr "การตั้งค่าฟีเจอร์ผู้ดูแลระบบ"
 
-#: includes/features/admin-features.php:360
-#: includes/features/admin-features.php:361
+#: includes/features/admin-features.php:375
+#: includes/features/admin-features.php:376
 #: includes/features/admin-menus/admin-menus.php:762
 msgid "Hide Submenus"
 msgstr "ซ่อนเมนูย่อย"
 
-#: includes/features/admin-menus/admin-menus-controller.php:80
-#: includes/features/admin-menus/admin-menus-controller.php:124
+#: includes/features/admin-menus/admin-menus-controller.php:109
+#: includes/features/admin-menus/admin-menus-controller.php:153
 msgid "You do not have permission to manage menu restrictions."
 msgstr "คุณไม่มีสิทธิ์ในการจัดการข้อจำกัดเมนู."
 
-#: includes/features/admin-menus/admin-menus-controller.php:85
+#: includes/features/admin-menus/admin-menus-controller.php:114
 msgid "You do not have permission to manage menu restrictions for this role."
 msgstr "คุณไม่มีสิทธิ์จัดการข้อจำกัดของเมนูสำหรับบทบาทนี้"
 
-#: includes/features/admin-menus/admin-menus-controller.php:130
+#: includes/features/admin-menus/admin-menus-controller.php:159
 msgid "You do not have permission to manage menu restrictions for any role."
 msgstr "คุณไม่มีสิทธิ์จัดการข้อจำกัดของเมนูสำหรับบทบาทใดเลย"
 
-#: includes/features/admin-menus/admin-menus-controller.php:197
+#: includes/features/admin-menus/admin-menus-controller.php:228
 msgid "Settings updated for all editable roles."
 msgstr "อัปเดตการตั้งค่าสำหรับบทบาททั้งหมดที่แก้ไขได้แล้ว"
 
-#: includes/features/admin-menus/admin-menus-controller.php:203
+#: includes/features/admin-menus/admin-menus-controller.php:234
 #: includes/manager.php:721
 #: includes/manager.php:774
 #: includes/manager.php:870
@@ -1822,39 +1872,39 @@ msgstr "อัปเดตการตั้งค่าสำหรับบท
 msgid "Settings updated."
 msgstr "อัปเดตการตั้งค่าแล้ว"
 
-#: includes/features/admin-menus/admin-menus-controller.php:222
+#: includes/features/admin-menus/admin-menus-controller.php:253
 msgid "Saving Menu Order..."
 msgstr "กำลังบันทึกลำดับเมนู..."
 
-#: includes/features/admin-menus/admin-menus-controller.php:223
+#: includes/features/admin-menus/admin-menus-controller.php:254
 msgid "Saving Menu Name..."
 msgstr "กำลังบันทึกชื่อเมนู..."
 
-#: includes/features/admin-menus/admin-menus-controller.php:224
+#: includes/features/admin-menus/admin-menus-controller.php:255
 msgid "Menu Name can not be empty."
 msgstr "ชื่อเมนูไม่สามารถว่างเปล่าได้."
 
-#: includes/features/admin-menus/admin-menus-controller.php:225
+#: includes/features/admin-menus/admin-menus-controller.php:256
 msgid "Change Icon"
 msgstr "เปลี่ยนไอคอน"
 
-#: includes/features/admin-menus/admin-menus-controller.php:226
+#: includes/features/admin-menus/admin-menus-controller.php:257
 msgid "Search icons..."
 msgstr "ค้นหาไอคอน..."
 
-#: includes/features/admin-menus/admin-menus-controller.php:227
+#: includes/features/admin-menus/admin-menus-controller.php:258
 msgid "Menu icon updated"
 msgstr "ไอคอนเมนูได้รับการอัปเดต"
 
-#: includes/features/admin-menus/admin-menus-controller.php:228
+#: includes/features/admin-menus/admin-menus-controller.php:259
 msgid "Error updating menu icon"
 msgstr "เกิดข้อผิดพลาดในการอัปเดตไอคอนเมนู"
 
-#: includes/features/admin-menus/admin-menus-controller.php:229
+#: includes/features/admin-menus/admin-menus-controller.php:261
 msgid "Duplicate menu with this Menu URL already exists"
 msgstr "มีเมนูที่ซ้ำกันด้วย URL เมนูนี้อยู่แล้ว"
 
-#: includes/features/admin-menus/admin-menus-controller.php:230
+#: includes/features/admin-menus/admin-menus-controller.php:262
 msgid "Duplicate submenu with the menu url already exist"
 msgstr "มีซับเมนูที่ซ้ำกันด้วย URL เมนูอยู่แล้ว"
 
@@ -1874,32 +1924,32 @@ msgstr "แคชเมนูของผู้ดูแลระบบถูก
 msgid "Admin Menu reset successfully. Reloading page..."
 msgstr "เมนูของผู้ดูแลระบบถูกรีเซ็ตเรียบร้อยแล้ว กำลังโหลดหน้าใหม่..."
 
-#: includes/features/admin-menus/admin-menus-filters.php:639
+#: includes/features/admin-menus/admin-menus-filters.php:635
 msgid "Menu deleted successfully."
 msgstr "ลบเมนูเรียบร้อยแล้ว."
 
-#: includes/features/admin-menus/admin-menus-filters.php:667
-#: includes/features/admin-menus/admin-menus-filters.php:716
+#: includes/features/admin-menus/admin-menus-filters.php:663
+#: includes/features/admin-menus/admin-menus-filters.php:712
 msgid "Invalid data"
 msgstr "ข้อมูลไม่ถูกต้อง"
 
-#: includes/features/admin-menus/admin-menus-filters.php:672
+#: includes/features/admin-menus/admin-menus-filters.php:668
 msgid "You do not have permission to rename menus for the selected roles."
 msgstr "คุณไม่มีสิทธิ์เปลี่ยนชื่อเมนูสำหรับบทบาทที่เลือก"
 
-#: includes/features/admin-menus/admin-menus-filters.php:688
+#: includes/features/admin-menus/admin-menus-filters.php:684
 msgid "Menu Name Updated for all editable roles."
 msgstr "อัปเดตชื่อเมนูสำหรับบทบาททั้งหมดที่แก้ไขได้แล้ว"
 
-#: includes/features/admin-menus/admin-menus-filters.php:689
+#: includes/features/admin-menus/admin-menus-filters.php:685
 msgid "Menu Name Updated."
 msgstr "ชื่อเมนูได้รับการอัปเดต."
 
-#: includes/features/admin-menus/admin-menus-filters.php:720
+#: includes/features/admin-menus/admin-menus-filters.php:716
 msgid "Menu Order Updated."
 msgstr "ลำดับเมนูได้รับการอัปเดต."
 
-#: includes/features/admin-menus/admin-menus-functions.php:65
+#: includes/features/admin-menus/admin-menus-functions.php:138
 #: includes/functions.php:805
 msgid "You do not have permission to access this page."
 msgstr "คุณไม่มีสิทธิ์เข้าถึงหน้านี้."
@@ -1983,7 +2033,7 @@ msgid "Empty Space"
 msgstr "พื้นที่ว่าง"
 
 #: includes/features/admin-menus/admin-menus.php:196
-#: includes/features/admin-styles/admin-styles-ui.php:397
+#: includes/features/admin-styles/admin-styles-ui.php:409
 msgid "Text"
 msgstr "ข้อความ"
 
@@ -2182,10 +2232,10 @@ msgid "Custom style not found."
 msgstr "ไม่พบรูปแบบที่กำหนดเอง"
 
 #: includes/features/admin-styles/admin-styles-ui.php:55
-#: includes/features/admin-styles/admin-styles-ui.php:654
-#: includes/features/admin-styles/admin-styles-ui.php:655
-#: includes/features/admin-styles/admin-styles-ui.php:741
-#: includes/features/admin-styles/admin-styles-ui.php:742
+#: includes/features/admin-styles/admin-styles-ui.php:672
+#: includes/features/admin-styles/admin-styles-ui.php:673
+#: includes/features/admin-styles/admin-styles-ui.php:759
+#: includes/features/admin-styles/admin-styles-ui.php:760
 #: includes/features/admin-styles/admin-styles.php:2378
 #: includes/features/admin-styles/admin-styles.php:2616
 msgid "Default"
@@ -2225,6 +2275,7 @@ msgid "Value"
 msgstr "ค่า"
 
 #: includes/features/admin-styles/admin-styles-ui.php:216
+#: includes/features/admin-styles/admin-styles-ui.php:245
 msgid "Admin Color Scheme"
 msgstr "โทนสีผู้ดูแลระบบ"
 
@@ -2244,19 +2295,19 @@ msgstr "เริ่มจากเทมเพลต"
 msgid "Blank Template"
 msgstr "เทมเพลตว่าง"
 
-#: includes/features/admin-styles/admin-styles-ui.php:237
+#: includes/features/admin-styles/admin-styles-ui.php:239
 msgid "Add Custom Style"
 msgstr "เพิ่มสไตล์ที่กำหนดเอง"
 
-#: includes/features/admin-styles/admin-styles-ui.php:267
+#: includes/features/admin-styles/admin-styles-ui.php:270
 msgid "Edit custom style"
 msgstr "แก้ไขสไตล์ที่กำหนดเอง"
 
-#: includes/features/admin-styles/admin-styles-ui.php:315
+#: includes/features/admin-styles/admin-styles-ui.php:318
 msgid "Edit Color Style"
 msgstr "แก้ไขสไตล์สี"
 
-#: includes/features/admin-styles/admin-styles-ui.php:318
+#: includes/features/admin-styles/admin-styles-ui.php:321
 msgid ""
 "Customize colors for different admin elements. Changes are previewed "
 "instantly."
@@ -2264,7 +2315,15 @@ msgstr ""
 "ปรับแต่งสีสำหรับองค์ประกอบผู้ดูแลระบบที่แตกต่างกัน "
 "การเปลี่ยนแปลงจะแสดงตัวอย่างทันที."
 
-#: includes/features/admin-styles/admin-styles-ui.php:349
+#: includes/features/admin-styles/admin-styles-ui.php:324
+msgid "Fields marked * are required."
+msgstr "ช่องที่มีเครื่องหมาย * เป็นช่องที่ต้องกรอก"
+
+#: includes/features/admin-styles/admin-styles-ui.php:332
+msgid "Color style sections"
+msgstr "ส่วนรูปแบบสี"
+
+#: includes/features/admin-styles/admin-styles-ui.php:359
 msgid ""
 "Add more than one custom admin styles. This feature is available in "
 "PublishPress Capabilities Pro."
@@ -2272,7 +2331,7 @@ msgstr ""
 "เพิ่มรูปแบบผู้ดูแลระบบที่กำหนดเองมากกว่าหนึ่งรูปแบบ คุณสมบัตินี้มีอยู่ใน "
 "PublishPress Capabilities Pro."
 
-#: includes/features/admin-styles/admin-styles-ui.php:373
+#: includes/features/admin-styles/admin-styles-ui.php:385
 msgid ""
 "Add CSS selectors (class or ID), choose a style variation, and set a brand "
 "color."
@@ -2280,75 +2339,75 @@ msgstr ""
 "เพิ่ม CSS selectors (class หรือ ID), เลือกการเปลี่ยนแปลงรูปแบบ "
 "และตั้งค่าสีแบรนด์."
 
-#: includes/features/admin-styles/admin-styles-ui.php:379
+#: includes/features/admin-styles/admin-styles-ui.php:391
 msgid "Add New Element"
 msgstr "เพิ่มองค์ประกอบใหม่"
 
-#: includes/features/admin-styles/admin-styles-ui.php:385
-#: includes/features/admin-styles/admin-styles-ui.php:387
+#: includes/features/admin-styles/admin-styles-ui.php:397
+#: includes/features/admin-styles/admin-styles-ui.php:399
 msgid "Selector"
 msgstr "ตัวเลือก"
 
-#: includes/features/admin-styles/admin-styles-ui.php:390
+#: includes/features/admin-styles/admin-styles-ui.php:402
 msgid "e.g. .publishpress-wrap h1, #my-plugin-header"
 msgstr "เช่น .publishpress-wrap h1, #my-plugin-header"
 
-#: includes/features/admin-styles/admin-styles-ui.php:393
-#: includes/features/admin-styles/admin-styles-ui.php:394
+#: includes/features/admin-styles/admin-styles-ui.php:405
+#: includes/features/admin-styles/admin-styles-ui.php:406
 msgid "Variation"
 msgstr "รูปแบบ"
 
-#: includes/features/admin-styles/admin-styles-ui.php:396
+#: includes/features/admin-styles/admin-styles-ui.php:408
 msgid "Background"
 msgstr "พื้นหลัง"
 
-#: includes/features/admin-styles/admin-styles-ui.php:398
+#: includes/features/admin-styles/admin-styles-ui.php:410
 msgid "Border"
 msgstr "กรอบ"
 
-#: includes/features/admin-styles/admin-styles-ui.php:402
-#: includes/features/admin-styles/admin-styles-ui.php:404
+#: includes/features/admin-styles/admin-styles-ui.php:414
+#: includes/features/admin-styles/admin-styles-ui.php:416
 msgid "Brand Color"
 msgstr "สีแบรนด์"
 
-#: includes/features/admin-styles/admin-styles-ui.php:413
-#: includes/features/admin-styles/admin-styles-ui.php:551
-#: includes/features/admin-styles/admin-styles-ui.php:587
+#: includes/features/admin-styles/admin-styles-ui.php:425
+#: includes/features/admin-styles/admin-styles-ui.php:569
+#: includes/features/admin-styles/admin-styles-ui.php:605
 msgid "Remove"
 msgstr "ลบ"
 
-#: includes/features/admin-styles/admin-styles-ui.php:429
+#: includes/features/admin-styles/admin-styles-ui.php:441
 #: includes/features/admin-styles/admin-styles.php:1222
 msgid "Custom Style Name"
 msgstr "ชื่อสไตล์ที่กำหนดเอง"
 
-#: includes/features/admin-styles/admin-styles-ui.php:437
+#: includes/features/admin-styles/admin-styles-ui.php:450
 msgid "e.g., Company Branding, Dark Mode"
 msgstr "เช่น บริษัท Branding, โหมดมืด"
 
-#: includes/features/admin-styles/admin-styles-ui.php:480
-#: includes/features/admin-styles/admin-styles-ui.php:488
+#: includes/features/admin-styles/admin-styles-ui.php:498
+#: includes/features/admin-styles/admin-styles-ui.php:506
 msgid "Delete Custom Style"
 msgstr "ลบสไตล์ที่กำหนดเอง"
 
-#: includes/features/admin-styles/admin-styles-ui.php:486
+#: includes/features/admin-styles/admin-styles-ui.php:504
 #, php-format
 msgid "Are you sure you want to delete this %1s? %2s %3s"
 msgstr "คุณแน่ใจหรือว่าต้องการลบ %1s นี้? %2s %3s"
 
-#: includes/features/admin-styles/admin-styles-ui.php:487
+#: includes/features/admin-styles/admin-styles-ui.php:505
 msgid "Custom Style"
 msgstr "สไตล์ที่กำหนดเอง"
 
-#: includes/features/admin-styles/admin-styles-ui.php:512
+#: includes/features/admin-styles/admin-styles-ui.php:530
 msgid "Save Custom Style"
 msgstr "บันทึกสไตล์ที่กำหนดเอง"
 
-#: includes/features/admin-styles/admin-styles-ui.php:526
+#: includes/features/admin-styles/admin-styles-ui.php:544
 msgid "Custom Admin Logo"
 msgstr "โลโก้ผู้ดูแลระบบที่กำหนดเอง"
 
-#: includes/features/admin-styles/admin-styles-ui.php:529
+#: includes/features/admin-styles/admin-styles-ui.php:547
 msgid ""
 "Upload a custom logo to replace the WordPress icon in the admin bar. "
 "Recommended: 20px by 20px in SVG or PNG format."
@@ -2356,22 +2415,22 @@ msgstr ""
 "อัปโหลดโลโก้ที่กำหนดเองเพื่อแทนที่ไอคอน WordPress ในแถบผู้ดูแลระบบ แนะนำ: "
 "20px x 20px ในรูปแบบ SVG หรือ PNG."
 
-#: includes/features/admin-styles/admin-styles-ui.php:540
+#: includes/features/admin-styles/admin-styles-ui.php:558
 #: includes/features/admin-styles/admin-styles.php:1206
 msgid "Admin logo preview"
 msgstr "ตัวอย่างโลโก้ผู้ดูแลระบบ"
 
-#: includes/features/admin-styles/admin-styles-ui.php:546
-#: includes/features/admin-styles/admin-styles-ui.php:582
+#: includes/features/admin-styles/admin-styles-ui.php:564
+#: includes/features/admin-styles/admin-styles-ui.php:600
 #: includes/features/admin-styles/admin-styles.php:1200
 msgid "Select Image"
 msgstr "เลือกภาพ"
 
-#: includes/features/admin-styles/admin-styles-ui.php:561
+#: includes/features/admin-styles/admin-styles-ui.php:579
 msgid "Custom Favicon"
 msgstr "Favicon ที่กำหนดเอง"
 
-#: includes/features/admin-styles/admin-styles-ui.php:564
+#: includes/features/admin-styles/admin-styles-ui.php:582
 msgid ""
 "Upload a custom favicon for the admin area. Recommended: 16px by 16px or "
 "32px by 32px in SVG or PNG format."
@@ -2379,40 +2438,40 @@ msgstr ""
 "อัปโหลด favicon ที่กำหนดเองสำหรับพื้นที่ผู้ดูแลระบบ แนะนำ: 16px x 16px หรือ "
 "32px x 32px ในรูปแบบ SVG หรือ PNG."
 
-#: includes/features/admin-styles/admin-styles-ui.php:575
+#: includes/features/admin-styles/admin-styles-ui.php:593
 #: includes/features/admin-styles/admin-styles.php:1207
 msgid "Admin favicon preview"
 msgstr "ตัวอย่างฟาวิคอนผู้ดูแลระบบ"
 
-#: includes/features/admin-styles/admin-styles-ui.php:596
+#: includes/features/admin-styles/admin-styles-ui.php:614
 msgid "Admin Font Family"
 msgstr "ฟอนต์ครอบครัวสำหรับผู้ดูแลระบบ"
 
-#: includes/features/admin-styles/admin-styles-ui.php:599
+#: includes/features/admin-styles/admin-styles-ui.php:617
 msgid "Set a font stack for the admin area, for example \"Segoe UI\", sans-serif."
 msgstr "ตั้งค่าฝูงฟอนต์สำหรับพื้นที่ผู้ดูแลระบบ เช่น \"Segoe UI\", sans-serif."
 
-#: includes/features/admin-styles/admin-styles-ui.php:606
+#: includes/features/admin-styles/admin-styles-ui.php:624
 msgid "Preset Fonts"
 msgstr "ฟอนต์ที่ตั้งไว้ล่วงหน้า"
 
-#: includes/features/admin-styles/admin-styles-ui.php:607
+#: includes/features/admin-styles/admin-styles-ui.php:625
 msgid "Custom Value"
 msgstr "ค่าที่กำหนดเอง"
 
-#: includes/features/admin-styles/admin-styles-ui.php:611
+#: includes/features/admin-styles/admin-styles-ui.php:629
 msgid "Admin font family preset"
 msgstr "การตั้งค่าฟอนต์สำหรับผู้ดูแลระบบ"
 
-#: includes/features/admin-styles/admin-styles-ui.php:622
+#: includes/features/admin-styles/admin-styles-ui.php:640
 msgid "Custom admin font family"
 msgstr "ฟอนต์สำหรับผู้ดูแลระบบแบบกำหนดเอง"
 
-#: includes/features/admin-styles/admin-styles-ui.php:634
+#: includes/features/admin-styles/admin-styles-ui.php:652
 msgid "Admin Font Size"
 msgstr "ขนาดฟอนต์สำหรับผู้ดูแลระบบ"
 
-#: includes/features/admin-styles/admin-styles-ui.php:637
+#: includes/features/admin-styles/admin-styles-ui.php:655
 msgid ""
 "Set a base font size for the admin area. Leave empty to use the default "
 "WordPress size."
@@ -2420,99 +2479,99 @@ msgstr ""
 "ตั้งค่าขนาดฟอนต์พื้นฐานสำหรับพื้นที่ผู้ดูแลระบบ "
 "ทิ้งว่างไว้เพื่อใช้ขนาดเริ่มต้นของ WordPress."
 
-#: includes/features/admin-styles/admin-styles-ui.php:657
-#: includes/features/admin-styles/admin-styles-ui.php:744
+#: includes/features/admin-styles/admin-styles-ui.php:675
+#: includes/features/admin-styles/admin-styles-ui.php:762
 msgid "Named Sizes"
 msgstr "ขนาดที่ตั้งชื่อ"
 
-#: includes/features/admin-styles/admin-styles-ui.php:663
-#: includes/features/admin-styles/admin-styles-ui.php:750
+#: includes/features/admin-styles/admin-styles-ui.php:681
+#: includes/features/admin-styles/admin-styles-ui.php:768
 msgid "Pixel Sizes"
 msgstr "ขนาดพิกเซล"
 
-#: includes/features/admin-styles/admin-styles-ui.php:676
+#: includes/features/admin-styles/admin-styles-ui.php:694
 msgid "Typography Overrides"
 msgstr "การแทนที่พิมพ์"
 
-#: includes/features/admin-styles/admin-styles-ui.php:678
+#: includes/features/admin-styles/admin-styles-ui.php:696
 msgid "Optional target-specific typography rules for common admin elements."
 msgstr "กฎการพิมพ์เฉพาะเป้าหมายที่เป็นทางเลือกสำหรับองค์ประกอบผู้ดูแลระบบทั่วไป."
 
-#: includes/features/admin-styles/admin-styles-ui.php:684
+#: includes/features/admin-styles/admin-styles-ui.php:702
 msgid "Body Text"
 msgstr "ข้อความหลัก"
 
-#: includes/features/admin-styles/admin-styles-ui.php:685
+#: includes/features/admin-styles/admin-styles-ui.php:703
 #: includes/features/admin-styles/admin-styles.php:2119
 msgid "Links"
 msgstr "ลิงก์"
 
-#: includes/features/admin-styles/admin-styles-ui.php:686
+#: includes/features/admin-styles/admin-styles-ui.php:704
 msgid "Headings"
 msgstr "หัวข้อ"
 
-#: includes/features/admin-styles/admin-styles-ui.php:687
+#: includes/features/admin-styles/admin-styles-ui.php:705
 #: includes/features/admin-styles/admin-styles.php:2243
 #: includes/functions-admin.php:270
 #: includes/settings-ui.php:53
 msgid "Admin Menu"
 msgstr "เมนูผู้ดูแลระบบ"
 
-#: includes/features/admin-styles/admin-styles-ui.php:688
+#: includes/features/admin-styles/admin-styles-ui.php:706
 #: includes/features/admin-styles/admin-styles.php:2285
 msgid "Admin Bar"
 msgstr "แถบผู้ดูแลระบบ"
 
-#: includes/features/admin-styles/admin-styles-ui.php:689
+#: includes/features/admin-styles/admin-styles-ui.php:707
 msgid "Form Fields"
 msgstr "ฟิลด์แบบฟอร์ม"
 
-#: includes/features/admin-styles/admin-styles-ui.php:690
+#: includes/features/admin-styles/admin-styles-ui.php:708
 #: includes/features/admin-styles/admin-styles.php:2213
 msgid "Buttons"
 msgstr "ปุ่ม"
 
-#: includes/features/admin-styles/admin-styles-ui.php:696
+#: includes/features/admin-styles/admin-styles-ui.php:714
 msgid "Target"
 msgstr "เป้าหมาย"
 
-#: includes/features/admin-styles/admin-styles-ui.php:697
+#: includes/features/admin-styles/admin-styles-ui.php:715
 msgid "Font Family"
 msgstr "ประเภทตัวอักษร"
 
-#: includes/features/admin-styles/admin-styles-ui.php:698
+#: includes/features/admin-styles/admin-styles-ui.php:716
 msgid "Font Size"
 msgstr "ขนาดฟอนต์"
 
-#: includes/features/admin-styles/admin-styles-ui.php:717
+#: includes/features/admin-styles/admin-styles-ui.php:735
 msgid "Preset"
 msgstr "ค่าเริ่มต้น"
 
-#: includes/features/admin-styles/admin-styles-ui.php:718
+#: includes/features/admin-styles/admin-styles-ui.php:736
 #: includes/roles/class/class-pp-roles-list-table.php:425
 msgid "Custom"
 msgstr "กำหนดเอง"
 
-#: includes/features/admin-styles/admin-styles-ui.php:722
+#: includes/features/admin-styles/admin-styles-ui.php:740
 #, php-format
 msgid "Font family for %s"
 msgstr "ฟอนต์สำหรับ %s"
 
-#: includes/features/admin-styles/admin-styles-ui.php:732
+#: includes/features/admin-styles/admin-styles-ui.php:750
 #, php-format
 msgid "Custom font family for %s"
 msgstr "ฟอนต์แบบกำหนดเองสำหรับ %s"
 
-#: includes/features/admin-styles/admin-styles-ui.php:740
+#: includes/features/admin-styles/admin-styles-ui.php:758
 #, php-format
 msgid "Font size for %s"
 msgstr "ขนาดฟอนต์สำหรับ %s"
 
-#: includes/features/admin-styles/admin-styles-ui.php:767
+#: includes/features/admin-styles/admin-styles-ui.php:785
 msgid "Admin Footer Text"
 msgstr "ข้อความส่วนท้ายผู้ดูแลระบบ"
 
-#: includes/features/admin-styles/admin-styles-ui.php:770
+#: includes/features/admin-styles/admin-styles-ui.php:788
 msgid ""
 "Replace the default \"Thanks for creating with WordPress\" message in the "
 "admin footer."
@@ -2520,27 +2579,27 @@ msgstr ""
 "แทนที่ข้อความเริ่มต้น \"ขอบคุณที่สร้างด้วย WordPress\" "
 "ในส่วนท้ายของผู้ดูแลระบบ."
 
-#: includes/features/admin-styles/admin-styles-ui.php:784
+#: includes/features/admin-styles/admin-styles-ui.php:802
 msgid "Replace \"Howdy\""
 msgstr "แทนที่ \"สวัสดี\""
 
-#: includes/features/admin-styles/admin-styles-ui.php:787
+#: includes/features/admin-styles/admin-styles-ui.php:805
 msgid "Replace \"Howdy\" in the admin bar."
 msgstr "แทนที่ \"สวัสดี\" ในแถบผู้ดูแลระบบ."
 
-#: includes/features/admin-styles/admin-styles-ui.php:800
+#: includes/features/admin-styles/admin-styles-ui.php:818
 msgid "Control Settings"
 msgstr "การควบคุมการตั้งค่า"
 
-#: includes/features/admin-styles/admin-styles-ui.php:802
+#: includes/features/admin-styles/admin-styles-ui.php:820
 msgid "Control how admin styles are applied to users."
 msgstr "ควบคุมว่าแสตล์ผู้ดูแลระบบจะถูกนำไปใช้กับผู้ใช้ได้อย่างไร."
 
-#: includes/features/admin-styles/admin-styles-ui.php:811
+#: includes/features/admin-styles/admin-styles-ui.php:829
 msgid "Hide Admin Color Scheme settings in user profile"
 msgstr "ซ่อนการตั้งค่าสีของผู้ดูแลระบบในโปรไฟล์ของผู้ใช้"
 
-#: includes/features/admin-styles/admin-styles-ui.php:813
+#: includes/features/admin-styles/admin-styles-ui.php:831
 msgid ""
 "When enabled, users cannot see or change color scheme settings in their "
 "profile. Role-based settings will be applied."
@@ -2548,11 +2607,11 @@ msgstr ""
 "เมื่อเปิดใช้งาน ผู้ใช้ไม่สามารถเห็นหรือเปลี่ยนการตั้งค่าสีในโปรไฟล์ของตนได้ "
 "การตั้งค่าตามบทบาทจะถูกนำไปใช้."
 
-#: includes/features/admin-styles/admin-styles-ui.php:821
+#: includes/features/admin-styles/admin-styles-ui.php:839
 msgid "Force role settings (override user selection)"
 msgstr "บังคับตั้งค่าบทบาท (แทนที่การเลือกของผู้ใช้)"
 
-#: includes/features/admin-styles/admin-styles-ui.php:823
+#: includes/features/admin-styles/admin-styles-ui.php:841
 msgid ""
 "When enabled, role settings will always apply, overriding any user "
 "selection even if the color scheme UI is visible to them."
@@ -2560,7 +2619,7 @@ msgstr ""
 "เมื่อเปิดใช้งาน การตั้งค่าตามบทบาทจะถูกนำไปใช้เสมอ โดยข้ามการเลือกใด ๆ "
 "ของผู้ใช้แม้ว่าการตั้งค่าสี UI จะมองเห็นได้สำหรับพวกเขาก็ตาม."
 
-#: includes/features/admin-styles/admin-styles-ui.php:861
+#: includes/features/admin-styles/admin-styles-ui.php:879
 msgid ""
 "Admin Styles allows you to customize the WordPress admin area with your own "
 "branding."
@@ -2568,23 +2627,23 @@ msgstr ""
 "Admin Styles ช่วยให้คุณปรับแต่งพื้นที่ผู้ดูแลระบบของ WordPress "
 "ด้วยแบรนด์ของคุณเอง."
 
-#: includes/features/admin-styles/admin-styles-ui.php:865
+#: includes/features/admin-styles/admin-styles-ui.php:883
 msgid "Custom admin color schemes"
 msgstr "ธีมสีผู้ดูแลระบบที่กำหนดเอง"
 
-#: includes/features/admin-styles/admin-styles-ui.php:866
+#: includes/features/admin-styles/admin-styles-ui.php:884
 msgid "Replace the WordPress logo and favicon"
 msgstr "แทนที่โลโก้และไอคอนฟาเวอร์ของ WordPress"
 
-#: includes/features/admin-styles/admin-styles-ui.php:867
+#: includes/features/admin-styles/admin-styles-ui.php:885
 msgid "Custom footer text"
 msgstr "ข้อความส่วนท้ายที่กำหนดเอง"
 
-#: includes/features/admin-styles/admin-styles-ui.php:868
+#: includes/features/admin-styles/admin-styles-ui.php:886
 msgid "Replace \"Howdy\" text"
 msgstr "แทนที่ข้อความ \"Howdy\""
 
-#: includes/features/admin-styles/admin-styles-ui.php:871
+#: includes/features/admin-styles/admin-styles-ui.php:889
 msgid "How to use Admin Styles"
 msgstr "วิธีใช้ Admin Styles"
 
@@ -3074,8 +3133,8 @@ msgstr "ข้อจำกัดของ Classic Editor %s"
 msgid "Select all %s editor restrictions"
 msgstr "เลือกข้อจำกัดของผู้แก้ไขทั้งหมด %s"
 
-#: includes/features/editor-features-classic.php:162
-#: includes/features/editor-features-gutenberg.php:158
+#: includes/features/editor-features-classic.php:165
+#: includes/features/editor-features-gutenberg.php:161
 #, php-format
 msgid ""
 "No metaboxes found for %1s. %2s Click here %3s to visit the %4s screen and "
@@ -3094,14 +3153,14 @@ msgid "Editor Feature Restrictions"
 msgstr "ข้อจำกัดของฟีเจอร์ Editor"
 
 #: includes/features/editor-features.php:116
-#: includes/features/editor-features.php:222
+#: includes/features/editor-features.php:231
 msgid "Save for all Post Types"
 msgstr "บันทึกสำหรับทุกประเภทโพสต์"
 
 #: includes/features/editor-features.php:120
 #: includes/features/editor-features.php:122
-#: includes/features/editor-features.php:226
-#: includes/features/editor-features.php:228
+#: includes/features/editor-features.php:235
+#: includes/features/editor-features.php:237
 #, php-format
 msgid "Save %s Restrictions"
 msgstr "บันทึก %s ข้อจำกัด"
@@ -3118,12 +3177,12 @@ msgstr "Classic"
 msgid "show Classic Editor controls"
 msgstr "แสดงการควบคุม Classic Editor"
 
-#: includes/features/editor-features.php:241
+#: includes/features/editor-features.php:250
 #: includes/functions-admin.php:433
 msgid "Editor Features allows you to remove elements from the post editing screen."
 msgstr "ฟีเจอร์ Editor ช่วยให้คุณลบองค์ประกอบจากหน้าจอแก้ไขโพสต์ได้."
 
-#: includes/features/editor-features.php:249
+#: includes/features/editor-features.php:258
 msgid "How to use Editor Features"
 msgstr "วิธีการใช้ฟีเจอร์ Editor"
 
@@ -3134,7 +3193,7 @@ msgid "You do not have permission to manage frontend features."
 msgstr "คุณไม่มีสิทธิ์จัดการฟีเจอร์ด้านหน้า."
 
 #: includes/features/frontend-features/frontend-features-action.php:58
-#: includes/features/frontend-features/frontend-features-ui.php:151
+#: includes/features/frontend-features/frontend-features-ui.php:153
 msgid "All fields are required."
 msgstr "ฟิลด์ทั้งหมดจำเป็นต้องกรอก."
 
@@ -3220,23 +3279,23 @@ msgstr "สิ่งนี้จะแสดงที่นี่เฉพาะ
 msgid "Features:"
 msgstr "คุณสมบัติ:"
 
-#: includes/features/frontend-features/frontend-features-ui.php:73
+#: includes/features/frontend-features/frontend-features-ui.php:74
 msgid "Hide IDs or Classes"
 msgstr "ซ่อน ID หรือ คลาส"
 
-#: includes/features/frontend-features/frontend-features-ui.php:74
+#: includes/features/frontend-features/frontend-features-ui.php:75
 msgid "Add Custom CSS"
 msgstr "เพิ่ม CSS แบบกำหนดเอง"
 
-#: includes/features/frontend-features/frontend-features-ui.php:75
+#: includes/features/frontend-features/frontend-features-ui.php:76
 msgid "Add Body Class"
 msgstr "เพิ่ม Body Class"
 
-#: includes/features/frontend-features/frontend-features-ui.php:79
+#: includes/features/frontend-features/frontend-features-ui.php:80
 msgid "IDs or classes to hide"
 msgstr "รหัสหรือคลาสที่ต้องการซ่อน"
 
-#: includes/features/frontend-features/frontend-features-ui.php:81
+#: includes/features/frontend-features/frontend-features-ui.php:82
 msgid ""
 "Enter IDs or classes to hide. Separate multiple values with a comma "
 "(.custom-item-one, .custom-item-two, #new-item-id)."
@@ -3244,12 +3303,12 @@ msgstr ""
 "กรอก ID หรือคลาสที่ต้องการซ่อน แยกค่าหลายค่าโดยใช้เครื่องหมายจุลภาค "
 "(.custom-item-one, .custom-item-two, #new-item-id)."
 
-#: includes/features/frontend-features/frontend-features-ui.php:87
-#: includes/features/frontend-features/frontend-features-ui.php:231, fuzzy
+#: includes/features/frontend-features/frontend-features-ui.php:88
+#: includes/features/frontend-features/frontend-features-ui.php:233, fuzzy
 msgid "Custom CSS"
 msgstr "Custom CSS"
 
-#: includes/features/frontend-features/frontend-features-ui.php:92
+#: includes/features/frontend-features/frontend-features-ui.php:93
 msgid ""
 "Enter custom CSS to be added to frontend pages. Examples: .custom-style-1 { "
 "color: red; } #custom-header { background: red; } "
@@ -3257,23 +3316,23 @@ msgstr ""
 "กรอก CSS ที่กำหนดเองเพื่อนำไปใช้กับหน้าเว็บไซต์ ตัวอย่าง: .custom-style-1 { "
 "color: red; } #custom-header { background: red; } "
 
-#: includes/features/frontend-features/frontend-features-ui.php:96
+#: includes/features/frontend-features/frontend-features-ui.php:97
 msgid "Body classes"
 msgstr "คลาสของเนื้อหา"
 
-#: includes/features/frontend-features/frontend-features-ui.php:98
+#: includes/features/frontend-features/frontend-features-ui.php:99
 msgid "Enter classes to add the body HTML. Do not include the . before the HTML."
 msgstr "กรอกคลาสเพื่อเพิ่ม HTML ของ body ไม่ต้องใส่ . ก่อนหน้า HTML."
 
-#: includes/features/frontend-features/frontend-features-ui.php:99
+#: includes/features/frontend-features/frontend-features-ui.php:100
 msgid "Separate multiple values with a space (custom-style-one custom-style-two)."
 msgstr "แยกค่าหลายค่าโดยใช้ช่องว่าง (custom-style-one custom-style-two)."
 
-#: includes/features/frontend-features/frontend-features-ui.php:100
+#: includes/features/frontend-features/frontend-features-ui.php:101
 msgid "You can add the CSS for your classes by clicking \"Add Custom CSS\"."
 msgstr "คุณสามารถเพิ่ม CSS สำหรับคลาสของคุณโดยการคลิก \"Add Custom CSS\"."
 
-#: includes/features/frontend-features/frontend-features-ui.php:101
+#: includes/features/frontend-features/frontend-features-ui.php:102
 msgid ""
 "Enter classes that should be added to the body HTML. Separate multiple "
 "values with a space (custom-item-one custom-item-two)."
@@ -3281,50 +3340,56 @@ msgstr ""
 "กรอกคลาสที่จะเพิ่มไปยัง HTML ของ body แยกค่าหลายค่าโดยใช้ช่องว่าง "
 "(custom-item-one custom-item-two)."
 
-#: includes/features/frontend-features/frontend-features-ui.php:109
+#: includes/features/frontend-features/frontend-features-ui.php:110
 msgid "Load on page types:"
 msgstr "โหลดในประเภทหน้า:"
 
-#: includes/features/frontend-features/frontend-features-ui.php:116, fuzzy
+#: includes/features/frontend-features/frontend-features-ui.php:118, fuzzy
 msgid "Whole Site"
 msgstr "Whole Site"
 
-#: includes/features/frontend-features/frontend-features-ui.php:117, fuzzy
+#: includes/features/frontend-features/frontend-features-ui.php:119, fuzzy
 msgid "Selected Pages"
 msgstr "Selected Pages"
 
-#: includes/features/frontend-features/frontend-features-ui.php:125
+#: includes/features/frontend-features/frontend-features-ui.php:127
 msgid "This feature will be added to all pages."
 msgstr "ฟีเจอร์นี้จะถูกเพิ่มไปยังทุกหน้า."
 
-#: includes/features/frontend-features/frontend-features-ui.php:133, fuzzy
+#: includes/features/frontend-features/frontend-features-ui.php:135, fuzzy
 msgid "Add post metabox:"
 msgstr "Add post metabox:"
 
-#: includes/features/frontend-features/frontend-features-ui.php:148
+#: includes/features/frontend-features/frontend-features-ui.php:150
 msgid "Cancel Edit"
 msgstr "ยกเลิกการแก้ไข"
 
-#: includes/features/frontend-features/frontend-features-ui.php:152
-#: includes/features/frontend-features/frontend-features-ui.php:155
+#: includes/features/frontend-features/frontend-features-ui.php:154
+#: includes/features/frontend-features/frontend-features-ui.php:157
 #: includes/features/restrict-editor-features.php:47
 #: includes/roles/roles.php:10
 msgid "Add New"
 msgstr "เพิ่มใหม่"
 
-#: includes/features/frontend-features/frontend-features-ui.php:153
+#: includes/features/frontend-features/frontend-features-ui.php:155
 msgid "Save Edit"
 msgstr "บันทึกการแก้ไข"
 
-#: includes/features/frontend-features/frontend-features-ui.php:221
+#: includes/features/frontend-features/frontend-features-ui.php:160
+#. translators: %s: frontend feature title
+#, php-format
+msgid "%s deleted."
+msgstr "ลบ %s แล้ว"
+
+#: includes/features/frontend-features/frontend-features-ui.php:223
 msgid "Hidden IDs or Classes"
 msgstr "ไอดีหรือคลาสที่ซ่อนอยู่"
 
-#: includes/features/frontend-features/frontend-features-ui.php:226, fuzzy
+#: includes/features/frontend-features/frontend-features-ui.php:228, fuzzy
 msgid "Body Class"
 msgstr "Body Class"
 
-#: includes/features/frontend-features/frontend-features-ui.php:248, fuzzy
+#: includes/features/frontend-features/frontend-features-ui.php:250, fuzzy
 msgid "Post Type Metabox"
 msgstr "Post Type Metabox"
 
@@ -3354,18 +3419,23 @@ msgstr "วิธีการใช้ฟีเจอร์ Frontend"
 msgid "Navigation Menu Restrictions"
 msgstr "ข้อจำกัดเมนูนำทาง"
 
-#: includes/features/nav-menus.php:276
+#: includes/features/nav-menus.php:257
+#, php-format
+msgid "Toggle %s submenu"
+msgstr "เปิด/ปิดเมนูย่อย %s"
+
+#: includes/features/nav-menus.php:288
 msgid ""
 "There are no frontend menu links. To control access to navigation menus, "
 "please add menu links."
 msgstr "ไม่มีลิงก์เมนูในส่วนหน้า เพื่อควบคุมการเข้าถึงเมนูนำทาง กรุณาเพิ่มลิงก์เมนู."
 
-#: includes/features/nav-menus.php:302
+#: includes/features/nav-menus.php:314
 #: includes/functions-admin.php:469
 msgid "Navigation Menus allows you to block access to frontend menu links."
 msgstr "เมนูนำทางอนุญาตให้คุณบล็อกการเข้าถึงลิงก์เมนู frontend"
 
-#: includes/features/nav-menus.php:310
+#: includes/features/nav-menus.php:322
 msgid "How to use Navigation Menus"
 msgstr "วิธีการใช้เมนูนำทาง"
 
@@ -3385,34 +3455,48 @@ msgstr ""
 "ไม่มีผู้ใช้ในบทบาทนี้ กรุณาเลือกบทบาทที่มีผู้ใช้และสามารถเข้าถึงหน้าจอ "
 "\"โปรไฟล์\"."
 
-#: includes/features/profile-features.php:244
+#: includes/features/profile-features.php:188
+#: includes/features/profile-features.php:222
+#. translators: %s: profile item name
+#, php-format
+msgid "Move %s up"
+msgstr "เลื่อน %s ขึ้น"
+
+#: includes/features/profile-features.php:192
+#: includes/features/profile-features.php:226
+#. translators: %s: profile item name
+#, php-format
+msgid "Move %s down"
+msgstr "เลื่อน %s ลง"
+
+#: includes/features/profile-features.php:267
 msgid "Allow PublishPress to find profile items for this role."
 msgstr "อนุญาตให้ PublishPress ค้นหารายการโปรไฟล์สำหรับบทบาทนี้"
 
-#: includes/features/profile-features.php:245
+#: includes/features/profile-features.php:268
 msgid "Find profile items for this role"
 msgstr "ค้นหารายการโปรไฟล์สำหรับบทบาทนี้"
 
-#: includes/features/profile-features.php:246
+#: includes/features/profile-features.php:269
 #, php-format
 msgid "The %s role is not enabled for editing. The Find button is disabled."
 msgstr "บทบาท %s ไม่สามารถแก้ไขได้ ปุ่มค้นหาถูกปิดใช้งาน"
 
-#: includes/features/profile-features.php:247
+#: includes/features/profile-features.php:270
 #, php-format
 msgid "This feature will test the \"Profile\" screen as a user in the %s role."
 msgstr "ฟีเจอร์นี้จะทดสอบหน้าจอ \"โปรไฟล์\" ในฐานะผู้ใช้ในบทบาท %s"
 
-#: includes/features/profile-features.php:249
+#: includes/features/profile-features.php:272
 msgid "Refresh Profile Features"
 msgstr "รีเฟรชฟีเจอร์โปรไฟล์"
 
-#: includes/features/profile-features.php:254
+#: includes/features/profile-features.php:277
 #: includes/functions-admin.php:454
 msgid "Profile Features allows you to remove elements from the Profile screen."
 msgstr "ฟีเจอร์โปรไฟล์อนุญาตให้คุณลบองค์ประกอบจากหน้าจอโปรไฟล์"
 
-#: includes/features/profile-features.php:262
+#: includes/features/profile-features.php:285
 msgid "How to use Profile Features"
 msgstr "วิธีการใช้ฟีเจอร์โปรไฟล์"
 
@@ -3812,6 +3896,62 @@ msgstr "การซิงโครไนซ์เครือข่ายต้
 #: includes/handler.php:381
 msgid "Choose an existing role and a synchronization operation."
 msgstr "เลือกบทบาทที่มีอยู่และการดำเนินการซิงโครไนซ์"
+
+#: includes/hub-usage.php:78
+#. translators: %d: Number of roles.
+#, php-format
+msgid "%d registered role"
+msgid_plural "%d registered roles"
+msgstr[0] "%d บทบาทที่ลงทะเบียน"
+
+#: includes/hub-usage.php:84
+#. translators: %d: Number of editor restrictions.
+#, php-format
+msgid "%d editor restriction configuration"
+msgid_plural "%d editor restriction configurations"
+msgstr[0] "การกำหนดค่าข้อจำกัดของเครื่องมือแก้ไข %d รายการ"
+
+#: includes/hub-usage.php:90
+#. translators: %d: Number of admin features.
+#, php-format
+msgid "%d role with admin feature restrictions"
+msgid_plural "%d roles with admin feature restrictions"
+msgstr[0] "%d บทบาทที่มีข้อจำกัดคุณสมบัติ admin"
+
+#: includes/hub-usage.php:96
+#. translators: %d: Number of frontend features.
+#, php-format
+msgid "%d role with frontend feature restrictions"
+msgid_plural "%d roles with frontend feature restrictions"
+msgstr[0] "%d บทบาทที่มีข้อจำกัดคุณสมบัติส่วนหน้า"
+
+#: includes/hub-usage.php:102
+#. translators: %d: Number of profile features.
+#, php-format
+msgid "%d role with profile feature restrictions"
+msgid_plural "%d roles with profile feature restrictions"
+msgstr[0] "%d บทบาทที่มีข้อจำกัดคุณสมบัติโปรไฟล์"
+
+#: includes/hub-usage.php:108
+#. translators: %d: Number of admin menus.
+#, php-format
+msgid "%d role with admin menu restrictions"
+msgid_plural "%d roles with admin menu restrictions"
+msgstr[0] "%d บทบาทที่มีข้อจำกัดเมนู admin"
+
+#: includes/hub-usage.php:114
+#. translators: %d: Number of nav menus.
+#, php-format
+msgid "%d role with navigation menu restrictions"
+msgid_plural "%d roles with navigation menu restrictions"
+msgstr[0] "%d บทบาทที่มีข้อจำกัดเมนูนำทาง"
+
+#: includes/hub-usage.php:120
+#. translators: %d: Number of redirects.
+#, php-format
+msgid "%d role with redirect settings"
+msgid_plural "%d roles with redirect settings"
+msgstr[0] "%d บทบาทที่มีการตั้งค่าการเปลี่ยนเส้นทาง"
 
 #: includes/manager.php:251
 msgid "This capability is explicitly negated. Click to add/remove normally."
@@ -4464,27 +4604,27 @@ msgstr "เลือกบทบาทที่แก้ไขได้สำห
 msgid "A post type or taxonomy does not exist."
 msgstr "ไม่มี post type หรือ taxonomy นี้"
 
-#: includes/mcp/advanced-operations.php:130
+#: includes/mcp/advanced-operations.php:123
 msgid "Post not found."
 msgstr "ไม่พบโพสต์"
 
-#: includes/mcp/advanced-operations.php:136
+#: includes/mcp/advanced-operations.php:129
 msgid "A frontend element does not exist."
 msgstr "ไม่มีองค์ประกอบส่วนหน้าระบบนี้"
 
-#: includes/mcp/advanced-operations.php:153
+#: includes/mcp/advanced-operations.php:146
 msgid "Invalid menu slug."
 msgstr "slug ของเมนูไม่ถูกต้อง"
 
-#: includes/mcp/advanced-operations.php:157
+#: includes/mcp/advanced-operations.php:150
 msgid "Custom menu not found."
 msgstr "ไม่พบเมนูแบบกำหนดเอง"
 
-#: includes/mcp/advanced-operations.php:162
+#: includes/mcp/advanced-operations.php:155
 msgid "Title, capability and submenu parent are required."
 msgstr "จำเป็นต้องระบุชื่อเรื่อง capability และเมนูหลักของเมนูย่อย"
 
-#: includes/mcp/advanced-operations.php:165
+#: includes/mcp/advanced-operations.php:158
 msgid "Unsupported menu URL."
 msgstr "URL ของเมนูไม่รองรับ"
 
@@ -4553,22 +4693,10 @@ msgstr ""
 "จะแสดงตัวอย่างการเปลี่ยนแปลงความสามารถ"
 
 #: includes/mcp/advanced-registry.php:87
-msgid "Reset roles"
-msgstr "รีเซ็ตบทบาท"
-
-#: includes/mcp/advanced-registry.php:88
-msgid ""
-"Role reset requires the native Backup screen. MCP refuses recovery hooks "
-"that could introduce administrator-level grants."
-msgstr ""
-"การรีเซ็ตบทบาทต้องดำเนินการผ่านหน้าจอ Backup ดั้งเดิม MCP ปฏิเสธ recovery "
-"hooks ที่อาจเพิ่มสิทธิ์ระดับผู้ดูแลระบบ"
-
-#: includes/mcp/advanced-registry.php:98
 msgid "Test user access"
 msgstr "ทดสอบสิทธิ์ผู้ใช้"
 
-#: includes/mcp/advanced-registry.php:99
+#: includes/mcp/advanced-registry.php:88
 msgid ""
 "Test an eligible user’s permission through the User Testing access rules "
 "without switching cookies or the MCP identity."
@@ -4576,11 +4704,11 @@ msgstr ""
 "ทดสอบสิทธิ์ของผู้ใช้ที่มีสิทธิ์ผ่านกฎการเข้าถึง User Testing "
 "โดยไม่สลับคุกกี้หรือข้อมูลระบุตัวตน MCP"
 
-#: includes/mcp/advanced-registry.php:113
+#: includes/mcp/advanced-registry.php:102
 msgid "Sync role network"
 msgstr "ซิงค์เครือข่ายบทบาท"
 
-#: includes/mcp/advanced-registry.php:114
+#: includes/mcp/advanced-registry.php:103
 msgid ""
 "Queue the existing role/capability and option synchronization across "
 "network sites. Requires a main-site network administrator. MCP refuses "
@@ -4590,11 +4718,11 @@ msgstr ""
 "ของเครือข่าย ต้องเป็นผู้ดูแลระบบเครือข่ายของเว็บไซต์หลัก MCP "
 "ปฏิเสธการซิงค์บทบาทที่มีความสามารถระดับผู้ดูแลระบบ"
 
-#: includes/mcp/advanced-registry.php:135
+#: includes/mcp/advanced-registry.php:124
 msgid "Get post frontend elements"
 msgstr "รับองค์ประกอบส่วนหน้าของโพสต์"
 
-#: includes/mcp/advanced-registry.php:136
+#: includes/mcp/advanced-registry.php:125
 msgid ""
 "Read a post’s frontend element overrides (Pro), respecting edit_post "
 "permission."
@@ -4602,11 +4730,11 @@ msgstr ""
 "อ่านการกำหนดค่าแทนที่องค์ประกอบส่วนหน้าของโพสต์ (Pro) โดยเคารพสิทธิ์ "
 "edit_post"
 
-#: includes/mcp/advanced-registry.php:144
+#: includes/mcp/advanced-registry.php:133
 msgid "Set post frontend elements"
 msgstr "ตั้งค่าองค์ประกอบส่วนหน้าของโพสต์"
 
-#: includes/mcp/advanced-registry.php:145
+#: includes/mcp/advanced-registry.php:134
 msgid ""
 "Replace a post’s enabled frontend element overrides (Pro). Empty list "
 "clears them."
@@ -4614,11 +4742,11 @@ msgstr ""
 "แทนที่การกำหนดค่าแทนที่องค์ประกอบส่วนหน้าที่เปิดใช้ของโพสต์ (Pro) "
 "รายการว่างจะล้างการกำหนดค่าเหล่านั้น"
 
-#: includes/mcp/advanced-registry.php:154
+#: includes/mcp/advanced-registry.php:143
 msgid "Manage custom admin menu"
 msgstr "จัดการเมนูผู้ดูแลระบบแบบกำหนดเอง"
 
-#: includes/mcp/advanced-registry.php:155
+#: includes/mcp/advanced-registry.php:144
 msgid ""
 "Create/update/delete a custom admin menu or separator (Pro). Menu data "
 "contains no executable callbacks. Refreshes menu snapshots."
@@ -5454,7 +5582,11 @@ msgstr ""
 msgid "Unique Post Type Capabilities"
 msgstr "ความสามารถเฉพาะประเภทโพสต์"
 
-#: includes/pp-ui.php:120
+#: includes/pp-ui.php:111
+msgid "Toggle Unique Post Type Capabilities panel"
+msgstr "เปิด/ปิดแผงความสามารถเฉพาะของ post type"
+
+#: includes/pp-ui.php:121
 #. translators: %1$s and %2$s are link tags for 'Find out more.'
 #, php-format
 msgid ""
@@ -5464,11 +5596,11 @@ msgstr ""
 "อนุญาตให้การอนุญาตประเภทโพสต์ถูกควบคุมแยกต่างหากจากพื้นที่อื่น ๆ ของ "
 "WordPress. %1$sเรียนรู้เพิ่มเติม.%2$s"
 
-#: includes/pp-ui.php:191
+#: includes/pp-ui.php:192
 msgid "Use the \"Create\" capability for selected post types"
 msgstr "ใช้ความสามารถ \"สร้าง\" สำหรับประเภทโพสต์ที่เลือก"
 
-#: includes/pp-ui.php:192
+#: includes/pp-ui.php:193
 msgid ""
 "This will cause a new capability to be required for creating posts, and "
 "enable a checkbox column here for role assignments. Normally, post creation "
@@ -5478,17 +5610,21 @@ msgstr ""
 "และเปิดใช้งานคอลัมน์ช่องทำเครื่องหมายที่นี่สำหรับการมอบหมายบทบาท "
 "โดยปกติการสร้างโพสต์จะถูกควบคุมโดยความสามารถ \"แก้ไข\"."
 
-#: includes/pp-ui.php:200
-#: includes/pp-ui.php:286
-#: includes/pp-ui.php:365
+#: includes/pp-ui.php:201
+#: includes/pp-ui.php:288
+#: includes/pp-ui.php:368
 msgid "Update"
 msgstr "อัปเดต"
 
-#: includes/pp-ui.php:221
+#: includes/pp-ui.php:222
 msgid "Unique Taxonomy Capabilities"
 msgstr "ความสามารถเฉพาะหมวดหมู่"
 
-#: includes/pp-ui.php:230
+#: includes/pp-ui.php:225
+msgid "Toggle Unique Taxonomy Capabilities panel"
+msgstr "เปิด/ปิดแผงความสามารถเฉพาะของ taxonomy"
+
+#: includes/pp-ui.php:232
 msgid ""
 "Allow taxonomy permissions to be controlled separately from other areas of "
 "WordPress."
@@ -5496,11 +5632,15 @@ msgstr ""
 "อนุญาตให้การอนุญาต taxonomy ถูกควบคุมแยกต่างหากจากพื้นที่อื่น ๆ ของ "
 "WordPress."
 
-#: includes/pp-ui.php:301
+#: includes/pp-ui.php:303
 msgid "Detailed Taxonomy Capabilities"
 msgstr "ความสามารถในการจำแนกประเภทอย่างละเอียด"
 
-#: includes/pp-ui.php:311
+#: includes/pp-ui.php:306
+msgid "Toggle Detailed Taxonomy Capabilities panel"
+msgstr "เปิด/ปิดแผงความสามารถโดยละเอียดของ taxonomy"
+
+#: includes/pp-ui.php:314
 msgid ""
 "Allow \"Edit\", \"Delete\" and \"Assign\" capabilities separately from the "
 "\"Manage\" capability."
@@ -5854,16 +5994,16 @@ msgstr "คัดลอบบทบาท"
 msgid "Create New Role"
 msgstr "สร้างบทบาทใหม่"
 
-#: includes/roles/class/class-pp-roles-admin.php:682
+#: includes/roles/class/class-pp-roles-admin.php:686
 #, php-format
 msgid "These can be edited on the %1s Capabilities screen %2s"
 msgstr "สามารถแก้ไขได้ที่หน้าความสามารถ %1s %2s"
 
-#: includes/roles/class/class-pp-roles-admin.php:710
+#: includes/roles/class/class-pp-roles-admin.php:716
 msgid "Load More"
 msgstr "โหลดเพิ่มเติม"
 
-#: includes/roles/class/class-pp-roles-admin.php:713
+#: includes/roles/class/class-pp-roles-admin.php:719
 msgid "Load Less"
 msgstr "โหลดน้อยลง"
 
@@ -5943,6 +6083,15 @@ msgstr "ปิดใช้งาน"
 #: includes/roles/class/class-pp-roles-list-table.php:423, fuzzy
 msgid "WordPress Core"
 msgstr "WordPress Core"
+
+#: includes/roles/class/class-pp-roles-list-table.php:441
+#: includes/roles/class/class-pp-roles-list-table.php:483
+msgid "Yes"
+msgstr "ใช่"
+
+#: includes/roles/class/class-pp-roles-list-table.php:485
+msgid "No"
+msgstr "ไม่"
 
 #: includes/roles/class/class-pp-roles-list-table.php:718
 msgid "Search Roles"
@@ -6315,21 +6464,27 @@ msgstr "ไม่สามารถกำหนดบทบาทที่ปิ
 msgid "You cannot remove your own roles through this action."
 msgstr "คุณไม่สามารถลบบทบาทของตนเองผ่านการดำเนินการนี้ได้"
 
-#: common/js/admin.dev.js:1118
+#: common/js/admin.dev.js:885
+#. translators: 1: item name, 2: new position, 3: total number of items
+#, js-format
+msgid "%1$s moved to position %2$d of %3$d"
+msgstr "ย้าย %1$s ไปยังตำแหน่งที่ %2$d จากทั้งหมด %3$d"
+
+#: common/js/admin.dev.js:1228
 #: includes/features/admin-menus/assets/js/admin-menus.js:184
 msgid "Updating Settings..."
 msgstr "กำลังอัปเดตการตั้งค่า..."
 
-#: common/js/admin.dev.js:1154
+#: common/js/admin.dev.js:1264
 msgid "Updating access..."
 msgstr "กำลังอัปเดตการเข้าถึง..."
 
-#: common/js/admin.dev.js:1173
-#: common/js/admin.dev.js:1178
+#: common/js/admin.dev.js:1283
+#: common/js/admin.dev.js:1288
 msgid "Error updating access."
 msgstr "เกิดข้อผิดพลาดในการอัปเดตการเข้าถึง。"
 
-#: common/js/admin.dev.js:1276
+#: common/js/admin.dev.js:1386
 #: includes/features/admin-menus/assets/js/admin-menus.js:723
 msgid " Error: changes can't be saved."
 msgstr "ข้อผิดพลาด: ไม่สามารถบันทึกการเปลี่ยนแปลงได้"
@@ -6345,3 +6500,23 @@ msgstr "คุณต้องเลือกอย่างน้อยหนึ
 #: includes/features/admin-menus/assets/js/admin-menus.js:220
 msgid "Resetting option..."
 msgstr "กำลังรีเซ็ตตัวเลือก..."
+
+#: includes/admin-notices/admin-notices.php:88
+msgctxt "admin notice type"
+msgid "success"
+msgstr "สำเร็จ"
+
+#: includes/admin-notices/admin-notices.php:89
+msgctxt "admin notice type"
+msgid "error"
+msgstr "ข้อผิดพลาด"
+
+#: includes/admin-notices/admin-notices.php:90
+msgctxt "admin notice type"
+msgid "warning"
+msgstr "คำเตือน"
+
+#: includes/admin-notices/admin-notices.php:91
+msgctxt "admin notice type"
+msgid "info"
+msgstr "ข้อมูล"
