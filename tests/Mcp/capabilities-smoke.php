@@ -417,8 +417,7 @@ try {
     $restored = $call('restore-backup', ['backup' => 'capsman_backup']);
     $check(!is_wp_error($restored) && $restored['applied'], 'Restore a validated full plugin backup');
     $check(!is_wp_error($call('delete-role', ['role' => 'mcp_test_role'])) && !get_role('mcp_test_role'), 'Delete custom role through the plugin role manager');
-    $reset = $call('reset-roles');
-    $check(is_wp_error($reset) && get_role('administrator')->has_cap('manage_capabilities'), 'MCP reset cannot bypass the grant policy; native recovery remains available');
+    $check(!wp_has_ability('publishpress-capabilities/reset-roles'), 'Role reset is absent from MCP discovery');
     $check(!$capturedErrors, 'Feature execution produces no PHP notices or warnings: ' . implode('; ', $capturedErrors));
     echo "Completed $checks feature integration checks with WordPress $wp_version.\n";
 } finally {

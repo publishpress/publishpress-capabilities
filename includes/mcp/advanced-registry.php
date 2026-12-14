@@ -83,17 +83,6 @@ class AdvancedRegistry
             false
         );
         $register(
-            'reset-roles',
-            __('Reset roles', 'capability-manager-enhanced'),
-            __('Role reset requires the native Backup screen. MCP refuses recovery hooks that could introduce administrator-level grants.', 'capability-manager-enhanced'),
-            $objectSchema([]),
-            ['reset' => $boolean],
-            [AdvancedOperations::class, 'resetRoles'],
-            'manage_capabilities_backup',
-            false,
-            false
-        );
-        $register(
             'test-user-access',
             __('Test user access', 'capability-manager-enhanced'),
             __('Test an eligible user’s permission through the User Testing access rules without switching cookies or the MCP identity.', 'capability-manager-enhanced'),

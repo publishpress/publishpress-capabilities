@@ -58,7 +58,6 @@ update_option('cme_backup_auto_mcp_guard', $roles);
 update_option('cme_backup_index', ['cme_backup_auto_mcp_guard']);
 $check(is_wp_error($call('restore-backup', ['backup' => 'cme_backup_auto_mcp_guard'])) && wp_roles()->roles === $baseline, 'Backup restoration cannot bypass protected grants');
 $check(is_wp_error(\PublishPress\Capabilities\Mcp\AdvancedOperations::networkSync(['role' => 'administrator', 'sync_roles' => true])), 'Privileged network role copies are blocked before queueing');
-$check(is_wp_error($call('reset-roles')) && wp_roles()->roles === $baseline, 'MCP recovery cannot introduce grants or partially reset roles');
 remove_role('mcp_guard_role');
 
 $check(is_wp_error($call('create-role', ['slug' => 'manage_capabilities_future', 'name' => 'Forbidden role name'])), 'A privileged role slug cannot create an implicit user capability');
