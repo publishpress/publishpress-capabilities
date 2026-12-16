@@ -1,5 +1,12 @@
 The format is based on [Keep a Changelog](http://keepachangelog.com/) and this project adheres to [Semantic Versioning](http://semver.org/).
 
+[2.55.2] - 14 December, 2026
+
+- Fixed : Hide the Template and Permalink controls when they are restricted in the WordPress 7.2 editor, #1980
+- Fixed : Save custom admin menu names and icons along with the menu order when applying changes to all roles, #1892
+- Removed : Unregister reset-roles ability, #1977
+- Updated : Use the shared PublishPress license screen in Capabilities Pro
+
 [2.55.1] - 8 December, 2026
 
 - Added local counts for roles, restrictions, custom admin menus, and custom rules to the PublishPress Hub Usage screen

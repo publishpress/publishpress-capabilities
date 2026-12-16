@@ -2,8 +2,8 @@
 # This file is distributed under the GPLv3.
 msgid ""
 msgstr ""
-"Project-Id-Version: PublishPress Capabilities 2.42.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/project\n"
+"Project-Id-Version: PublishPress Capabilities 2.55.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/PublishPress-Capabilities\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Romanian "
 "<https://weblate.publishpress.com/projects/publishpress-capabilities/"
@@ -12,14 +12,15 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2026-11-27T08:35:46+00:00\n"
-"PO-Revision-Date: 2026-11-27 14:02+0000\n"
+"PO-Revision-Date: 2026-12-14 09:28+0000\n"
 "X-Generator: Weblate 2026.6.1\n"
 "X-Domain: capability-manager-enhanced\n"
 "Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
 "20)) ? 1 : 2;\n"
 "Language: ro-RO\n"
 
-#: capsman-enhanced.php:3, fuzzy
+#: capsman-enhanced.php:3
+#: includes/hub-usage.php:18, fuzzy
 #. Plugin Name of the plugin
 msgid "PublishPress Capabilities"
 msgstr "PublishPress Capabilities"
@@ -52,7 +53,7 @@ msgstr "PublishPress"
 msgid "https://publishpress.com/"
 msgstr "https://publishpress.com/"
 
-#: capsman-enhanced.php:115
+#: capsman-enhanced.php:87
 #, php-format
 msgid ""
 "%1s Error: %2s  PublishPress Capabilities cannot function because another "
@@ -61,7 +62,7 @@ msgstr ""
 "%1s Eroare: %2s  PublishPress Capabilities nu poate funcționa deoarece o "
 "altă copie a pluginului este activă."
 
-#: capsman-enhanced.php:144
+#: capsman-enhanced.php:116
 msgid "This plugin can be deleted."
 msgstr "Acest plugin poate fi șters."
 
@@ -89,7 +90,7 @@ msgstr ""
 #: includes-core/frontend-features-promo.php:32
 #: includes/admin-load.php:1843
 #: includes/features/admin-menus/admin-menus.php:155
-#: includes/features/admin-styles/admin-styles-ui.php:354
+#: includes/features/admin-styles/admin-styles-ui.php:364
 msgid "Upgrade to Pro"
 msgstr "Upgradează la Pro"
 
@@ -111,7 +112,7 @@ msgid "Block by URL"
 msgstr "Blochează după URL"
 
 #: includes-core/CoreAdmin.php:128
-#: includes/features/frontend-features/frontend-features-ui.php:240
+#: includes/features/frontend-features/frontend-features-ui.php:242
 msgid "Pages"
 msgstr "Pagini"
 
@@ -194,6 +195,7 @@ msgstr ""
 "Această caracteristică este disponibilă în PublishPress Capabilities Pro."
 
 #: includes-core/frontend-features-promo.php:39
+#: includes/features/editor-features.php:154
 msgid "Post types"
 msgstr "Tipuri de posturi"
 
@@ -234,7 +236,7 @@ msgstr "Nu există rezultate care să se potrivească"
 #: includes/functions-admin.php:427
 #: includes/functions-admin.php:519
 #: includes/manager.php:446
-#: includes/roles/class/class-pp-roles-admin.php:667
+#: includes/roles/class/class-pp-roles-admin.php:671
 #: includes/settings-ui.php:35
 msgid "Capabilities"
 msgstr "Capabilități"
@@ -261,18 +263,18 @@ msgstr ""
 "așteptare pentru toate site-urile din rețea."
 
 #: includes/admin-load.php:698
-#: common/js/admin.dev.js:1276
+#: common/js/admin.dev.js:1386
 #: includes/features/admin-menus/assets/js/admin-menus.js:723
 msgid "Changes saved!"
 msgstr "Modificările au fost salvate!"
 
 #: includes/admin-load.php:709
-#: includes/admin-notices/admin-notices.php:265
+#: includes/admin-notices/admin-notices.php:274
 #: includes/features/admin-menus/admin-menus-filters.php:528
 #: includes/features/admin-menus/admin-menus-filters.php:559
 #: includes/features/admin-menus/admin-menus-filters.php:609
-#: includes/features/admin-menus/admin-menus-filters.php:650
-#: includes/features/admin-menus/admin-menus-filters.php:704
+#: includes/features/admin-menus/admin-menus-filters.php:646
+#: includes/features/admin-menus/admin-menus-filters.php:700
 #: includes/features/frontend-features/frontend-features-action.php:41
 #: includes/features/frontend-features/frontend-features-action.php:110
 #: includes/features/restrict-profile-features.php:29
@@ -283,8 +285,8 @@ msgstr "A apărut o eroare!"
 #: includes/features/admin-menus/admin-menus-filters.php:533
 #: includes/features/admin-menus/admin-menus-filters.php:564
 #: includes/features/admin-menus/admin-menus-filters.php:614
-#: includes/features/admin-menus/admin-menus-filters.php:655
-#: includes/features/admin-menus/admin-menus-filters.php:709
+#: includes/features/admin-menus/admin-menus-filters.php:651
+#: includes/features/admin-menus/admin-menus-filters.php:705
 msgid "Security check failed"
 msgstr "Verificarea securității a eșuat"
 
@@ -292,8 +294,8 @@ msgstr "Verificarea securității a eșuat"
 #: includes/features/admin-menus/admin-menus-filters.php:535
 #: includes/features/admin-menus/admin-menus-filters.php:566
 #: includes/features/admin-menus/admin-menus-filters.php:616
-#: includes/features/admin-menus/admin-menus-filters.php:657
-#: includes/features/admin-menus/admin-menus-filters.php:711
+#: includes/features/admin-menus/admin-menus-filters.php:653
+#: includes/features/admin-menus/admin-menus-filters.php:707
 msgid "Permission denied"
 msgstr "Permisiune refuzată"
 
@@ -450,9 +452,10 @@ msgid "Current Role"
 msgstr "Rol curent"
 
 #: includes/admin-notices/admin-notices-settings.php:33
-#: includes/admin-notices/admin-notices.php:212
-#: includes/admin-notices/admin-notices.php:250
-#: includes/admin-notices/admin-notices.php:253
+#: includes/admin-notices/admin-notices.php:220
+#: includes/admin-notices/admin-notices.php:240
+#: includes/admin-notices/admin-notices.php:258
+#: includes/admin-notices/admin-notices.php:261
 #: includes/functions-admin.php:242
 #: includes/functions-admin.php:478
 #: includes/functions-admin.php:547
@@ -484,20 +487,20 @@ msgid "Switch Role"
 msgstr "Schimbă rolul"
 
 #: includes/admin-notices/admin-notices-settings.php:61
-#: includes/admin-notices/admin-notices-settings.php:153
+#: includes/admin-notices/admin-notices-settings.php:159
 #: includes/features/admin-styles/admin-styles-ui.php:181
-#: includes/features/admin-styles/admin-styles-ui.php:843
+#: includes/features/admin-styles/admin-styles-ui.php:861
 #: includes/redirects/redirects.php:117
 #: includes/redirects/redirects.php:325
 msgid "Save for all Roles"
 msgstr "Salvează pentru toate rolurile"
 
 #: includes/admin-notices/admin-notices-settings.php:65
-#: includes/admin-notices/admin-notices-settings.php:157
+#: includes/admin-notices/admin-notices-settings.php:163
 #: includes/features/admin-menus/admin-menus.php:133
 #: includes/features/admin-menus/admin-menus.php:733
 #: includes/features/admin-styles/admin-styles-ui.php:185
-#: includes/features/admin-styles/admin-styles-ui.php:847
+#: includes/features/admin-styles/admin-styles-ui.php:865
 #: includes/features/admin-styles/admin-styles.php:1204
 #, php-format
 msgid "Save for %s"
@@ -513,10 +516,11 @@ msgid "Enable %1$s access to the Admin Notices area."
 msgstr "Activează accesul %1$s la zona Notificărilor admin."
 
 #: includes/admin-notices/admin-notices-settings.php:97
+#: includes/admin-notices/admin-notices-settings.php:100
 msgid "Notifications to remove from WordPress admin pages"
 msgstr "Notificări de eliminat din paginile admin WordPress"
 
-#: includes/admin-notices/admin-notices-settings.php:114
+#: includes/admin-notices/admin-notices-settings.php:117
 #, php-format
 msgid ""
 "Select the notification types that should be hidden when a user in the %1$s "
@@ -525,16 +529,17 @@ msgstr ""
 "Selectați tipurile de notificări care ar trebui să fie ascunse atunci când "
 "un utilizator cu rolul de %1$s vizualizează ecranele admin WordPress."
 
-#: includes/admin-notices/admin-notices-settings.php:114
-#: includes/admin-notices/admin-notices-settings.php:137
+#: includes/admin-notices/admin-notices-settings.php:117
+#: includes/admin-notices/admin-notices-settings.php:143
 msgid "Click here for more on notice types."
 msgstr "Faceți clic aici pentru mai multe informații despre tipurile de notificări."
 
-#: includes/admin-notices/admin-notices-settings.php:120
+#: includes/admin-notices/admin-notices-settings.php:123
+#: includes/admin-notices/admin-notices-settings.php:126
 msgid "Notifications to display in the Admin Notices area."
 msgstr "Notificări de afișat în zona Anunțuri Admin."
 
-#: includes/admin-notices/admin-notices-settings.php:137
+#: includes/admin-notices/admin-notices-settings.php:143
 msgid ""
 "Select the notification types that should be displayed in the Admin Notices "
 "area after been removed from the WordPress admin screens."
@@ -542,7 +547,7 @@ msgstr ""
 "Selectați tipurile de notificări care ar trebui să fie afișate în zona "
 "Admin Notices după ce au fost eliminate din ecranele admin WordPress."
 
-#: includes/admin-notices/admin-notices-settings.php:171
+#: includes/admin-notices/admin-notices-settings.php:177
 msgid ""
 "Admin Notices allows you to clean up the WordPress admin area by organizing "
 "extra messages and advertisements into one place."
@@ -550,37 +555,37 @@ msgstr ""
 "Admin Notices vă permite să curățați zona admin WordPress organizând mesaje "
 "și reclame suplimentare într-un singur loc."
 
-#: includes/admin-notices/admin-notices-settings.php:173
-#: includes/features/admin-styles/admin-styles-ui.php:863
+#: includes/admin-notices/admin-notices-settings.php:179
+#: includes/features/admin-styles/admin-styles-ui.php:881
 msgid "Features include:"
 msgstr "Caracteristicile includ:"
 
-#: includes/admin-notices/admin-notices-settings.php:175
+#: includes/admin-notices/admin-notices-settings.php:181
 msgid "Move selected notice types out of admin pages"
 msgstr "Mutare tipuri de notificări selectate din paginile admin"
 
-#: includes/admin-notices/admin-notices-settings.php:176
+#: includes/admin-notices/admin-notices-settings.php:182
 msgid "Show selected notices in a dedicated Admin Notices panel"
 msgstr "Afișare notificări selectate într-un panou dedicat Anunțurilor Admin"
 
-#: includes/admin-notices/admin-notices-settings.php:177
+#: includes/admin-notices/admin-notices-settings.php:183
 msgid "Configure notice visibility by user role"
 msgstr "Configurați vizibilitatea notificărilor în funcție de rolul utilizatorului"
 
-#: includes/admin-notices/admin-notices-settings.php:179
-#: includes/admin.php:2073
-#: includes/features/admin-features.php:353
+#: includes/admin-notices/admin-notices-settings.php:185
+#: includes/admin.php:2091
+#: includes/features/admin-features.php:368
 #: includes/features/admin-menus/admin-menus.php:755
-#: includes/features/admin-styles/admin-styles-ui.php:870
-#: includes/features/editor-features.php:248
+#: includes/features/admin-styles/admin-styles-ui.php:888
+#: includes/features/editor-features.php:257
 #: includes/features/frontend-features/frontend-features.php:257
-#: includes/features/nav-menus.php:309
-#: includes/features/profile-features.php:261
+#: includes/features/nav-menus.php:321
+#: includes/features/profile-features.php:284
 #: includes/redirects/redirects.php:340
 msgid "View Documentation"
 msgstr "Vizualizați documentația"
 
-#: includes/admin-notices/admin-notices-settings.php:180
+#: includes/admin-notices/admin-notices-settings.php:186
 msgid "How to use Admin Notices"
 msgstr "Cum să utilizați Anunțurile Admin"
 
@@ -612,39 +617,55 @@ msgstr ""
 "Această notificare va fi mutată în tab-ul \"Notificări Silențioase\" și nu "
 "veți primi o notificare dacă apare din nou."
 
-#: includes/admin-notices/admin-notices.php:237
+#: includes/admin-notices/admin-notices.php:87
+msgid "Help"
+msgstr "Ajutor"
+
+#: includes/admin-notices/admin-notices.php:92
+msgid "Notice will be displayed on admin pages."
+msgstr "Notificarea va fi afișată pe paginile admin."
+
+#: includes/admin-notices/admin-notices.php:93
+msgid "Notice moved to Silenced Notices."
+msgstr "Notificarea a fost mutată la Notificări dezactivate."
+
+#: includes/admin-notices/admin-notices.php:94
+msgid "Notice moved to Hidden Notices."
+msgstr "Notificarea a fost mutată la Notificări ascunse."
+
+#: includes/admin-notices/admin-notices.php:245
 msgid "Hidden Notices"
 msgstr "Notificări Ascunse"
 
-#: includes/admin-notices/admin-notices.php:241
+#: includes/admin-notices/admin-notices.php:249
 msgid "Silenced Notices"
 msgstr "Notificări Silențioase"
 
-#: includes/admin-notices/admin-notices.php:251
+#: includes/admin-notices/admin-notices.php:259
 msgid "There are currently no admin notices."
 msgstr "Momentan nu există notificări admin."
 
-#: includes/admin-notices/admin-notices.php:251
+#: includes/admin-notices/admin-notices.php:259
 msgid "Edit the settings."
 msgstr "Editați setările."
 
-#: includes/admin-notices/admin-notices.php:274
+#: includes/admin-notices/admin-notices.php:283
 #: includes/manager.php:914
 #: includes/manager.php:938
 msgid "You do not have permission to manage admin notices."
 msgstr "Nu aveți permisiunea de a gestiona notificările admin."
 
-#: includes/admin-notices/admin-notices.php:276
+#: includes/admin-notices/admin-notices.php:285
 #: includes/features/frontend-features/frontend-features-action.php:56
 #: includes/features/frontend-features/frontend-features-action.php:119
 msgid "Invalid action. Reload this page and try again."
 msgstr "Acțiune invalidă. Reîncărcați această pagină și încercați din nou."
 
-#: includes/admin-notices/admin-notices.php:278
+#: includes/admin-notices/admin-notices.php:287
 msgid "Invalid form."
 msgstr "Formular invalid."
 
-#: includes/admin-notices/admin-notices.php:302
+#: includes/admin-notices/admin-notices.php:311
 msgid "Admin notice status updated successfully."
 msgstr "Starea notificării admin a fost actualizată cu succes."
 
@@ -829,23 +850,23 @@ msgid "Capability sections"
 msgstr "Secțiuni de capacitate"
 
 #: includes/admin.php:730
-#: includes/admin.php:1258
-#: includes/admin.php:2167, fuzzy
+#: includes/admin.php:1264
+#: includes/admin.php:2185, fuzzy
 msgid "Multisite"
 msgstr "Multisite"
 
 #: includes/admin.php:734
-#: includes/admin.php:1262
+#: includes/admin.php:1268
 msgid "Admin"
 msgstr "Admin"
 
 #: includes/admin.php:820
-#: includes/admin.php:1707
+#: includes/admin.php:1721
 msgid "Invalid Capabilities"
 msgstr "Capabilități invalide"
 
 #: includes/admin.php:826
-#: includes/admin.php:1855
+#: includes/admin.php:1869
 msgid "Additional"
 msgstr "Suplimentar"
 
@@ -877,14 +898,14 @@ msgid "Filter by post type"
 msgstr "Filtrează după post type"
 
 #: includes/admin.php:885
-#: includes/admin.php:1295
-#: includes/admin.php:1375
-#: includes/admin.php:1411
-#: includes/admin.php:1417
-#: includes/admin.php:1570
-#: includes/admin.php:1691
-#: includes/admin.php:1835
-#: includes/admin.php:2013
+#: includes/admin.php:1301
+#: includes/admin.php:1385
+#: includes/admin.php:1421
+#: includes/admin.php:1427
+#: includes/admin.php:1580
+#: includes/admin.php:1705
+#: includes/admin.php:1849
+#: includes/admin.php:2031
 msgid "check / uncheck / negate all"
 msgstr "bifează / debifează / neagă tot"
 
@@ -898,14 +919,14 @@ msgid "Toggle all %s capabilities"
 msgstr "Activați toate %s capabilitățile"
 
 #: includes/admin.php:998
-#: includes/pp-ui.php:263
-#: includes/pp-ui.php:342
+#: includes/pp-ui.php:265
+#: includes/pp-ui.php:345
 #, php-format
 msgid "The slug for this taxonomy is %s"
 msgstr "Slug-ul pentru această taxonomy este %s"
 
 #: includes/admin.php:1000
-#: includes/pp-ui.php:163
+#: includes/pp-ui.php:164
 #, php-format
 msgid "The slug for this post type is %s"
 msgstr "Slug-ul pentru acest post type este %s"
@@ -915,30 +936,37 @@ msgstr "Slug-ul pentru acest post type este %s"
 msgid "Toggle all capabilities for %s"
 msgstr "Activați toate capabilitățile pentru %s"
 
-#: includes/admin.php:1077
-#: includes/admin.php:1328
-#: includes/admin.php:1627
-#: includes/admin.php:1938
-#: includes/admin.php:1939
+#: includes/admin.php:1078
+#: includes/admin.php:1337
+#: includes/admin.php:1640
+#: includes/admin.php:1955
+#: includes/admin.php:1956
 #, php-format
 msgid "%s: assigned by Permission Group"
 msgstr "%s: atribuit de Grupul de Permisiuni"
 
 #: includes/admin.php:1080
-#: includes/admin.php:1330
-#: includes/admin.php:1629
-#: includes/admin.php:1756
-#: includes/admin.php:1941
+#: includes/admin.php:1336
+#: includes/admin.php:1639
+#: includes/admin.php:1954
+msgid "(via Permission Group)"
+msgstr "(prin grupul de permisiuni)"
+
+#: includes/admin.php:1082
+#: includes/admin.php:1339
+#: includes/admin.php:1642
+#: includes/admin.php:1770
+#: includes/admin.php:1958
 #, php-format
 msgid "This capability is %s"
 msgstr "Această capacitate este %s"
 
-#: includes/admin.php:1111
+#: includes/admin.php:1116
 #, php-format
 msgid "This capability is controlled by %s"
 msgstr "Această capacitate este controlată de %s"
 
-#: includes/admin.php:1114
+#: includes/admin.php:1119
 #, php-format
 msgid ""
 "This capability is controlled by %s Use the sidebar settings to allow this "
@@ -947,16 +975,20 @@ msgstr ""
 "Această capacitate este controlată de %s Utilizați setările din bara "
 "laterală pentru a permite acest lucru să fie controlat independent."
 
-#: includes/admin.php:1131
+#: includes/admin.php:1137
 msgid "Use the sidebar settings to allow this to be controlled independently."
 msgstr "Folosește setările din bara laterală pentru a permite controlul independent."
 
-#: includes/admin.php:1133
-#: includes/admin.php:1137
+#: includes/admin.php:1139
+#: includes/admin.php:1143
 msgid "This capability is not available for this post type."
 msgstr "Această capacitate nu este disponibilă pentru acest post type."
 
-#: includes/admin.php:1201
+#: includes/admin.php:1145
+msgid "Not available"
+msgstr "Indisponibil"
+
+#: includes/admin.php:1207
 msgid ""
 "Admin listing access is normally provided by the \"Edit\" capabilities. "
 "These \"List\" capabilities only apply if the corresponding \"Edit\" "
@@ -968,62 +1000,66 @@ msgstr ""
 "corespunzătoare \"Editare\" lipsește. De asemenea, aceste capacități "
 "\"Listă\" pot acorda acces, dar nu pot refuza accesul."
 
-#: includes/admin.php:1280
-#: includes/admin.php:1396
-#: includes/admin.php:1555
-#: includes/admin.php:1825
+#: includes/admin.php:1286
+#: includes/admin.php:1406
+#: includes/admin.php:1565
+#: includes/admin.php:1839
 msgid "Filter capabilities in this section"
 msgstr "Filtrați capabilitățile în această secțiune"
 
-#: includes/admin.php:1281
-#: includes/admin.php:1397
-#: includes/admin.php:1556
-#: includes/admin.php:1826
+#: includes/admin.php:1287
+#: includes/admin.php:1407
+#: includes/admin.php:1566
+#: includes/admin.php:1840
 msgid "Filter by capability"
 msgstr "Filtrează după capacitate"
 
-#: includes/admin.php:1284
-#: includes/admin.php:1400
-#: includes/admin.php:1559
-#: includes/admin.php:1829
+#: includes/admin.php:1290
+#: includes/admin.php:1410
+#: includes/admin.php:1569
+#: includes/admin.php:1843
 msgid "No results found. Please try again with a different word."
 msgstr "Nu s-au găsit rezultate. Te rugăm să încerci din nou cu un cuvânt diferit."
 
-#: includes/admin.php:1295
-#: includes/admin.php:1375
-#: includes/admin.php:1411
-#: includes/admin.php:1417
-#: includes/admin.php:1570
-#: includes/admin.php:1691
-#: includes/admin.php:1835
-#: includes/admin.php:2013
+#: includes/admin.php:1301
+#: includes/admin.php:1385
+#: includes/admin.php:1421
+#: includes/admin.php:1427
+#: includes/admin.php:1580
+#: includes/admin.php:1705
+#: includes/admin.php:1849
+#: includes/admin.php:2031
 msgid "Capability Name"
 msgstr "Numele capacității"
 
-#: includes/admin.php:1392
+#: includes/admin.php:1402
 msgid "WordPress Core Capabilities"
 msgstr "Capacitățile de bază WordPress"
 
-#: includes/admin.php:1533
-#: includes/admin.php:1591
+#: includes/admin.php:1543
+#: includes/admin.php:1601
 #: includes/features/admin-styles/admin-styles.php:2093
 #: includes/roles/class/class-pp-roles-admin.php:106, fuzzy
 msgid "General"
 msgstr "General"
 
-#: includes/admin.php:1551
+#: includes/admin.php:1561
 #, php-format
 msgid "Plugin Capabilities &ndash; %s"
 msgstr "Capacitățile Plugin-ului &ndash; %s"
 
-#: includes/admin.php:1633
+#: includes/admin.php:1646
+msgid "More information"
+msgstr "Mai multe informații"
+
+#: includes/admin.php:1646
 #, php-format
 msgid "The User Testing feature also requires the %1$s edit_users %2$s capability."
 msgstr ""
 "Funcția de Testare a Utilizatorului necesită de asemenea capacitatea %1$s "
 "edit_users %2$s."
 
-#: includes/admin.php:1712
+#: includes/admin.php:1726
 msgid ""
 "The following entries have no effect. Please assign desired capabilities on "
 "the Editing / Deletion / Private tabs."
@@ -1031,75 +1067,75 @@ msgstr ""
 "Următoarele intrări nu au efect. Vă rugăm să atribuiți capacitățile dorite "
 "pe tab-urile Editare / Ștergere / Privat."
 
-#: includes/admin.php:1821
+#: includes/admin.php:1835
 msgid "Additional Capabilities"
 msgstr "Capabilități suplimentare"
 
-#: includes/admin.php:2006
+#: includes/admin.php:2024
 msgid "You have no additional capabilities."
 msgstr "Nu aveți capabilități suplimentare."
 
-#: includes/admin.php:2027
+#: includes/admin.php:2045
 msgid "Capabilities allows you change the permissions for any user role."
 msgstr ""
 "Capabilitățile vă permit să schimbați permisiunile pentru orice rol de "
 "utilizator."
 
-#: includes/admin.php:2028
+#: includes/admin.php:2046
 #, php-format
 msgid "%1$s = Capability granted %2$s"
 msgstr "%1$s = Capacitate acordată %2$s"
 
-#: includes/admin.php:2028
-#: includes/admin.php:2029
-#: includes/admin.php:2030
-#: includes/features/admin-features.php:348
-#: includes/features/admin-features.php:350
+#: includes/admin.php:2046
+#: includes/admin.php:2047
+#: includes/admin.php:2048
+#: includes/features/admin-features.php:363
+#: includes/features/admin-features.php:365
 #: includes/features/admin-menus/admin-menus.php:750
 #: includes/features/admin-menus/admin-menus.php:752
-#: includes/features/editor-features.php:243
-#: includes/features/editor-features.php:245
+#: includes/features/editor-features.php:252
+#: includes/features/editor-features.php:254
 #: includes/features/frontend-features/frontend-features.php:252
 #: includes/features/frontend-features/frontend-features.php:254
-#: includes/features/nav-menus.php:304
-#: includes/features/nav-menus.php:306
-#: includes/features/profile-features.php:256
-#: includes/features/profile-features.php:258
+#: includes/features/nav-menus.php:316
+#: includes/features/nav-menus.php:318
+#: includes/features/profile-features.php:279
+#: includes/features/profile-features.php:281
 msgid "usage key"
 msgstr "cheie de utilizare"
 
-#: includes/admin.php:2029
+#: includes/admin.php:2047
 #, php-format
 msgid "%1$s = Capability not granted %2$s"
 msgstr "%1$s = Capacitate neacordată %2$s"
 
-#: includes/admin.php:2030
+#: includes/admin.php:2048
 #, php-format
 msgid "%1$s = Capability denied, even if granted by another role %2$s"
 msgstr "%1$s = Capacitate refuzată, chiar dacă a fost acordată de un alt rol %2$s"
 
-#: includes/admin.php:2038
+#: includes/admin.php:2056
 #, php-format
 msgid "You can also configure this role as a %sPermission Group%s."
 msgstr "Puteți, de asemenea, să configurați acest rol ca un %sGrup de Permisiuni%s."
 
-#: includes/admin.php:2058
+#: includes/admin.php:2076
 msgid "How to use Capabilities"
 msgstr "Cum să folosiți Capabilitățile"
 
-#: includes/admin.php:2061
+#: includes/admin.php:2079
 msgid "Toggle How to use Capabilities panel"
 msgstr "Activați panoul Cum să folosiți capabilitățile"
 
-#: includes/admin.php:2097
+#: includes/admin.php:2115
 msgid "Capabilities is Safe to Use"
 msgstr "Capabilitățile sunt sigure de utilizat"
 
-#: includes/admin.php:2100
+#: includes/admin.php:2118
 msgid "Toggle Capabilities is Safe to Use panel"
 msgstr "Activați panoul Capabilitățile sunt sigure de utilizat"
 
-#: includes/admin.php:2111
+#: includes/admin.php:2129
 msgid ""
 "WordPress stores role capabilities in your database, where they remain even "
 "if the plugin is deactivated."
@@ -1107,7 +1143,7 @@ msgstr ""
 "WordPress stochează capacitățile rolurilor în baza dumneavoastră de date, "
 "unde rămân chiar și dacă pluginul este dezactivat."
 
-#: includes/admin.php:2112
+#: includes/admin.php:2130
 msgid ""
 "Whenever you use PublishPress Capabilities to save changes, it also creates "
 "a backup which you can use to restore a previous configuration."
@@ -1116,40 +1152,40 @@ msgstr ""
 "modificări, se creează și o copie de rezervă pe care o poți folosi pentru a "
 "restaura o configurație anterioară."
 
-#: includes/admin.php:2115
+#: includes/admin.php:2133
 msgid "Go to the Backup feature"
 msgstr "Accesați funcția de Backup"
 
-#: includes/admin.php:2135
+#: includes/admin.php:2153
 msgid "Add a New Capability"
 msgstr "Adăugați o nouă capacitate"
 
-#: includes/admin.php:2138
+#: includes/admin.php:2156
 msgid "Toggle Add a New Capability panel"
 msgstr "Activați panoul Adăugați o nouă capacitate"
 
-#: includes/admin.php:2145
+#: includes/admin.php:2163
 msgid "New capability name"
 msgstr "Numele capacității noi"
 
-#: includes/admin.php:2147
+#: includes/admin.php:2165
 msgid "Add to role"
 msgstr "Adăugați la rol"
 
-#: includes/admin.php:2150
+#: includes/admin.php:2168
 msgid "New capabilities are controlled on the Additonal tab."
 msgstr "Capabilitățile noi sunt controlate în tab-ul Suplimentar."
 
-#: includes/admin.php:2170
+#: includes/admin.php:2188
 msgid "Toggle Multisite panel"
 msgstr "Activați panoul Multisite"
 
-#: includes/admin.php:2208
+#: includes/admin.php:2226
 #: includes/user-capabilities-view.php:169
 msgid "PublishPress Permissions"
 msgstr "Permisiuni PublishPress"
 
-#: includes/admin.php:2210
+#: includes/admin.php:2228
 msgid ""
 "Automatically define type-specific capabilities for your custom post types "
 "and taxonomies"
@@ -1157,19 +1193,19 @@ msgstr ""
 "Definirea automată a capacităților specifice tipului pentru tipurile tale "
 "de posturi personalizate și taxonomii"
 
-#: includes/admin.php:2211
+#: includes/admin.php:2229
 msgid "Watch the post type capabilities tutorial"
 msgstr "Vizionați tutorialul despre capabilitățile tipului de post"
 
-#: includes/admin.php:2214
+#: includes/admin.php:2232
 msgid "Assign standard WP roles supplementally for a specific post type"
 msgstr "Atribuiți roluri standard WP suplimentar pentru un tip specific de post"
 
-#: includes/admin.php:2215
+#: includes/admin.php:2233
 msgid "Watch the supplemental role tutorial"
 msgstr "Vizionați tutorialul suplimentar pentru rol"
 
-#: includes/admin.php:2218
+#: includes/admin.php:2236
 msgid ""
 "Assign custom WP roles supplementally for a specific post type "
 "<em>(Pro)</em>"
@@ -1177,25 +1213,25 @@ msgstr ""
 "Atribuie roluri WP personalizate suplimentar pentru un tip de post specific "
 "<em>(Pro)</em>"
 
-#: includes/admin.php:2222
+#: includes/admin.php:2240
 msgid "Customize reading permissions per-category or per-post"
 msgstr "Personalizați permisiunile de citire pe categorie sau pe postare"
 
-#: includes/admin.php:2223
+#: includes/admin.php:2241
 msgid "Watch the category permissions tutorial"
 msgstr "Vizionați tutorialul despre permisiunile categoriei"
 
-#: includes/admin.php:2226
+#: includes/admin.php:2244
 msgid "Customize editing permissions per-category or per-post <em>(Pro)</em>"
 msgstr ""
 "Personalizați permisiunile de editare pe categorie sau pe postare "
 "<em>(Pro)</em>"
 
-#: includes/admin.php:2227
+#: includes/admin.php:2245
 msgid "Watch the page editing permissions tutorial"
 msgstr "Vizionați tutorialul despre permisiunile de editare a paginilor"
 
-#: includes/admin.php:2230
+#: includes/admin.php:2248
 msgid ""
 "Custom Post Visibility statuses, fully implemented throughout wp-admin "
 "<em>(Pro)</em>"
@@ -1203,11 +1239,11 @@ msgstr ""
 "Stările de vizibilitate pentru posturi personalizate, implementate complet "
 "în wp-admin <em>(Pro)</em>"
 
-#: includes/admin.php:2231
+#: includes/admin.php:2249
 msgid "Watch the custom post visibility tutorial"
 msgstr "Vizionați tutorialul despre vizibilitatea postărilor personalizate"
 
-#: includes/admin.php:2234
+#: includes/admin.php:2252
 msgid ""
 "Custom Moderation statuses for access-controlled, multi-step publishing "
 "workflow <em>(Pro)</em>"
@@ -1215,19 +1251,19 @@ msgstr ""
 "Stări de moderare personalizate pentru fluxul de publicare controlat prin "
 "acces, în mai multe etape <em>(Pro)</em>"
 
-#: includes/admin.php:2235
+#: includes/admin.php:2253
 msgid "Watch the multi-step moderation tutorial"
 msgstr "Vizionați tutorialul despre moderarea în mai mulți pași"
 
-#: includes/admin.php:2238
+#: includes/admin.php:2256
 msgid "Regulate permissions for Edit Flow post statuses <em>(Pro)</em>"
 msgstr "Reglați permisiunile pentru stările de postare Edit Flow <em>(Pro)</em>"
 
-#: includes/admin.php:2239
+#: includes/admin.php:2257
 msgid "Watch the Edit Flow integration tutorial"
 msgstr "Vizionați tutorialul despre integrarea Edit Flow"
 
-#: includes/admin.php:2242
+#: includes/admin.php:2260
 msgid ""
 "Customize the moderated editing of published content with Revisionary or "
 "Post Forking <em>(Pro)</em>"
@@ -1235,11 +1271,11 @@ msgstr ""
 "Personalizează editarea moderată a conținutului publicat cu Revisionary sau "
 "Post Forking <em>(Pro)</em>"
 
-#: includes/admin.php:2243
+#: includes/admin.php:2261
 msgid "Watch the published content revisions tutorial"
 msgstr "Vizionați tutorialul despre revizuirile conținutului publicat"
 
-#: includes/admin.php:2246
+#: includes/admin.php:2264
 msgid ""
 "Grant Spectator, Participant or Moderator access to specific bbPress forums "
 "<em>(Pro)</em>"
@@ -1247,45 +1283,45 @@ msgstr ""
 "Acordă acces Spectator, Participant sau Moderator la forumuri bbPress "
 "specifice <em>(Pro)</em>"
 
-#: includes/admin.php:2250
+#: includes/admin.php:2268
 msgid "Grant supplemental content permissions to a BuddyPress group <em>(Pro)</em>"
 msgstr ""
 "Acordați permisiuni suplimentare de conținut unui grup BuddyPress "
 "<em>(Pro)</em>"
 
-#: includes/admin.php:2251
+#: includes/admin.php:2269
 msgid "Watch the BuddyPress content permissions tutorial"
 msgstr "Vizionați tutorialul despre permisiunile conținutului BuddyPress"
 
-#: includes/admin.php:2254
+#: includes/admin.php:2272
 msgid "WPML integration to mirror permissions to translations <em>(Pro)</em>"
 msgstr "Integrare WPML pentru a oglindi permisiunile în traduceri <em>(Pro)</em>"
 
-#: includes/admin.php:2258
+#: includes/admin.php:2276
 msgid "Member support forum"
 msgstr "Forum de suport pentru membri"
 
-#: includes/admin.php:2265
+#: includes/admin.php:2283
 #, php-format
 msgid "%1$sgrab%2$s %3$s"
 msgstr "%1$sprinde%2$s %3$s"
 
-#: includes/admin.php:2265
+#: includes/admin.php:2283
 #, php-format
 msgid "%s (free install)"
 msgstr "%s (instalare gratuită)"
 
-#: includes/admin.php:2267
+#: includes/admin.php:2285
 #, php-format
 msgid "%1$sbuy%2$s %3$s"
 msgstr "%1$scumpărați%2$s %3$s"
 
-#: includes/admin.php:2267
+#: includes/admin.php:2285
 #, php-format
 msgid "%s info/purchase"
 msgstr "%s informații/achiziție"
 
-#: includes/admin.php:2300
+#: includes/admin.php:2324
 msgid ""
 "Role level is mostly deprecated. However, it still determines eligibility "
 "for Post Author assignment and limits the application of user editing "
@@ -1295,31 +1331,31 @@ msgstr ""
 "determină în continuare eligibilitatea pentru atribuirea autorului postului "
 "și limitează aplicarea capacităților de editare a utilizatorului."
 
-#: includes/admin.php:2302
+#: includes/admin.php:2326
 msgid "Level:"
 msgstr "Nivel:"
 
-#: includes/admin.php:2346
+#: includes/admin.php:2370
 msgid "Create this role definition in new (future) sites"
 msgstr "Creează această definiție de rol în site-uri noi (viitoare)"
 
-#: includes/admin.php:2346
+#: includes/admin.php:2370
 msgid "Include in new sites."
 msgstr "Includeți în site-uri noi."
 
-#: includes/admin.php:2349
+#: includes/admin.php:2373
 msgid "Copy / update this role definition to all sites now"
 msgstr "Copiați / actualizați această definiție de rol pentru toate site-urile acum"
 
-#: includes/admin.php:2349
+#: includes/admin.php:2373
 msgid "Sync role to all sites."
 msgstr "Sincronizează rolul pe toate site-urile."
 
-#: includes/admin.php:2352
+#: includes/admin.php:2376
 msgid "Copy option settings to all sites now"
 msgstr "Copiază setările opțiunilor pe toate site-urile acum"
 
-#: includes/admin.php:2352
+#: includes/admin.php:2376
 msgid "Sync options to all sites."
 msgstr "Sincronizează opțiunile pe toate site-urile."
 
@@ -1575,8 +1611,8 @@ msgstr "Șterge"
 #: includes/features/admin-menus/admin-menus.php:502
 #: includes/features/admin-menus/admin-menus.php:642
 #: includes/features/admin-menus/admin-menus.php:659
-#: includes/features/admin-styles/admin-styles-ui.php:474
-#: includes/features/admin-styles/admin-styles-ui.php:489
+#: includes/features/admin-styles/admin-styles-ui.php:491
+#: includes/features/admin-styles/admin-styles-ui.php:507
 msgid "Cancel"
 msgstr "Anulează"
 
@@ -1644,7 +1680,7 @@ msgstr "Resetare la valorile implicite WordPress"
 
 #: includes/backup.php:351
 #: includes/backup.php:432
-#: includes/features/profile-features.php:246
+#: includes/features/profile-features.php:269
 msgid "Warning:"
 msgstr "Avertizare:"
 
@@ -1755,9 +1791,15 @@ msgstr ""
 msgid "Admin Feature Restrictions"
 msgstr "Restricții funcționalități Admin"
 
-#: includes/features/admin-features.php:176
+#: includes/features/admin-features.php:96
+msgid "Admin Feature sections"
+msgstr "Secțiuni de funcționalități admin"
+
+#: includes/features/admin-features.php:190
 #: includes/features/admin-menus/admin-menus.php:264
 #: includes/features/admin-menus/admin-menus.php:287
+#: includes/features/frontend-features/frontend-features.php:171
+#: includes/features/frontend-features/frontend-features.php:188
 #: includes/features/nav-menus.php:128
 #: includes/features/nav-menus.php:148
 #: includes/features/profile-features.php:111
@@ -1765,25 +1807,33 @@ msgstr "Restricții funcționalități Admin"
 msgid "Toggle all"
 msgstr "Comută toate"
 
-#: includes/features/admin-features.php:251
+#: includes/features/admin-features.php:265
 msgid "Wildcard enabled"
 msgstr "Wildcard activat"
 
-#: includes/features/admin-features.php:253
+#: includes/features/admin-features.php:267
 msgid "URL targeted"
 msgstr "URL vizat"
 
-#: includes/features/admin-features.php:255
+#: includes/features/admin-features.php:269
 msgid "URL wildcard"
 msgstr "Wildcard URL"
 
-#: includes/features/admin-features.php:278
-#: includes/features/editor-features-classic.php:123
-#: includes/features/editor-features-gutenberg.php:120
+#: includes/features/admin-features.php:292
+#: includes/features/editor-features-classic.php:124
+#: includes/features/editor-features-gutenberg.php:121
 msgid "Edit"
 msgstr "Editează"
 
-#: includes/features/admin-features.php:346
+#: includes/features/admin-features.php:296
+#: includes/features/editor-features-classic.php:128
+#: includes/features/editor-features-gutenberg.php:125
+#: includes/features/frontend-features/frontend-features-ui.php:275
+#, php-format
+msgid "Delete %s"
+msgstr "Șterge %s"
+
+#: includes/features/admin-features.php:361
 #: includes/functions-admin.php:438
 msgid ""
 "Admin Features allows you to remove elements from the admin area and "
@@ -1792,55 +1842,55 @@ msgstr ""
 "Funcțiile Admin permit eliminarea elementelor din zona de admin și din bara "
 "de instrumente."
 
-#: includes/features/admin-features.php:349
+#: includes/features/admin-features.php:364
 #: includes/features/admin-menus/admin-menus.php:751
-#: includes/features/editor-features.php:244
+#: includes/features/editor-features.php:253
 #: includes/features/frontend-features/frontend-features.php:253
-#: includes/features/nav-menus.php:305
-#: includes/features/profile-features.php:257
+#: includes/features/nav-menus.php:317
+#: includes/features/profile-features.php:280
 msgid "No change"
 msgstr "Fără modificare"
 
-#: includes/features/admin-features.php:351
+#: includes/features/admin-features.php:366
 #: includes/features/admin-menus/admin-menus.php:753
-#: includes/features/editor-features.php:246
-#: includes/features/nav-menus.php:307
-#: includes/features/profile-features.php:259
+#: includes/features/editor-features.php:255
+#: includes/features/nav-menus.php:319
+#: includes/features/profile-features.php:282
 msgid "This feature is denied"
 msgstr "Această funcție este interzisă"
 
-#: includes/features/admin-features.php:354
+#: includes/features/admin-features.php:369
 msgid "How to use Admin Features"
 msgstr "Cum să folosești Funcțiile Admin"
 
-#: includes/features/admin-features.php:358
+#: includes/features/admin-features.php:373
 msgid "Admin Features Settings"
 msgstr "Setări Funcții Admin"
 
-#: includes/features/admin-features.php:360
-#: includes/features/admin-features.php:361
+#: includes/features/admin-features.php:375
+#: includes/features/admin-features.php:376
 #: includes/features/admin-menus/admin-menus.php:762
 msgid "Hide Submenus"
 msgstr "Ascunde Submeniuri"
 
-#: includes/features/admin-menus/admin-menus-controller.php:80
-#: includes/features/admin-menus/admin-menus-controller.php:124
+#: includes/features/admin-menus/admin-menus-controller.php:109
+#: includes/features/admin-menus/admin-menus-controller.php:153
 msgid "You do not have permission to manage menu restrictions."
 msgstr "Nu aveți permisiunea de a gestiona restricțiile de meniu."
 
-#: includes/features/admin-menus/admin-menus-controller.php:85
+#: includes/features/admin-menus/admin-menus-controller.php:114
 msgid "You do not have permission to manage menu restrictions for this role."
 msgstr "Nu aveți permisiunea de a gestiona restricțiile de meniu pentru acest rol."
 
-#: includes/features/admin-menus/admin-menus-controller.php:130
+#: includes/features/admin-menus/admin-menus-controller.php:159
 msgid "You do not have permission to manage menu restrictions for any role."
 msgstr "Nu aveți permisiunea de a gestiona restricțiile de meniu pentru niciun rol."
 
-#: includes/features/admin-menus/admin-menus-controller.php:197
+#: includes/features/admin-menus/admin-menus-controller.php:228
 msgid "Settings updated for all editable roles."
 msgstr "Setările au fost actualizate pentru toate rolurile editabile."
 
-#: includes/features/admin-menus/admin-menus-controller.php:203
+#: includes/features/admin-menus/admin-menus-controller.php:234
 #: includes/manager.php:721
 #: includes/manager.php:774
 #: includes/manager.php:870
@@ -1851,39 +1901,39 @@ msgstr "Setările au fost actualizate pentru toate rolurile editabile."
 msgid "Settings updated."
 msgstr "Setările au fost actualizate."
 
-#: includes/features/admin-menus/admin-menus-controller.php:222
+#: includes/features/admin-menus/admin-menus-controller.php:253
 msgid "Saving Menu Order..."
 msgstr "Se salvează ordinea meniului..."
 
-#: includes/features/admin-menus/admin-menus-controller.php:223
+#: includes/features/admin-menus/admin-menus-controller.php:254
 msgid "Saving Menu Name..."
 msgstr "Se salvează numele meniului..."
 
-#: includes/features/admin-menus/admin-menus-controller.php:224
+#: includes/features/admin-menus/admin-menus-controller.php:255
 msgid "Menu Name can not be empty."
 msgstr "Numele meniului nu poate fi gol."
 
-#: includes/features/admin-menus/admin-menus-controller.php:225
+#: includes/features/admin-menus/admin-menus-controller.php:256
 msgid "Change Icon"
 msgstr "Schimbă pictograma"
 
-#: includes/features/admin-menus/admin-menus-controller.php:226
+#: includes/features/admin-menus/admin-menus-controller.php:257
 msgid "Search icons..."
 msgstr "Caută pictograme..."
 
-#: includes/features/admin-menus/admin-menus-controller.php:227
+#: includes/features/admin-menus/admin-menus-controller.php:258
 msgid "Menu icon updated"
 msgstr "Pictograma meniului a fost actualizată"
 
-#: includes/features/admin-menus/admin-menus-controller.php:228
+#: includes/features/admin-menus/admin-menus-controller.php:259
 msgid "Error updating menu icon"
 msgstr "Eroare la actualizarea pictogramei meniului"
 
-#: includes/features/admin-menus/admin-menus-controller.php:229
+#: includes/features/admin-menus/admin-menus-controller.php:261
 msgid "Duplicate menu with this Menu URL already exists"
 msgstr "Un meniu duplicat cu acest URL de meniu există deja"
 
-#: includes/features/admin-menus/admin-menus-controller.php:230
+#: includes/features/admin-menus/admin-menus-controller.php:262
 msgid "Duplicate submenu with the menu url already exist"
 msgstr "Un submeniu duplicat cu URL-ul meniului există deja"
 
@@ -1903,32 +1953,32 @@ msgstr "Cache-ul meniului de admin a fost resetat cu succes. Se reîncarcă pagi
 msgid "Admin Menu reset successfully. Reloading page..."
 msgstr "Meniul de admin a fost resetat cu succes. Se reîncarcă pagina..."
 
-#: includes/features/admin-menus/admin-menus-filters.php:639
+#: includes/features/admin-menus/admin-menus-filters.php:635
 msgid "Menu deleted successfully."
 msgstr "Meniul a fost șters cu succes."
 
-#: includes/features/admin-menus/admin-menus-filters.php:667
-#: includes/features/admin-menus/admin-menus-filters.php:716
+#: includes/features/admin-menus/admin-menus-filters.php:663
+#: includes/features/admin-menus/admin-menus-filters.php:712
 msgid "Invalid data"
 msgstr "Date invalide"
 
-#: includes/features/admin-menus/admin-menus-filters.php:672
+#: includes/features/admin-menus/admin-menus-filters.php:668
 msgid "You do not have permission to rename menus for the selected roles."
 msgstr "Nu aveți permisiunea de a redenumi meniurile pentru rolurile selectate."
 
-#: includes/features/admin-menus/admin-menus-filters.php:688
+#: includes/features/admin-menus/admin-menus-filters.php:684
 msgid "Menu Name Updated for all editable roles."
 msgstr "Numele meniului a fost actualizat pentru toate rolurile editabile."
 
-#: includes/features/admin-menus/admin-menus-filters.php:689
+#: includes/features/admin-menus/admin-menus-filters.php:685
 msgid "Menu Name Updated."
 msgstr "Numele meniului a fost actualizat."
 
-#: includes/features/admin-menus/admin-menus-filters.php:720
+#: includes/features/admin-menus/admin-menus-filters.php:716
 msgid "Menu Order Updated."
 msgstr "Ordinea meniului a fost actualizată."
 
-#: includes/features/admin-menus/admin-menus-functions.php:65
+#: includes/features/admin-menus/admin-menus-functions.php:138
 #: includes/functions.php:805
 msgid "You do not have permission to access this page."
 msgstr "Nu ai permisiunea de a accesa această pagină."
@@ -2013,7 +2063,7 @@ msgid "Empty Space"
 msgstr "Spațiu Gol"
 
 #: includes/features/admin-menus/admin-menus.php:196
-#: includes/features/admin-styles/admin-styles-ui.php:397, fuzzy
+#: includes/features/admin-styles/admin-styles-ui.php:409, fuzzy
 msgid "Text"
 msgstr "Text"
 
@@ -2215,10 +2265,10 @@ msgid "Custom style not found."
 msgstr "Stilul personalizat nu a fost găsit."
 
 #: includes/features/admin-styles/admin-styles-ui.php:55
-#: includes/features/admin-styles/admin-styles-ui.php:654
-#: includes/features/admin-styles/admin-styles-ui.php:655
-#: includes/features/admin-styles/admin-styles-ui.php:741
-#: includes/features/admin-styles/admin-styles-ui.php:742
+#: includes/features/admin-styles/admin-styles-ui.php:672
+#: includes/features/admin-styles/admin-styles-ui.php:673
+#: includes/features/admin-styles/admin-styles-ui.php:759
+#: includes/features/admin-styles/admin-styles-ui.php:760
 #: includes/features/admin-styles/admin-styles.php:2378
 #: includes/features/admin-styles/admin-styles.php:2616
 msgid "Default"
@@ -2258,6 +2308,7 @@ msgid "Value"
 msgstr "Valoare"
 
 #: includes/features/admin-styles/admin-styles-ui.php:216
+#: includes/features/admin-styles/admin-styles-ui.php:245
 msgid "Admin Color Scheme"
 msgstr "Schema de culori Admin"
 
@@ -2277,19 +2328,19 @@ msgstr "Începe din șablon"
 msgid "Blank Template"
 msgstr "Șablon gol"
 
-#: includes/features/admin-styles/admin-styles-ui.php:237
+#: includes/features/admin-styles/admin-styles-ui.php:239
 msgid "Add Custom Style"
 msgstr "Adaugă stil personalizat"
 
-#: includes/features/admin-styles/admin-styles-ui.php:267
+#: includes/features/admin-styles/admin-styles-ui.php:270
 msgid "Edit custom style"
 msgstr "Editează stilul personalizat"
 
-#: includes/features/admin-styles/admin-styles-ui.php:315
+#: includes/features/admin-styles/admin-styles-ui.php:318
 msgid "Edit Color Style"
 msgstr "Editează stilul de culoare"
 
-#: includes/features/admin-styles/admin-styles-ui.php:318
+#: includes/features/admin-styles/admin-styles-ui.php:321
 msgid ""
 "Customize colors for different admin elements. Changes are previewed "
 "instantly."
@@ -2297,7 +2348,15 @@ msgstr ""
 "Personalizează culorile pentru diferite elemente de admin. Modificările "
 "sunt previzualizate instantaneu."
 
-#: includes/features/admin-styles/admin-styles-ui.php:349
+#: includes/features/admin-styles/admin-styles-ui.php:324
+msgid "Fields marked * are required."
+msgstr "Câmpurile marcate cu * sunt obligatorii."
+
+#: includes/features/admin-styles/admin-styles-ui.php:332
+msgid "Color style sections"
+msgstr "Secțiuni de stiluri de culoare"
+
+#: includes/features/admin-styles/admin-styles-ui.php:359
 msgid ""
 "Add more than one custom admin styles. This feature is available in "
 "PublishPress Capabilities Pro."
@@ -2305,7 +2364,7 @@ msgstr ""
 "Adaugă mai multe stiluri de admin personalizate. Această funcție este "
 "disponibilă în PublishPress Capabilities Pro."
 
-#: includes/features/admin-styles/admin-styles-ui.php:373
+#: includes/features/admin-styles/admin-styles-ui.php:385
 msgid ""
 "Add CSS selectors (class or ID), choose a style variation, and set a brand "
 "color."
@@ -2313,75 +2372,75 @@ msgstr ""
 "Adaugă selectori CSS (clasă sau ID), alege o variație de stil și setează o "
 "culoare de marcă."
 
-#: includes/features/admin-styles/admin-styles-ui.php:379
+#: includes/features/admin-styles/admin-styles-ui.php:391
 msgid "Add New Element"
 msgstr "Adaugă element nou"
 
-#: includes/features/admin-styles/admin-styles-ui.php:385
-#: includes/features/admin-styles/admin-styles-ui.php:387, fuzzy
+#: includes/features/admin-styles/admin-styles-ui.php:397
+#: includes/features/admin-styles/admin-styles-ui.php:399, fuzzy
 msgid "Selector"
 msgstr "Selector"
 
-#: includes/features/admin-styles/admin-styles-ui.php:390
+#: includes/features/admin-styles/admin-styles-ui.php:402
 msgid "e.g. .publishpress-wrap h1, #my-plugin-header"
 msgstr "de ex. .publishpress-wrap h1, #my-plugin-header"
 
-#: includes/features/admin-styles/admin-styles-ui.php:393
-#: includes/features/admin-styles/admin-styles-ui.php:394
+#: includes/features/admin-styles/admin-styles-ui.php:405
+#: includes/features/admin-styles/admin-styles-ui.php:406
 msgid "Variation"
 msgstr "Variație"
 
-#: includes/features/admin-styles/admin-styles-ui.php:396
+#: includes/features/admin-styles/admin-styles-ui.php:408
 msgid "Background"
 msgstr "Fundal"
 
-#: includes/features/admin-styles/admin-styles-ui.php:398
+#: includes/features/admin-styles/admin-styles-ui.php:410
 msgid "Border"
 msgstr "Margine"
 
-#: includes/features/admin-styles/admin-styles-ui.php:402
-#: includes/features/admin-styles/admin-styles-ui.php:404
+#: includes/features/admin-styles/admin-styles-ui.php:414
+#: includes/features/admin-styles/admin-styles-ui.php:416
 msgid "Brand Color"
 msgstr "Culoare de marcă"
 
-#: includes/features/admin-styles/admin-styles-ui.php:413
-#: includes/features/admin-styles/admin-styles-ui.php:551
-#: includes/features/admin-styles/admin-styles-ui.php:587
+#: includes/features/admin-styles/admin-styles-ui.php:425
+#: includes/features/admin-styles/admin-styles-ui.php:569
+#: includes/features/admin-styles/admin-styles-ui.php:605
 msgid "Remove"
 msgstr "Elimină"
 
-#: includes/features/admin-styles/admin-styles-ui.php:429
+#: includes/features/admin-styles/admin-styles-ui.php:441
 #: includes/features/admin-styles/admin-styles.php:1222
 msgid "Custom Style Name"
 msgstr "Numele stilului personalizat"
 
-#: includes/features/admin-styles/admin-styles-ui.php:437
+#: includes/features/admin-styles/admin-styles-ui.php:450
 msgid "e.g., Company Branding, Dark Mode"
 msgstr "de ex., Branding companie, Mod întunecat"
 
-#: includes/features/admin-styles/admin-styles-ui.php:480
-#: includes/features/admin-styles/admin-styles-ui.php:488
+#: includes/features/admin-styles/admin-styles-ui.php:498
+#: includes/features/admin-styles/admin-styles-ui.php:506
 msgid "Delete Custom Style"
 msgstr "Șterge stilul personalizat"
 
-#: includes/features/admin-styles/admin-styles-ui.php:486
+#: includes/features/admin-styles/admin-styles-ui.php:504
 #, php-format
 msgid "Are you sure you want to delete this %1s? %2s %3s"
 msgstr "Ești sigur că vrei să ștergi acest %1s? %2s %3s"
 
-#: includes/features/admin-styles/admin-styles-ui.php:487
+#: includes/features/admin-styles/admin-styles-ui.php:505
 msgid "Custom Style"
 msgstr "Stil personalizat"
 
-#: includes/features/admin-styles/admin-styles-ui.php:512
+#: includes/features/admin-styles/admin-styles-ui.php:530
 msgid "Save Custom Style"
 msgstr "Salvează stilul personalizat"
 
-#: includes/features/admin-styles/admin-styles-ui.php:526
+#: includes/features/admin-styles/admin-styles-ui.php:544
 msgid "Custom Admin Logo"
 msgstr "Logo admin personalizat"
 
-#: includes/features/admin-styles/admin-styles-ui.php:529
+#: includes/features/admin-styles/admin-styles-ui.php:547
 msgid ""
 "Upload a custom logo to replace the WordPress icon in the admin bar. "
 "Recommended: 20px by 20px in SVG or PNG format."
@@ -2389,22 +2448,22 @@ msgstr ""
 "Încarcă un logo personalizat pentru a înlocui iconița WordPress din bara de "
 "admin. Recomandat: 20px pe 20px în format SVG sau PNG."
 
-#: includes/features/admin-styles/admin-styles-ui.php:540
+#: includes/features/admin-styles/admin-styles-ui.php:558
 #: includes/features/admin-styles/admin-styles.php:1206
 msgid "Admin logo preview"
 msgstr "Previzualizare logo admin"
 
-#: includes/features/admin-styles/admin-styles-ui.php:546
-#: includes/features/admin-styles/admin-styles-ui.php:582
+#: includes/features/admin-styles/admin-styles-ui.php:564
+#: includes/features/admin-styles/admin-styles-ui.php:600
 #: includes/features/admin-styles/admin-styles.php:1200
 msgid "Select Image"
 msgstr "Selectează imaginea"
 
-#: includes/features/admin-styles/admin-styles-ui.php:561
+#: includes/features/admin-styles/admin-styles-ui.php:579
 msgid "Custom Favicon"
 msgstr "Favicon personalizat"
 
-#: includes/features/admin-styles/admin-styles-ui.php:564
+#: includes/features/admin-styles/admin-styles-ui.php:582
 msgid ""
 "Upload a custom favicon for the admin area. Recommended: 16px by 16px or "
 "32px by 32px in SVG or PNG format."
@@ -2412,42 +2471,42 @@ msgstr ""
 "Încarcă un favicon personalizat pentru zona de admin. Recomandat: 16px pe "
 "16px sau 32px pe 32px în format SVG sau PNG."
 
-#: includes/features/admin-styles/admin-styles-ui.php:575
+#: includes/features/admin-styles/admin-styles-ui.php:593
 #: includes/features/admin-styles/admin-styles.php:1207
 msgid "Admin favicon preview"
 msgstr "Previzualizare favicon admin"
 
-#: includes/features/admin-styles/admin-styles-ui.php:596
+#: includes/features/admin-styles/admin-styles-ui.php:614
 msgid "Admin Font Family"
 msgstr "Familia de fonturi admin"
 
-#: includes/features/admin-styles/admin-styles-ui.php:599
+#: includes/features/admin-styles/admin-styles-ui.php:617
 msgid "Set a font stack for the admin area, for example \"Segoe UI\", sans-serif."
 msgstr ""
 "Setează un pachet de fonturi pentru zona de administrare, de exemplu "
 "\"Segoe UI\", sans-serif."
 
-#: includes/features/admin-styles/admin-styles-ui.php:606
+#: includes/features/admin-styles/admin-styles-ui.php:624
 msgid "Preset Fonts"
 msgstr "Fonturi presetate"
 
-#: includes/features/admin-styles/admin-styles-ui.php:607
+#: includes/features/admin-styles/admin-styles-ui.php:625
 msgid "Custom Value"
 msgstr "Valoare personalizată"
 
-#: includes/features/admin-styles/admin-styles-ui.php:611
+#: includes/features/admin-styles/admin-styles-ui.php:629
 msgid "Admin font family preset"
 msgstr "Presetare font pentru admin"
 
-#: includes/features/admin-styles/admin-styles-ui.php:622
+#: includes/features/admin-styles/admin-styles-ui.php:640
 msgid "Custom admin font family"
 msgstr "Font personalizat pentru admin"
 
-#: includes/features/admin-styles/admin-styles-ui.php:634
+#: includes/features/admin-styles/admin-styles-ui.php:652
 msgid "Admin Font Size"
 msgstr "Dimensiunea fontului admin"
 
-#: includes/features/admin-styles/admin-styles-ui.php:637
+#: includes/features/admin-styles/admin-styles-ui.php:655
 msgid ""
 "Set a base font size for the admin area. Leave empty to use the default "
 "WordPress size."
@@ -2455,101 +2514,101 @@ msgstr ""
 "Setează o dimensiune de font de bază pentru zona de admin. Lasă gol pentru "
 "a folosi dimensiunea implicită WordPress."
 
-#: includes/features/admin-styles/admin-styles-ui.php:657
-#: includes/features/admin-styles/admin-styles-ui.php:744
+#: includes/features/admin-styles/admin-styles-ui.php:675
+#: includes/features/admin-styles/admin-styles-ui.php:762
 msgid "Named Sizes"
 msgstr "Dimensiuni numite"
 
-#: includes/features/admin-styles/admin-styles-ui.php:663
-#: includes/features/admin-styles/admin-styles-ui.php:750
+#: includes/features/admin-styles/admin-styles-ui.php:681
+#: includes/features/admin-styles/admin-styles-ui.php:768
 msgid "Pixel Sizes"
 msgstr "Dimensiuni în pixeli"
 
-#: includes/features/admin-styles/admin-styles-ui.php:676
+#: includes/features/admin-styles/admin-styles-ui.php:694
 msgid "Typography Overrides"
 msgstr "Suprascrieri tipografice"
 
-#: includes/features/admin-styles/admin-styles-ui.php:678
+#: includes/features/admin-styles/admin-styles-ui.php:696
 msgid "Optional target-specific typography rules for common admin elements."
 msgstr ""
 "Reguli opționale de tipografie specifice pentru elemente comune de "
 "administrare."
 
-#: includes/features/admin-styles/admin-styles-ui.php:684
+#: includes/features/admin-styles/admin-styles-ui.php:702
 msgid "Body Text"
 msgstr "Text principal"
 
-#: includes/features/admin-styles/admin-styles-ui.php:685
+#: includes/features/admin-styles/admin-styles-ui.php:703
 #: includes/features/admin-styles/admin-styles.php:2119
 msgid "Links"
 msgstr "Linkuri"
 
-#: includes/features/admin-styles/admin-styles-ui.php:686
+#: includes/features/admin-styles/admin-styles-ui.php:704
 msgid "Headings"
 msgstr "Antete"
 
-#: includes/features/admin-styles/admin-styles-ui.php:687
+#: includes/features/admin-styles/admin-styles-ui.php:705
 #: includes/features/admin-styles/admin-styles.php:2243
 #: includes/functions-admin.php:270
 #: includes/settings-ui.php:53
 msgid "Admin Menu"
 msgstr "Meniu Admin"
 
-#: includes/features/admin-styles/admin-styles-ui.php:688
+#: includes/features/admin-styles/admin-styles-ui.php:706
 #: includes/features/admin-styles/admin-styles.php:2285
 msgid "Admin Bar"
 msgstr "Bară Admin"
 
-#: includes/features/admin-styles/admin-styles-ui.php:689
+#: includes/features/admin-styles/admin-styles-ui.php:707
 msgid "Form Fields"
 msgstr "Câmpuri Formular"
 
-#: includes/features/admin-styles/admin-styles-ui.php:690
+#: includes/features/admin-styles/admin-styles-ui.php:708
 #: includes/features/admin-styles/admin-styles.php:2213
 msgid "Buttons"
 msgstr "Buton"
 
-#: includes/features/admin-styles/admin-styles-ui.php:696
+#: includes/features/admin-styles/admin-styles-ui.php:714
 msgid "Target"
 msgstr "Obiectiv"
 
-#: includes/features/admin-styles/admin-styles-ui.php:697
+#: includes/features/admin-styles/admin-styles-ui.php:715
 msgid "Font Family"
 msgstr "Familie Font"
 
-#: includes/features/admin-styles/admin-styles-ui.php:698
+#: includes/features/admin-styles/admin-styles-ui.php:716
 msgid "Font Size"
 msgstr "Dimensiunea fontului"
 
-#: includes/features/admin-styles/admin-styles-ui.php:717
+#: includes/features/admin-styles/admin-styles-ui.php:735
 msgid "Preset"
 msgstr "Presetare"
 
-#: includes/features/admin-styles/admin-styles-ui.php:718
+#: includes/features/admin-styles/admin-styles-ui.php:736
 #: includes/roles/class/class-pp-roles-list-table.php:425
 msgid "Custom"
 msgstr "Personalizat"
 
-#: includes/features/admin-styles/admin-styles-ui.php:722
+#: includes/features/admin-styles/admin-styles-ui.php:740
 #, php-format
 msgid "Font family for %s"
 msgstr "Familie de font pentru %s"
 
-#: includes/features/admin-styles/admin-styles-ui.php:732
+#: includes/features/admin-styles/admin-styles-ui.php:750
 #, php-format
 msgid "Custom font family for %s"
 msgstr "Familie de font personalizată pentru %s"
 
-#: includes/features/admin-styles/admin-styles-ui.php:740
+#: includes/features/admin-styles/admin-styles-ui.php:758
 #, php-format
 msgid "Font size for %s"
 msgstr "Dimensiune font pentru %s"
 
-#: includes/features/admin-styles/admin-styles-ui.php:767
+#: includes/features/admin-styles/admin-styles-ui.php:785
 msgid "Admin Footer Text"
 msgstr "Text Subsol Admin"
 
-#: includes/features/admin-styles/admin-styles-ui.php:770
+#: includes/features/admin-styles/admin-styles-ui.php:788
 msgid ""
 "Replace the default \"Thanks for creating with WordPress\" message in the "
 "admin footer."
@@ -2557,27 +2616,27 @@ msgstr ""
 "Înlocuiește mesajul implicit \"Mulțumim că ai creat cu WordPress\" din "
 "subsolul admin."
 
-#: includes/features/admin-styles/admin-styles-ui.php:784
+#: includes/features/admin-styles/admin-styles-ui.php:802
 msgid "Replace \"Howdy\""
 msgstr "Înlocuiește \"Salut\""
 
-#: includes/features/admin-styles/admin-styles-ui.php:787
+#: includes/features/admin-styles/admin-styles-ui.php:805
 msgid "Replace \"Howdy\" in the admin bar."
 msgstr "Înlocuiește \"Salut\" în bara admin."
 
-#: includes/features/admin-styles/admin-styles-ui.php:800
+#: includes/features/admin-styles/admin-styles-ui.php:818
 msgid "Control Settings"
 msgstr "Setări Control"
 
-#: includes/features/admin-styles/admin-styles-ui.php:802
+#: includes/features/admin-styles/admin-styles-ui.php:820
 msgid "Control how admin styles are applied to users."
 msgstr "Controlează cum sunt aplicate stilurile admin utilizatorilor."
 
-#: includes/features/admin-styles/admin-styles-ui.php:811
+#: includes/features/admin-styles/admin-styles-ui.php:829
 msgid "Hide Admin Color Scheme settings in user profile"
 msgstr "Ascunde setările schemei de culori Admin în profilul utilizatorului"
 
-#: includes/features/admin-styles/admin-styles-ui.php:813
+#: includes/features/admin-styles/admin-styles-ui.php:831
 msgid ""
 "When enabled, users cannot see or change color scheme settings in their "
 "profile. Role-based settings will be applied."
@@ -2585,11 +2644,11 @@ msgstr ""
 "Când este activat, utilizatorii nu pot vedea sau schimba setările schemei "
 "de culori în profilul lor. Setările bazate pe rol vor fi aplicate."
 
-#: includes/features/admin-styles/admin-styles-ui.php:821
+#: includes/features/admin-styles/admin-styles-ui.php:839
 msgid "Force role settings (override user selection)"
 msgstr "Forțează setările rolului (suprascrie selecția utilizatorului)"
 
-#: includes/features/admin-styles/admin-styles-ui.php:823
+#: includes/features/admin-styles/admin-styles-ui.php:841
 msgid ""
 "When enabled, role settings will always apply, overriding any user "
 "selection even if the color scheme UI is visible to them."
@@ -2598,7 +2657,7 @@ msgstr ""
 "selecție a utilizatorului chiar dacă interfața schemei de culori este "
 "vizibilă pentru ei."
 
-#: includes/features/admin-styles/admin-styles-ui.php:861
+#: includes/features/admin-styles/admin-styles-ui.php:879
 msgid ""
 "Admin Styles allows you to customize the WordPress admin area with your own "
 "branding."
@@ -2606,23 +2665,23 @@ msgstr ""
 "Admin Styles îți permite să personalizezi zona de admin WordPress cu "
 "propria ta marcă."
 
-#: includes/features/admin-styles/admin-styles-ui.php:865
+#: includes/features/admin-styles/admin-styles-ui.php:883
 msgid "Custom admin color schemes"
 msgstr "Scheme de culori personalizate pentru admin"
 
-#: includes/features/admin-styles/admin-styles-ui.php:866
+#: includes/features/admin-styles/admin-styles-ui.php:884
 msgid "Replace the WordPress logo and favicon"
 msgstr "Înlocuiți logo-ul WordPress și favicon-ul"
 
-#: includes/features/admin-styles/admin-styles-ui.php:867
+#: includes/features/admin-styles/admin-styles-ui.php:885
 msgid "Custom footer text"
 msgstr "Text personalizat pentru subsol"
 
-#: includes/features/admin-styles/admin-styles-ui.php:868
+#: includes/features/admin-styles/admin-styles-ui.php:886
 msgid "Replace \"Howdy\" text"
 msgstr "Înlocuiți textul \"Howdy\""
 
-#: includes/features/admin-styles/admin-styles-ui.php:871
+#: includes/features/admin-styles/admin-styles-ui.php:889
 msgid "How to use Admin Styles"
 msgstr "Cum să utilizați Admin Styles"
 
@@ -3112,8 +3171,8 @@ msgstr "Restricții Editor Classic %s"
 msgid "Select all %s editor restrictions"
 msgstr "Selectează toate restricțiile editorului %s"
 
-#: includes/features/editor-features-classic.php:162
-#: includes/features/editor-features-gutenberg.php:158
+#: includes/features/editor-features-classic.php:165
+#: includes/features/editor-features-gutenberg.php:161
 #, php-format
 msgid ""
 "No metaboxes found for %1s. %2s Click here %3s to visit the %4s screen and "
@@ -3133,14 +3192,14 @@ msgid "Editor Feature Restrictions"
 msgstr "Restricții caracteristici editor"
 
 #: includes/features/editor-features.php:116
-#: includes/features/editor-features.php:222
+#: includes/features/editor-features.php:231
 msgid "Save for all Post Types"
 msgstr "Salvează pentru toate tipurile de postări"
 
 #: includes/features/editor-features.php:120
 #: includes/features/editor-features.php:122
-#: includes/features/editor-features.php:226
-#: includes/features/editor-features.php:228
+#: includes/features/editor-features.php:235
+#: includes/features/editor-features.php:237
 #, php-format
 msgid "Save %s Restrictions"
 msgstr "Salvează restricțiile %s"
@@ -3157,14 +3216,14 @@ msgstr "Classic"
 msgid "show Classic Editor controls"
 msgstr "arată controalele Editor Classic"
 
-#: includes/features/editor-features.php:241
+#: includes/features/editor-features.php:250
 #: includes/functions-admin.php:433
 msgid "Editor Features allows you to remove elements from the post editing screen."
 msgstr ""
 "Caracteristicile editorului vă permit să eliminați elemente de pe ecranul "
 "de editare a postării."
 
-#: includes/features/editor-features.php:249
+#: includes/features/editor-features.php:258
 msgid "How to use Editor Features"
 msgstr "Cum să folosești caracteristicile editorului"
 
@@ -3175,7 +3234,7 @@ msgid "You do not have permission to manage frontend features."
 msgstr "Nu aveți permisiunea de a gestiona caracteristicile frontend."
 
 #: includes/features/frontend-features/frontend-features-action.php:58
-#: includes/features/frontend-features/frontend-features-ui.php:151
+#: includes/features/frontend-features/frontend-features-ui.php:153
 msgid "All fields are required."
 msgstr "Toate câmpurile sunt obligatorii."
 
@@ -3266,23 +3325,23 @@ msgstr "Acest lucru va fi vizibil doar aici în zona de admin WordPress."
 msgid "Features:"
 msgstr "Funcționalități:"
 
-#: includes/features/frontend-features/frontend-features-ui.php:73
+#: includes/features/frontend-features/frontend-features-ui.php:74
 msgid "Hide IDs or Classes"
 msgstr "Ascunde ID-uri sau Clase"
 
-#: includes/features/frontend-features/frontend-features-ui.php:74
+#: includes/features/frontend-features/frontend-features-ui.php:75
 msgid "Add Custom CSS"
 msgstr "Adaugă CSS personalizat"
 
-#: includes/features/frontend-features/frontend-features-ui.php:75
+#: includes/features/frontend-features/frontend-features-ui.php:76
 msgid "Add Body Class"
 msgstr "Adaugă clasă de corp"
 
-#: includes/features/frontend-features/frontend-features-ui.php:79
+#: includes/features/frontend-features/frontend-features-ui.php:80
 msgid "IDs or classes to hide"
 msgstr "ID-uri sau clase de ascuns"
 
-#: includes/features/frontend-features/frontend-features-ui.php:81
+#: includes/features/frontend-features/frontend-features-ui.php:82
 msgid ""
 "Enter IDs or classes to hide. Separate multiple values with a comma "
 "(.custom-item-one, .custom-item-two, #new-item-id)."
@@ -3290,12 +3349,12 @@ msgstr ""
 "Introdu ID-uri sau clase de ascuns. Separează valorile multiple cu o "
 "virgulă (.custom-item-one, .custom-item-two, #new-item-id)."
 
-#: includes/features/frontend-features/frontend-features-ui.php:87
-#: includes/features/frontend-features/frontend-features-ui.php:231
+#: includes/features/frontend-features/frontend-features-ui.php:88
+#: includes/features/frontend-features/frontend-features-ui.php:233
 msgid "Custom CSS"
 msgstr "CSS Personalizat"
 
-#: includes/features/frontend-features/frontend-features-ui.php:92
+#: includes/features/frontend-features/frontend-features-ui.php:93
 msgid ""
 "Enter custom CSS to be added to frontend pages. Examples: .custom-style-1 { "
 "color: red; } #custom-header { background: red; } "
@@ -3303,27 +3362,27 @@ msgstr ""
 "Introdu CSS personalizat care va fi adăugat pe paginile din față. Exemple: "
 ".custom-style-1 { color: red; } #custom-header { background: red; } "
 
-#: includes/features/frontend-features/frontend-features-ui.php:96
+#: includes/features/frontend-features/frontend-features-ui.php:97
 msgid "Body classes"
 msgstr "Clase de corp"
 
-#: includes/features/frontend-features/frontend-features-ui.php:98
+#: includes/features/frontend-features/frontend-features-ui.php:99
 msgid "Enter classes to add the body HTML. Do not include the . before the HTML."
 msgstr ""
 "Introduceți clase pentru a adăuga HTML-ul corpului. Nu includeți . înainte "
 "de HTML."
 
-#: includes/features/frontend-features/frontend-features-ui.php:99
+#: includes/features/frontend-features/frontend-features-ui.php:100
 msgid "Separate multiple values with a space (custom-style-one custom-style-two)."
 msgstr "Separați valorile multiple cu un spațiu (custom-style-one custom-style-two)."
 
-#: includes/features/frontend-features/frontend-features-ui.php:100
+#: includes/features/frontend-features/frontend-features-ui.php:101
 msgid "You can add the CSS for your classes by clicking \"Add Custom CSS\"."
 msgstr ""
 "Puteți adăuga CSS pentru clasele dvs. făcând clic pe \"Adăugați CSS "
 "Personalizat\"."
 
-#: includes/features/frontend-features/frontend-features-ui.php:101
+#: includes/features/frontend-features/frontend-features-ui.php:102
 msgid ""
 "Enter classes that should be added to the body HTML. Separate multiple "
 "values with a space (custom-item-one custom-item-two)."
@@ -3331,50 +3390,56 @@ msgstr ""
 "Introdu clase care ar trebui să fie adăugate în HTML-ul corpului. Separează "
 "valorile multiple cu un spațiu (custom-item-one custom-item-two)."
 
-#: includes/features/frontend-features/frontend-features-ui.php:109
+#: includes/features/frontend-features/frontend-features-ui.php:110
 msgid "Load on page types:"
 msgstr "Încărcați pe tipuri de pagini:"
 
-#: includes/features/frontend-features/frontend-features-ui.php:116
+#: includes/features/frontend-features/frontend-features-ui.php:118
 msgid "Whole Site"
 msgstr "Întreaga site"
 
-#: includes/features/frontend-features/frontend-features-ui.php:117
+#: includes/features/frontend-features/frontend-features-ui.php:119
 msgid "Selected Pages"
 msgstr "Pagini Selectate"
 
-#: includes/features/frontend-features/frontend-features-ui.php:125
+#: includes/features/frontend-features/frontend-features-ui.php:127
 msgid "This feature will be added to all pages."
 msgstr "Această caracteristică va fi adăugată tuturor paginilor."
 
-#: includes/features/frontend-features/frontend-features-ui.php:133
+#: includes/features/frontend-features/frontend-features-ui.php:135
 msgid "Add post metabox:"
 msgstr "Adăugați metabox post:"
 
-#: includes/features/frontend-features/frontend-features-ui.php:148
+#: includes/features/frontend-features/frontend-features-ui.php:150
 msgid "Cancel Edit"
 msgstr "Anulați Editarea"
 
-#: includes/features/frontend-features/frontend-features-ui.php:152
-#: includes/features/frontend-features/frontend-features-ui.php:155
+#: includes/features/frontend-features/frontend-features-ui.php:154
+#: includes/features/frontend-features/frontend-features-ui.php:157
 #: includes/features/restrict-editor-features.php:47
 #: includes/roles/roles.php:10
 msgid "Add New"
 msgstr "Adăugați Nou"
 
-#: includes/features/frontend-features/frontend-features-ui.php:153
+#: includes/features/frontend-features/frontend-features-ui.php:155
 msgid "Save Edit"
 msgstr "Salvați Editarea"
 
-#: includes/features/frontend-features/frontend-features-ui.php:221
+#: includes/features/frontend-features/frontend-features-ui.php:160
+#. translators: %s: frontend feature title
+#, php-format
+msgid "%s deleted."
+msgstr "%s a fost șters."
+
+#: includes/features/frontend-features/frontend-features-ui.php:223
 msgid "Hidden IDs or Classes"
 msgstr "ID-uri sau Clase Ascunse"
 
-#: includes/features/frontend-features/frontend-features-ui.php:226
+#: includes/features/frontend-features/frontend-features-ui.php:228
 msgid "Body Class"
 msgstr "Clasă Corp"
 
-#: includes/features/frontend-features/frontend-features-ui.php:248
+#: includes/features/frontend-features/frontend-features-ui.php:250
 msgid "Post Type Metabox"
 msgstr "Metabox Tip Post"
 
@@ -3404,7 +3469,12 @@ msgstr "Cum să folosești caracteristicile frontend"
 msgid "Navigation Menu Restrictions"
 msgstr "Restricții pentru meniurile de navigare"
 
-#: includes/features/nav-menus.php:276
+#: includes/features/nav-menus.php:257
+#, php-format
+msgid "Toggle %s submenu"
+msgstr "Comută submeniul %s"
+
+#: includes/features/nav-menus.php:288
 msgid ""
 "There are no frontend menu links. To control access to navigation menus, "
 "please add menu links."
@@ -3412,14 +3482,14 @@ msgstr ""
 "Nu există linkuri de meniu în partea din față. Pentru a controla accesul la "
 "meniurile de navigare, te rugăm să adaugi linkuri de meniu."
 
-#: includes/features/nav-menus.php:302
+#: includes/features/nav-menus.php:314
 #: includes/functions-admin.php:469
 msgid "Navigation Menus allows you to block access to frontend menu links."
 msgstr ""
 "Meniurile de navigare îți permit să blochezi accesul la linkurile de meniu "
 "frontend."
 
-#: includes/features/nav-menus.php:310
+#: includes/features/nav-menus.php:322
 msgid "How to use Navigation Menus"
 msgstr "Cum să folosești meniurile de navigare"
 
@@ -3439,38 +3509,52 @@ msgstr ""
 "Nu există utilizatori în acest rol. Te rugăm să selectezi un rol care are "
 "utilizatori și care poate accesa ecranul \"Profil\"."
 
-#: includes/features/profile-features.php:244
+#: includes/features/profile-features.php:188
+#: includes/features/profile-features.php:222
+#. translators: %s: profile item name
+#, php-format
+msgid "Move %s up"
+msgstr "Mută %s în sus"
+
+#: includes/features/profile-features.php:192
+#: includes/features/profile-features.php:226
+#. translators: %s: profile item name
+#, php-format
+msgid "Move %s down"
+msgstr "Mută %s în jos"
+
+#: includes/features/profile-features.php:267
 msgid "Allow PublishPress to find profile items for this role."
 msgstr "Permite PublishPress să găsească elemente de profil pentru acest rol."
 
-#: includes/features/profile-features.php:245
+#: includes/features/profile-features.php:268
 msgid "Find profile items for this role"
 msgstr "Găsește elemente de profil pentru acest rol"
 
-#: includes/features/profile-features.php:246
+#: includes/features/profile-features.php:269
 #, php-format
 msgid "The %s role is not enabled for editing. The Find button is disabled."
 msgstr "Rolul %s nu este activat pentru editare. Butonul Găsește este dezactivat."
 
-#: includes/features/profile-features.php:247
+#: includes/features/profile-features.php:270
 #, php-format
 msgid "This feature will test the \"Profile\" screen as a user in the %s role."
 msgstr ""
 "Această caracteristică va testa ecranul \"Profil\" ca un utilizator în "
 "rolul %s."
 
-#: includes/features/profile-features.php:249
+#: includes/features/profile-features.php:272
 msgid "Refresh Profile Features"
 msgstr "Reîmprospătează caracteristicile profilului"
 
-#: includes/features/profile-features.php:254
+#: includes/features/profile-features.php:277
 #: includes/functions-admin.php:454
 msgid "Profile Features allows you to remove elements from the Profile screen."
 msgstr ""
 "Caracteristicile profilului îți permit să elimini elemente de pe ecranul "
 "Profil."
 
-#: includes/features/profile-features.php:262
+#: includes/features/profile-features.php:285
 msgid "How to use Profile Features"
 msgstr "Cum să folosești caracteristicile profilului"
 
@@ -3881,6 +3965,78 @@ msgstr ""
 #: includes/handler.php:381
 msgid "Choose an existing role and a synchronization operation."
 msgstr "Alegeți un rol existent și o operațiune de sincronizare."
+
+#: includes/hub-usage.php:78
+#. translators: %d: Number of roles.
+#, php-format
+msgid "%d registered role"
+msgid_plural "%d registered roles"
+msgstr[0] "%d rol înregistrat"
+msgstr[1] "%d roluri înregistrate"
+msgstr[2] "%d de roluri înregistrate"
+
+#: includes/hub-usage.php:84
+#. translators: %d: Number of editor restrictions.
+#, php-format
+msgid "%d editor restriction configuration"
+msgid_plural "%d editor restriction configurations"
+msgstr[0] "%d configurație de restricționare a editorului"
+msgstr[1] "%d configurații de restricționare a editorului"
+msgstr[2] "%d de configurații de restricționare a editorului"
+
+#: includes/hub-usage.php:90
+#. translators: %d: Number of admin features.
+#, php-format
+msgid "%d role with admin feature restrictions"
+msgid_plural "%d roles with admin feature restrictions"
+msgstr[0] "%d rol cu restricții privind funcționalitățile admin"
+msgstr[1] "%d roluri cu restricții privind funcționalitățile admin"
+msgstr[2] "%d de roluri cu restricții privind funcționalitățile admin"
+
+#: includes/hub-usage.php:96
+#. translators: %d: Number of frontend features.
+#, php-format
+msgid "%d role with frontend feature restrictions"
+msgid_plural "%d roles with frontend feature restrictions"
+msgstr[0] "%d rol cu restricții privind funcționalitățile frontend"
+msgstr[1] "%d roluri cu restricții privind funcționalitățile frontend"
+msgstr[2] "%d de roluri cu restricții privind funcționalitățile frontend"
+
+#: includes/hub-usage.php:102
+#. translators: %d: Number of profile features.
+#, php-format
+msgid "%d role with profile feature restrictions"
+msgid_plural "%d roles with profile feature restrictions"
+msgstr[0] "%d rol cu restricții privind funcționalitățile profilului"
+msgstr[1] "%d roluri cu restricții privind funcționalitățile profilului"
+msgstr[2] "%d de roluri cu restricții privind funcționalitățile profilului"
+
+#: includes/hub-usage.php:108
+#. translators: %d: Number of admin menus.
+#, php-format
+msgid "%d role with admin menu restrictions"
+msgid_plural "%d roles with admin menu restrictions"
+msgstr[0] "%d rol cu restricții privind meniurile admin"
+msgstr[1] "%d roluri cu restricții privind meniurile admin"
+msgstr[2] "%d de roluri cu restricții privind meniurile admin"
+
+#: includes/hub-usage.php:114
+#. translators: %d: Number of nav menus.
+#, php-format
+msgid "%d role with navigation menu restrictions"
+msgid_plural "%d roles with navigation menu restrictions"
+msgstr[0] "%d rol cu restricții privind meniurile de navigare"
+msgstr[1] "%d roluri cu restricții privind meniurile de navigare"
+msgstr[2] "%d de roluri cu restricții privind meniurile de navigare"
+
+#: includes/hub-usage.php:120
+#. translators: %d: Number of redirects.
+#, php-format
+msgid "%d role with redirect settings"
+msgid_plural "%d roles with redirect settings"
+msgstr[0] "%d rol cu setări de redirecționare"
+msgstr[1] "%d roluri cu setări de redirecționare"
+msgstr[2] "%d de roluri cu setări de redirecționare"
 
 #: includes/manager.php:251
 msgid "This capability is explicitly negated. Click to add/remove normally."
@@ -4551,27 +4707,27 @@ msgstr "Alege un rol editabil pentru capturarea profilului."
 msgid "A post type or taxonomy does not exist."
 msgstr "Un post type sau o taxonomy nu există."
 
-#: includes/mcp/advanced-operations.php:130
+#: includes/mcp/advanced-operations.php:123
 msgid "Post not found."
 msgstr "Articolul nu a fost găsit."
 
-#: includes/mcp/advanced-operations.php:136
+#: includes/mcp/advanced-operations.php:129
 msgid "A frontend element does not exist."
 msgstr "Un element de interfață frontală nu există."
 
-#: includes/mcp/advanced-operations.php:153
+#: includes/mcp/advanced-operations.php:146
 msgid "Invalid menu slug."
 msgstr "Slug de meniu nevalid."
 
-#: includes/mcp/advanced-operations.php:157
+#: includes/mcp/advanced-operations.php:150
 msgid "Custom menu not found."
 msgstr "Meniul personalizat nu a fost găsit."
 
-#: includes/mcp/advanced-operations.php:162
+#: includes/mcp/advanced-operations.php:155
 msgid "Title, capability and submenu parent are required."
 msgstr "Titlul, capabilitatea și părintele submeniului sunt obligatorii."
 
-#: includes/mcp/advanced-operations.php:165
+#: includes/mcp/advanced-operations.php:158
 msgid "Unsupported menu URL."
 msgstr "Adresă URL de meniu neacceptată."
 
@@ -4643,22 +4799,10 @@ msgstr ""
 "capabilităților."
 
 #: includes/mcp/advanced-registry.php:87
-msgid "Reset roles"
-msgstr "Resetează rolurile"
-
-#: includes/mcp/advanced-registry.php:88
-msgid ""
-"Role reset requires the native Backup screen. MCP refuses recovery hooks "
-"that could introduce administrator-level grants."
-msgstr ""
-"Resetarea rolurilor necesită ecranul nativ Backup. MCP refuză hook-urile de "
-"recuperare care ar putea acorda privilegii la nivel de administrator."
-
-#: includes/mcp/advanced-registry.php:98
 msgid "Test user access"
 msgstr "Testează accesul utilizatorului"
 
-#: includes/mcp/advanced-registry.php:99
+#: includes/mcp/advanced-registry.php:88
 msgid ""
 "Test an eligible user’s permission through the User Testing access rules "
 "without switching cookies or the MCP identity."
@@ -4666,11 +4810,11 @@ msgstr ""
 "Testează permisiunea unui utilizator eligibil prin regulile de acces User "
 "Testing, fără a schimba cookie-urile sau identitatea MCP."
 
-#: includes/mcp/advanced-registry.php:113
+#: includes/mcp/advanced-registry.php:102
 msgid "Sync role network"
 msgstr "Sincronizează rețeaua de roluri"
 
-#: includes/mcp/advanced-registry.php:114
+#: includes/mcp/advanced-registry.php:103
 msgid ""
 "Queue the existing role/capability and option synchronization across "
 "network sites. Requires a main-site network administrator. MCP refuses "
@@ -4681,11 +4825,11 @@ msgstr ""
 "al site-ului principal. MCP refuză sincronizarea rolurilor cu capabilități "
 "la nivel de administrator."
 
-#: includes/mcp/advanced-registry.php:135
+#: includes/mcp/advanced-registry.php:124
 msgid "Get post frontend elements"
 msgstr "Obține elementele frontend ale articolului"
 
-#: includes/mcp/advanced-registry.php:136
+#: includes/mcp/advanced-registry.php:125
 msgid ""
 "Read a post’s frontend element overrides (Pro), respecting edit_post "
 "permission."
@@ -4693,11 +4837,11 @@ msgstr ""
 "Citește suprascrierile elementelor frontend ale unui articol (Pro), "
 "respectând permisiunea edit_post."
 
-#: includes/mcp/advanced-registry.php:144
+#: includes/mcp/advanced-registry.php:133
 msgid "Set post frontend elements"
 msgstr "Setează elementele frontend ale articolului"
 
-#: includes/mcp/advanced-registry.php:145
+#: includes/mcp/advanced-registry.php:134
 msgid ""
 "Replace a post’s enabled frontend element overrides (Pro). Empty list "
 "clears them."
@@ -4705,11 +4849,11 @@ msgstr ""
 "Înlocuiește suprascrierile activate ale elementelor frontend ale unui "
 "articol (Pro). O listă goală le șterge."
 
-#: includes/mcp/advanced-registry.php:154
+#: includes/mcp/advanced-registry.php:143
 msgid "Manage custom admin menu"
 msgstr "Gestionează meniul admin personalizat"
 
-#: includes/mcp/advanced-registry.php:155
+#: includes/mcp/advanced-registry.php:144
 msgid ""
 "Create/update/delete a custom admin menu or separator (Pro). Menu data "
 "contains no executable callbacks. Refreshes menu snapshots."
@@ -5584,7 +5728,11 @@ msgstr ""
 msgid "Unique Post Type Capabilities"
 msgstr "Capacități unice pentru tipul de post"
 
-#: includes/pp-ui.php:120
+#: includes/pp-ui.php:111
+msgid "Toggle Unique Post Type Capabilities panel"
+msgstr "Comută panoul de capabilități unice ale tipului de postare"
+
+#: includes/pp-ui.php:121
 #. translators: %1$s and %2$s are link tags for 'Find out more.'
 #, php-format
 msgid ""
@@ -5594,11 +5742,11 @@ msgstr ""
 "Permite ca permisiunile tipului de post să fie controlate separat de alte "
 "zone din WordPress. %1$sAflați mai multe.%2$s"
 
-#: includes/pp-ui.php:191
+#: includes/pp-ui.php:192
 msgid "Use the \"Create\" capability for selected post types"
 msgstr "Folosește capacitatea \"Creează\" pentru tipurile de post selectate"
 
-#: includes/pp-ui.php:192
+#: includes/pp-ui.php:193
 msgid ""
 "This will cause a new capability to be required for creating posts, and "
 "enable a checkbox column here for role assignments. Normally, post creation "
@@ -5609,17 +5757,21 @@ msgstr ""
 "atribuirea rolurilor. În mod normal, crearea posturilor este controlată de "
 "capabilitatea \"Editare\"."
 
-#: includes/pp-ui.php:200
-#: includes/pp-ui.php:286
-#: includes/pp-ui.php:365
+#: includes/pp-ui.php:201
+#: includes/pp-ui.php:288
+#: includes/pp-ui.php:368
 msgid "Update"
 msgstr "Actualizează"
 
-#: includes/pp-ui.php:221
+#: includes/pp-ui.php:222
 msgid "Unique Taxonomy Capabilities"
 msgstr "Capacități unice pentru taxonomie"
 
-#: includes/pp-ui.php:230
+#: includes/pp-ui.php:225
+msgid "Toggle Unique Taxonomy Capabilities panel"
+msgstr "Comută panoul de capabilități unice pentru taxonomy"
+
+#: includes/pp-ui.php:232
 msgid ""
 "Allow taxonomy permissions to be controlled separately from other areas of "
 "WordPress."
@@ -5627,11 +5779,15 @@ msgstr ""
 "Permite ca permisiunile taxonomiei să fie controlate separat de alte zone "
 "din WordPress."
 
-#: includes/pp-ui.php:301
+#: includes/pp-ui.php:303
 msgid "Detailed Taxonomy Capabilities"
 msgstr "Capabilități Detaliate ale Taxonomiei"
 
-#: includes/pp-ui.php:311
+#: includes/pp-ui.php:306
+msgid "Toggle Detailed Taxonomy Capabilities panel"
+msgstr "Comută panoul de capabilități detaliate pentru taxonomy"
+
+#: includes/pp-ui.php:314
 msgid ""
 "Allow \"Edit\", \"Delete\" and \"Assign\" capabilities separately from the "
 "\"Manage\" capability."
@@ -5998,16 +6154,16 @@ msgstr "Copiază rol"
 msgid "Create New Role"
 msgstr "Creează rol nou"
 
-#: includes/roles/class/class-pp-roles-admin.php:682
+#: includes/roles/class/class-pp-roles-admin.php:686
 #, php-format
 msgid "These can be edited on the %1s Capabilities screen %2s"
 msgstr "Acestea pot fi editate pe ecranul %1s Capacități %2s"
 
-#: includes/roles/class/class-pp-roles-admin.php:710
+#: includes/roles/class/class-pp-roles-admin.php:716
 msgid "Load More"
 msgstr "Încarcă mai mult"
 
-#: includes/roles/class/class-pp-roles-admin.php:713
+#: includes/roles/class/class-pp-roles-admin.php:719
 msgid "Load Less"
 msgstr "Încarcă mai puțin"
 
@@ -6103,6 +6259,15 @@ msgstr "Dezactivat"
 #: includes/roles/class/class-pp-roles-list-table.php:423, fuzzy
 msgid "WordPress Core"
 msgstr "WordPress Core"
+
+#: includes/roles/class/class-pp-roles-list-table.php:441
+#: includes/roles/class/class-pp-roles-list-table.php:483
+msgid "Yes"
+msgstr "Da"
+
+#: includes/roles/class/class-pp-roles-list-table.php:485
+msgid "No"
+msgstr "Nu"
 
 #: includes/roles/class/class-pp-roles-list-table.php:718
 msgid "Search Roles"
@@ -6491,21 +6656,27 @@ msgstr "Un rol dezactivat nu poate fi atribuit."
 msgid "You cannot remove your own roles through this action."
 msgstr "Nu vă puteți elimina propriile roluri prin această acțiune."
 
-#: common/js/admin.dev.js:1118
+#: common/js/admin.dev.js:885
+#. translators: 1: item name, 2: new position, 3: total number of items
+#, js-format
+msgid "%1$s moved to position %2$d of %3$d"
+msgstr "%1$s a fost mutat(ă) pe poziția %2$d din %3$d"
+
+#: common/js/admin.dev.js:1228
 #: includes/features/admin-menus/assets/js/admin-menus.js:184
 msgid "Updating Settings..."
 msgstr "Actualizare setări..."
 
-#: common/js/admin.dev.js:1154
+#: common/js/admin.dev.js:1264
 msgid "Updating access..."
 msgstr "Actualizare acces..."
 
-#: common/js/admin.dev.js:1173
-#: common/js/admin.dev.js:1178
+#: common/js/admin.dev.js:1283
+#: common/js/admin.dev.js:1288
 msgid "Error updating access."
 msgstr "Eroare la actualizarea accesului."
 
-#: common/js/admin.dev.js:1276
+#: common/js/admin.dev.js:1386
 #: includes/features/admin-menus/assets/js/admin-menus.js:723
 msgid " Error: changes can't be saved."
 msgstr "Eroare: modificările nu pot fi salvate."
@@ -6521,3 +6692,23 @@ msgstr "Trebuie să bifezi cel puțin o opțiune pentru a reseta."
 #: includes/features/admin-menus/assets/js/admin-menus.js:220
 msgid "Resetting option..."
 msgstr "Resetarea opțiunii..."
+
+#: includes/admin-notices/admin-notices.php:88
+msgctxt "admin notice type"
+msgid "success"
+msgstr "succes"
+
+#: includes/admin-notices/admin-notices.php:89
+msgctxt "admin notice type"
+msgid "error"
+msgstr "eroare"
+
+#: includes/admin-notices/admin-notices.php:90
+msgctxt "admin notice type"
+msgid "warning"
+msgstr "avertisment"
+
+#: includes/admin-notices/admin-notices.php:91
+msgctxt "admin notice type"
+msgid "info"
+msgstr "informații"

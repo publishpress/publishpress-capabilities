@@ -2,8 +2,8 @@
 # This file is distributed under the GPLv3.
 msgid ""
 msgstr ""
-"Project-Id-Version: PublishPress Capabilities 2.50.1\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/project\n"
+"Project-Id-Version: PublishPress Capabilities 2.55.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/PublishPress-Capabilities\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Spanish "
 "<https://weblate.publishpress.com/projects/publishpress-capabilities/"
@@ -12,13 +12,14 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2026-11-27T08:35:46+00:00\n"
-"PO-Revision-Date: 2026-11-27 13:53+0000\n"
+"PO-Revision-Date: 2026-12-14 09:26+0000\n"
 "X-Generator: Weblate 2026.6.1\n"
 "X-Domain: capability-manager-enhanced\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: es-ES\n"
 
-#: capsman-enhanced.php:3, fuzzy
+#: capsman-enhanced.php:3
+#: includes/hub-usage.php:18, fuzzy
 #. Plugin Name of the plugin
 msgid "PublishPress Capabilities"
 msgstr "PublishPress Capabilities"
@@ -51,7 +52,7 @@ msgstr "PublishPress"
 msgid "https://publishpress.com/"
 msgstr "https://publishpress.com/"
 
-#: capsman-enhanced.php:115
+#: capsman-enhanced.php:87
 #, php-format
 msgid ""
 "%1s Error: %2s  PublishPress Capabilities cannot function because another "
@@ -60,7 +61,7 @@ msgstr ""
 "%1s Error: %2s PublishPress Capabilities no puede funcionar porque hay otra "
 "copia del plugin activa."
 
-#: capsman-enhanced.php:144
+#: capsman-enhanced.php:116
 msgid "This plugin can be deleted."
 msgstr "Este plugin puede ser borrado."
 
@@ -88,7 +89,7 @@ msgstr ""
 #: includes-core/frontend-features-promo.php:32
 #: includes/admin-load.php:1843
 #: includes/features/admin-menus/admin-menus.php:155
-#: includes/features/admin-styles/admin-styles-ui.php:354
+#: includes/features/admin-styles/admin-styles-ui.php:364
 msgid "Upgrade to Pro"
 msgstr "Actualiza a Pro"
 
@@ -110,7 +111,7 @@ msgid "Block by URL"
 msgstr "Bloquear por URL"
 
 #: includes-core/CoreAdmin.php:128
-#: includes/features/frontend-features/frontend-features-ui.php:240
+#: includes/features/frontend-features/frontend-features-ui.php:242
 msgid "Pages"
 msgstr "Páginas"
 
@@ -194,6 +195,7 @@ msgstr ""
 "PublishPress Capabilities Pro."
 
 #: includes-core/frontend-features-promo.php:39
+#: includes/features/editor-features.php:154
 msgid "Post types"
 msgstr "Tipos de contenido"
 
@@ -234,7 +236,7 @@ msgstr "No se han encontrado resultados"
 #: includes/functions-admin.php:427
 #: includes/functions-admin.php:519
 #: includes/manager.php:446
-#: includes/roles/class/class-pp-roles-admin.php:667
+#: includes/roles/class/class-pp-roles-admin.php:671
 #: includes/settings-ui.php:35
 msgid "Capabilities"
 msgstr "Capacidades"
@@ -261,18 +263,18 @@ msgstr ""
 "puesto en cola para todos los sitios de la red."
 
 #: includes/admin-load.php:698
-#: common/js/admin.dev.js:1276
+#: common/js/admin.dev.js:1386
 #: includes/features/admin-menus/assets/js/admin-menus.js:723
 msgid "Changes saved!"
 msgstr "¡Cambios guardados!"
 
 #: includes/admin-load.php:709
-#: includes/admin-notices/admin-notices.php:265
+#: includes/admin-notices/admin-notices.php:274
 #: includes/features/admin-menus/admin-menus-filters.php:528
 #: includes/features/admin-menus/admin-menus-filters.php:559
 #: includes/features/admin-menus/admin-menus-filters.php:609
-#: includes/features/admin-menus/admin-menus-filters.php:650
-#: includes/features/admin-menus/admin-menus-filters.php:704
+#: includes/features/admin-menus/admin-menus-filters.php:646
+#: includes/features/admin-menus/admin-menus-filters.php:700
 #: includes/features/frontend-features/frontend-features-action.php:41
 #: includes/features/frontend-features/frontend-features-action.php:110
 #: includes/features/restrict-profile-features.php:29
@@ -283,8 +285,8 @@ msgstr "¡Se ha producido un error!"
 #: includes/features/admin-menus/admin-menus-filters.php:533
 #: includes/features/admin-menus/admin-menus-filters.php:564
 #: includes/features/admin-menus/admin-menus-filters.php:614
-#: includes/features/admin-menus/admin-menus-filters.php:655
-#: includes/features/admin-menus/admin-menus-filters.php:709
+#: includes/features/admin-menus/admin-menus-filters.php:651
+#: includes/features/admin-menus/admin-menus-filters.php:705
 msgid "Security check failed"
 msgstr "La comprobación de seguridad ha fallado"
 
@@ -292,8 +294,8 @@ msgstr "La comprobación de seguridad ha fallado"
 #: includes/features/admin-menus/admin-menus-filters.php:535
 #: includes/features/admin-menus/admin-menus-filters.php:566
 #: includes/features/admin-menus/admin-menus-filters.php:616
-#: includes/features/admin-menus/admin-menus-filters.php:657
-#: includes/features/admin-menus/admin-menus-filters.php:711
+#: includes/features/admin-menus/admin-menus-filters.php:653
+#: includes/features/admin-menus/admin-menus-filters.php:707
 msgid "Permission denied"
 msgstr "Permiso denegado"
 
@@ -450,9 +452,10 @@ msgid "Current Role"
 msgstr "Perfil actual"
 
 #: includes/admin-notices/admin-notices-settings.php:33
-#: includes/admin-notices/admin-notices.php:212
-#: includes/admin-notices/admin-notices.php:250
-#: includes/admin-notices/admin-notices.php:253
+#: includes/admin-notices/admin-notices.php:220
+#: includes/admin-notices/admin-notices.php:240
+#: includes/admin-notices/admin-notices.php:258
+#: includes/admin-notices/admin-notices.php:261
 #: includes/functions-admin.php:242
 #: includes/functions-admin.php:478
 #: includes/functions-admin.php:547
@@ -481,23 +484,23 @@ msgstr "Rol a configurar"
 #: includes/features/profile-features.php:82
 #: includes/redirects/redirects.php:134
 msgid "Switch Role"
-msgstr "Cambiar de rol"
+msgstr "Cambiar de perfil"
 
 #: includes/admin-notices/admin-notices-settings.php:61
-#: includes/admin-notices/admin-notices-settings.php:153
+#: includes/admin-notices/admin-notices-settings.php:159
 #: includes/features/admin-styles/admin-styles-ui.php:181
-#: includes/features/admin-styles/admin-styles-ui.php:843
+#: includes/features/admin-styles/admin-styles-ui.php:861
 #: includes/redirects/redirects.php:117
 #: includes/redirects/redirects.php:325
 msgid "Save for all Roles"
 msgstr "Guardar para todos los perfiles"
 
 #: includes/admin-notices/admin-notices-settings.php:65
-#: includes/admin-notices/admin-notices-settings.php:157
+#: includes/admin-notices/admin-notices-settings.php:163
 #: includes/features/admin-menus/admin-menus.php:133
 #: includes/features/admin-menus/admin-menus.php:733
 #: includes/features/admin-styles/admin-styles-ui.php:185
-#: includes/features/admin-styles/admin-styles-ui.php:847
+#: includes/features/admin-styles/admin-styles-ui.php:865
 #: includes/features/admin-styles/admin-styles.php:1204
 #, php-format
 msgid "Save for %s"
@@ -513,10 +516,11 @@ msgid "Enable %1$s access to the Admin Notices area."
 msgstr "Activar el acceso de %1$s al área de avisos del administración."
 
 #: includes/admin-notices/admin-notices-settings.php:97
+#: includes/admin-notices/admin-notices-settings.php:100
 msgid "Notifications to remove from WordPress admin pages"
 msgstr "Avisos para eliminar de las páginas de administración de WordPress"
 
-#: includes/admin-notices/admin-notices-settings.php:114
+#: includes/admin-notices/admin-notices-settings.php:117
 #, php-format
 msgid ""
 "Select the notification types that should be hidden when a user in the %1$s "
@@ -525,16 +529,17 @@ msgstr ""
 "Selecciona los tipos de aviso que deben ocultarse cuando un usuario con el "
 "perfil %1$s está viendo las pantallas de administración de WordPress."
 
-#: includes/admin-notices/admin-notices-settings.php:114
-#: includes/admin-notices/admin-notices-settings.php:137
+#: includes/admin-notices/admin-notices-settings.php:117
+#: includes/admin-notices/admin-notices-settings.php:143
 msgid "Click here for more on notice types."
 msgstr "Haz clic aquí para saber más sobre los tipos de avisos."
 
-#: includes/admin-notices/admin-notices-settings.php:120
+#: includes/admin-notices/admin-notices-settings.php:123
+#: includes/admin-notices/admin-notices-settings.php:126
 msgid "Notifications to display in the Admin Notices area."
 msgstr "Avisos para que se muestren en el área de avisos del administrador."
 
-#: includes/admin-notices/admin-notices-settings.php:137
+#: includes/admin-notices/admin-notices-settings.php:143
 msgid ""
 "Select the notification types that should be displayed in the Admin Notices "
 "area after been removed from the WordPress admin screens."
@@ -543,7 +548,7 @@ msgstr ""
 "del administrador» después de haber sido eliminadas de las pantallas de "
 "administración de WordPress."
 
-#: includes/admin-notices/admin-notices-settings.php:171
+#: includes/admin-notices/admin-notices-settings.php:177
 msgid ""
 "Admin Notices allows you to clean up the WordPress admin area by organizing "
 "extra messages and advertisements into one place."
@@ -552,41 +557,41 @@ msgstr ""
 "administración de WordPress organizando los mensajes y anuncios extra en un "
 "solo lugar."
 
-#: includes/admin-notices/admin-notices-settings.php:173
-#: includes/features/admin-styles/admin-styles-ui.php:863
+#: includes/admin-notices/admin-notices-settings.php:179
+#: includes/features/admin-styles/admin-styles-ui.php:881
 msgid "Features include:"
 msgstr "Las características incluyen:"
 
-#: includes/admin-notices/admin-notices-settings.php:175
+#: includes/admin-notices/admin-notices-settings.php:181
 msgid "Move selected notice types out of admin pages"
 msgstr ""
 "Desplazar los tipos de avisos seleccionados fuera de las páginas de "
 "administración"
 
-#: includes/admin-notices/admin-notices-settings.php:176
+#: includes/admin-notices/admin-notices-settings.php:182
 msgid "Show selected notices in a dedicated Admin Notices panel"
 msgstr ""
 "Mostrar los avisos seleccionados en un panel específico de «Avisos de "
 "administración»"
 
-#: includes/admin-notices/admin-notices-settings.php:177
+#: includes/admin-notices/admin-notices-settings.php:183
 msgid "Configure notice visibility by user role"
 msgstr "Configura la visibilidad de los avisos según el perfil del usuario"
 
-#: includes/admin-notices/admin-notices-settings.php:179
-#: includes/admin.php:2073
-#: includes/features/admin-features.php:353
+#: includes/admin-notices/admin-notices-settings.php:185
+#: includes/admin.php:2091
+#: includes/features/admin-features.php:368
 #: includes/features/admin-menus/admin-menus.php:755
-#: includes/features/admin-styles/admin-styles-ui.php:870
-#: includes/features/editor-features.php:248
+#: includes/features/admin-styles/admin-styles-ui.php:888
+#: includes/features/editor-features.php:257
 #: includes/features/frontend-features/frontend-features.php:257
-#: includes/features/nav-menus.php:309
-#: includes/features/profile-features.php:261
+#: includes/features/nav-menus.php:321
+#: includes/features/profile-features.php:284
 #: includes/redirects/redirects.php:340
 msgid "View Documentation"
 msgstr "Ver la documentación"
 
-#: includes/admin-notices/admin-notices-settings.php:180
+#: includes/admin-notices/admin-notices-settings.php:186
 msgid "How to use Admin Notices"
 msgstr "Cómo utilizar los estilos de la administración"
 
@@ -618,39 +623,55 @@ msgstr ""
 "Este aviso se trasladará a la pestaña «Avisos silenciados» y no recibirás "
 "ningún aviso si vuelve a aparecer."
 
-#: includes/admin-notices/admin-notices.php:237
+#: includes/admin-notices/admin-notices.php:87
+msgid "Help"
+msgstr "Ayuda"
+
+#: includes/admin-notices/admin-notices.php:92
+msgid "Notice will be displayed on admin pages."
+msgstr "El aviso se mostrará en las páginas de admin."
+
+#: includes/admin-notices/admin-notices.php:93
+msgid "Notice moved to Silenced Notices."
+msgstr "Aviso movido a Avisos silenciados."
+
+#: includes/admin-notices/admin-notices.php:94
+msgid "Notice moved to Hidden Notices."
+msgstr "Aviso movido a Avisos ocultos."
+
+#: includes/admin-notices/admin-notices.php:245
 msgid "Hidden Notices"
 msgstr "Avisos ocultos"
 
-#: includes/admin-notices/admin-notices.php:241
+#: includes/admin-notices/admin-notices.php:249
 msgid "Silenced Notices"
 msgstr "Avisos silenciados"
 
-#: includes/admin-notices/admin-notices.php:251
+#: includes/admin-notices/admin-notices.php:259
 msgid "There are currently no admin notices."
 msgstr "Actualmente no hay avisos de administración."
 
-#: includes/admin-notices/admin-notices.php:251
+#: includes/admin-notices/admin-notices.php:259
 msgid "Edit the settings."
 msgstr "Editar los ajustes."
 
-#: includes/admin-notices/admin-notices.php:274
+#: includes/admin-notices/admin-notices.php:283
 #: includes/manager.php:914
 #: includes/manager.php:938
 msgid "You do not have permission to manage admin notices."
 msgstr "No tienes permisos para gestionar los avisos de administración."
 
-#: includes/admin-notices/admin-notices.php:276
+#: includes/admin-notices/admin-notices.php:285
 #: includes/features/frontend-features/frontend-features-action.php:56
 #: includes/features/frontend-features/frontend-features-action.php:119
 msgid "Invalid action. Reload this page and try again."
 msgstr "Acción no válida. Recarga esta página e inténtalo de nuevo."
 
-#: includes/admin-notices/admin-notices.php:278
+#: includes/admin-notices/admin-notices.php:287
 msgid "Invalid form."
 msgstr "Formulario no válido."
 
-#: includes/admin-notices/admin-notices.php:302
+#: includes/admin-notices/admin-notices.php:311
 msgid "Admin notice status updated successfully."
 msgstr "El estado de aviso de administración se ha actualizado correctamente."
 
@@ -829,23 +850,23 @@ msgid "Capability sections"
 msgstr "Secciones de capacidades"
 
 #: includes/admin.php:730
-#: includes/admin.php:1258
-#: includes/admin.php:2167
+#: includes/admin.php:1264
+#: includes/admin.php:2185
 msgid "Multisite"
 msgstr "Multisito"
 
 #: includes/admin.php:734
-#: includes/admin.php:1262
+#: includes/admin.php:1268
 msgid "Admin"
 msgstr "Administrador"
 
 #: includes/admin.php:820
-#: includes/admin.php:1707
+#: includes/admin.php:1721
 msgid "Invalid Capabilities"
 msgstr "Capacidades no válidas"
 
 #: includes/admin.php:826
-#: includes/admin.php:1855
+#: includes/admin.php:1869
 msgid "Additional"
 msgstr "Adicional"
 
@@ -877,14 +898,14 @@ msgid "Filter by post type"
 msgstr "Filtrar por tipo de contenido"
 
 #: includes/admin.php:885
-#: includes/admin.php:1295
-#: includes/admin.php:1375
-#: includes/admin.php:1411
-#: includes/admin.php:1417
-#: includes/admin.php:1570
-#: includes/admin.php:1691
-#: includes/admin.php:1835
-#: includes/admin.php:2013
+#: includes/admin.php:1301
+#: includes/admin.php:1385
+#: includes/admin.php:1421
+#: includes/admin.php:1427
+#: includes/admin.php:1580
+#: includes/admin.php:1705
+#: includes/admin.php:1849
+#: includes/admin.php:2031
 msgid "check / uncheck / negate all"
 msgstr "marcar/desmarcar/rechazar todo"
 
@@ -898,14 +919,14 @@ msgid "Toggle all %s capabilities"
 msgstr "Alternar todas las capacidades de %s"
 
 #: includes/admin.php:998
-#: includes/pp-ui.php:263
-#: includes/pp-ui.php:342
+#: includes/pp-ui.php:265
+#: includes/pp-ui.php:345
 #, php-format
 msgid "The slug for this taxonomy is %s"
 msgstr "El slug para esta taxonomía es %s"
 
 #: includes/admin.php:1000
-#: includes/pp-ui.php:163
+#: includes/pp-ui.php:164
 #, php-format
 msgid "The slug for this post type is %s"
 msgstr "El slug para este tipo de contenido es %s"
@@ -915,30 +936,37 @@ msgstr "El slug para este tipo de contenido es %s"
 msgid "Toggle all capabilities for %s"
 msgstr "Alternar todas las capacidades para %s"
 
-#: includes/admin.php:1077
-#: includes/admin.php:1328
-#: includes/admin.php:1627
-#: includes/admin.php:1938
-#: includes/admin.php:1939
+#: includes/admin.php:1078
+#: includes/admin.php:1337
+#: includes/admin.php:1640
+#: includes/admin.php:1955
+#: includes/admin.php:1956
 #, php-format
 msgid "%s: assigned by Permission Group"
 msgstr "%s: asignada por el «Grupo de permisos»"
 
 #: includes/admin.php:1080
-#: includes/admin.php:1330
-#: includes/admin.php:1629
-#: includes/admin.php:1756
-#: includes/admin.php:1941
+#: includes/admin.php:1336
+#: includes/admin.php:1639
+#: includes/admin.php:1954
+msgid "(via Permission Group)"
+msgstr "(a través del grupo de permisos)"
+
+#: includes/admin.php:1082
+#: includes/admin.php:1339
+#: includes/admin.php:1642
+#: includes/admin.php:1770
+#: includes/admin.php:1958
 #, php-format
 msgid "This capability is %s"
 msgstr "Esta capacidad está %s"
 
-#: includes/admin.php:1111
+#: includes/admin.php:1116
 #, php-format
 msgid "This capability is controlled by %s"
 msgstr "Esta capacidad está controlada por %s"
 
-#: includes/admin.php:1114
+#: includes/admin.php:1119
 #, php-format
 msgid ""
 "This capability is controlled by %s Use the sidebar settings to allow this "
@@ -947,18 +975,22 @@ msgstr ""
 "Esta capacidad está controlada por %s. Usa los ajustes de la barra lateral "
 "para permitir controlarla independientemente."
 
-#: includes/admin.php:1131
+#: includes/admin.php:1137
 msgid "Use the sidebar settings to allow this to be controlled independently."
 msgstr ""
 "Utiliza los ajustes de la barra lateral para permitir que esto se controle "
 "de forma independiente."
 
-#: includes/admin.php:1133
-#: includes/admin.php:1137
+#: includes/admin.php:1139
+#: includes/admin.php:1143
 msgid "This capability is not available for this post type."
 msgstr "Esta capacidad no está disponible para este tipo de contenido."
 
-#: includes/admin.php:1201
+#: includes/admin.php:1145
+msgid "Not available"
+msgstr "No disponible"
+
+#: includes/admin.php:1207
 msgid ""
 "Admin listing access is normally provided by the \"Edit\" capabilities. "
 "These \"List\" capabilities only apply if the corresponding \"Edit\" "
@@ -970,64 +1002,68 @@ msgstr ""
 "aplican si falta la correspondiente capacidad de «Edición». Además, estas "
 "capacidades de «Lista» pueden conceder acceso, pero no denegarlo."
 
-#: includes/admin.php:1280
-#: includes/admin.php:1396
-#: includes/admin.php:1555
-#: includes/admin.php:1825
+#: includes/admin.php:1286
+#: includes/admin.php:1406
+#: includes/admin.php:1565
+#: includes/admin.php:1839
 msgid "Filter capabilities in this section"
 msgstr "Filtrar capacidades en esta sección"
 
-#: includes/admin.php:1281
-#: includes/admin.php:1397
-#: includes/admin.php:1556
-#: includes/admin.php:1826
+#: includes/admin.php:1287
+#: includes/admin.php:1407
+#: includes/admin.php:1566
+#: includes/admin.php:1840
 msgid "Filter by capability"
 msgstr "Filtrar por capacidad"
 
-#: includes/admin.php:1284
-#: includes/admin.php:1400
-#: includes/admin.php:1559
-#: includes/admin.php:1829
+#: includes/admin.php:1290
+#: includes/admin.php:1410
+#: includes/admin.php:1569
+#: includes/admin.php:1843
 msgid "No results found. Please try again with a different word."
 msgstr ""
 "No se han encontrado resultados. Por favor, inténtalo de nuevo con una "
 "palabra diferente."
 
-#: includes/admin.php:1295
-#: includes/admin.php:1375
-#: includes/admin.php:1411
-#: includes/admin.php:1417
-#: includes/admin.php:1570
-#: includes/admin.php:1691
-#: includes/admin.php:1835
-#: includes/admin.php:2013
+#: includes/admin.php:1301
+#: includes/admin.php:1385
+#: includes/admin.php:1421
+#: includes/admin.php:1427
+#: includes/admin.php:1580
+#: includes/admin.php:1705
+#: includes/admin.php:1849
+#: includes/admin.php:2031
 msgid "Capability Name"
 msgstr "Nombre de la capacidad"
 
-#: includes/admin.php:1392
+#: includes/admin.php:1402
 msgid "WordPress Core Capabilities"
 msgstr "Capacidades del núcleo de WordPress"
 
-#: includes/admin.php:1533
-#: includes/admin.php:1591
+#: includes/admin.php:1543
+#: includes/admin.php:1601
 #: includes/features/admin-styles/admin-styles.php:2093
 #: includes/roles/class/class-pp-roles-admin.php:106, fuzzy
 msgid "General"
 msgstr "General"
 
-#: includes/admin.php:1551
+#: includes/admin.php:1561
 #, php-format
 msgid "Plugin Capabilities &ndash; %s"
 msgstr "Capacidades del plugin &ndash; %s"
 
-#: includes/admin.php:1633
+#: includes/admin.php:1646
+msgid "More information"
+msgstr "Más información"
+
+#: includes/admin.php:1646
 #, php-format
 msgid "The User Testing feature also requires the %1$s edit_users %2$s capability."
 msgstr ""
 "La característica Pruebas de usuario también requiere la capacidad %1$s "
 "edit_users %2$s."
 
-#: includes/admin.php:1712
+#: includes/admin.php:1726
 msgid ""
 "The following entries have no effect. Please assign desired capabilities on "
 "the Editing / Deletion / Private tabs."
@@ -1035,75 +1071,75 @@ msgstr ""
 "Las siguientes entradas no tienen efecto. Por favor, asigna las capacidades "
 "deseadas en las pestañas de edición / borrado / privado."
 
-#: includes/admin.php:1821
+#: includes/admin.php:1835
 msgid "Additional Capabilities"
 msgstr "Capacidades adicionales"
 
-#: includes/admin.php:2006
+#: includes/admin.php:2024
 msgid "You have no additional capabilities."
 msgstr "No tienes capacidades adicionales."
 
-#: includes/admin.php:2027
+#: includes/admin.php:2045
 msgid "Capabilities allows you change the permissions for any user role."
 msgstr ""
 "Las capacidades te permiten cambiar los permisos de cualquier perfil de "
 "usuario."
 
-#: includes/admin.php:2028
+#: includes/admin.php:2046
 #, php-format
 msgid "%1$s = Capability granted %2$s"
 msgstr "%1$s = Capacidad concedida %2$s"
 
-#: includes/admin.php:2028
-#: includes/admin.php:2029
-#: includes/admin.php:2030
-#: includes/features/admin-features.php:348
-#: includes/features/admin-features.php:350
+#: includes/admin.php:2046
+#: includes/admin.php:2047
+#: includes/admin.php:2048
+#: includes/features/admin-features.php:363
+#: includes/features/admin-features.php:365
 #: includes/features/admin-menus/admin-menus.php:750
 #: includes/features/admin-menus/admin-menus.php:752
-#: includes/features/editor-features.php:243
-#: includes/features/editor-features.php:245
+#: includes/features/editor-features.php:252
+#: includes/features/editor-features.php:254
 #: includes/features/frontend-features/frontend-features.php:252
 #: includes/features/frontend-features/frontend-features.php:254
-#: includes/features/nav-menus.php:304
-#: includes/features/nav-menus.php:306
-#: includes/features/profile-features.php:256
-#: includes/features/profile-features.php:258
+#: includes/features/nav-menus.php:316
+#: includes/features/nav-menus.php:318
+#: includes/features/profile-features.php:279
+#: includes/features/profile-features.php:281
 msgid "usage key"
 msgstr "clave de utilización"
 
-#: includes/admin.php:2029
+#: includes/admin.php:2047
 #, php-format
 msgid "%1$s = Capability not granted %2$s"
 msgstr "%1$s = Capacidad no concedida %2$s"
 
-#: includes/admin.php:2030
+#: includes/admin.php:2048
 #, php-format
 msgid "%1$s = Capability denied, even if granted by another role %2$s"
 msgstr "%1$s = Capacidad denegada, aunque haya sido otorgada por otro perfil %2$s"
 
-#: includes/admin.php:2038
+#: includes/admin.php:2056
 #, php-format
 msgid "You can also configure this role as a %sPermission Group%s."
 msgstr "También puede configurar este perfil como un %sGrupo de permisos%s."
 
-#: includes/admin.php:2058
+#: includes/admin.php:2076
 msgid "How to use Capabilities"
 msgstr "Cómo utilizar las capacidades"
 
-#: includes/admin.php:2061
+#: includes/admin.php:2079
 msgid "Toggle How to use Capabilities panel"
 msgstr "Alternar como usar el panel de capacidades"
 
-#: includes/admin.php:2097
+#: includes/admin.php:2115
 msgid "Capabilities is Safe to Use"
 msgstr "Capacidades seguras de usar"
 
-#: includes/admin.php:2100
+#: includes/admin.php:2118
 msgid "Toggle Capabilities is Safe to Use panel"
 msgstr "Alternar el panel de capacidades es seguro de usar"
 
-#: includes/admin.php:2111
+#: includes/admin.php:2129
 msgid ""
 "WordPress stores role capabilities in your database, where they remain even "
 "if the plugin is deactivated."
@@ -1111,7 +1147,7 @@ msgstr ""
 "WordPress almacena las capacidades de los perfiles en su base de datos, "
 "donde permanecen incluso si el plugin está desactivado."
 
-#: includes/admin.php:2112
+#: includes/admin.php:2130
 msgid ""
 "Whenever you use PublishPress Capabilities to save changes, it also creates "
 "a backup which you can use to restore a previous configuration."
@@ -1120,40 +1156,40 @@ msgstr ""
 "cambios, también se crea una copia de seguridad que puedes utilizar para "
 "restaurar una configuración anterior."
 
-#: includes/admin.php:2115
+#: includes/admin.php:2133
 msgid "Go to the Backup feature"
 msgstr "Ir a la característica de copia de seguridad"
 
-#: includes/admin.php:2135
+#: includes/admin.php:2153
 msgid "Add a New Capability"
 msgstr "Añadir nueva capacidad"
 
-#: includes/admin.php:2138
+#: includes/admin.php:2156
 msgid "Toggle Add a New Capability panel"
 msgstr "Alternar el panel de añadir una nueva capacidad"
 
-#: includes/admin.php:2145
+#: includes/admin.php:2163
 msgid "New capability name"
 msgstr "Nuevo nombre de capacidad"
 
-#: includes/admin.php:2147
+#: includes/admin.php:2165
 msgid "Add to role"
 msgstr "Añadir al perfil"
 
-#: includes/admin.php:2150
+#: includes/admin.php:2168
 msgid "New capabilities are controlled on the Additonal tab."
 msgstr "Las nuevas capacidades se controlan en la pestaña «Adicional»."
 
-#: includes/admin.php:2170
+#: includes/admin.php:2188
 msgid "Toggle Multisite panel"
 msgstr "Alternar el panel de multisitio"
 
-#: includes/admin.php:2208
+#: includes/admin.php:2226
 #: includes/user-capabilities-view.php:169
 msgid "PublishPress Permissions"
 msgstr "Permisos de PublishPress"
 
-#: includes/admin.php:2210
+#: includes/admin.php:2228
 msgid ""
 "Automatically define type-specific capabilities for your custom post types "
 "and taxonomies"
@@ -1161,21 +1197,21 @@ msgstr ""
 "Definir automáticamente las capacidades específicas del tipo para tus tipos "
 "de contenido y taxonomías personalizadas"
 
-#: includes/admin.php:2211
+#: includes/admin.php:2229
 msgid "Watch the post type capabilities tutorial"
 msgstr "Ver el tutorial de capacidades de tipos de contenido"
 
-#: includes/admin.php:2214
+#: includes/admin.php:2232
 msgid "Assign standard WP roles supplementally for a specific post type"
 msgstr ""
 "Asignar perfiles de WP estándar de forma suplementaria para un tipo de "
 "contenido específico"
 
-#: includes/admin.php:2215
+#: includes/admin.php:2233
 msgid "Watch the supplemental role tutorial"
 msgstr "Ver el tutorial complementario de perfil"
 
-#: includes/admin.php:2218
+#: includes/admin.php:2236
 msgid ""
 "Assign custom WP roles supplementally for a specific post type "
 "<em>(Pro)</em>"
@@ -1183,25 +1219,25 @@ msgstr ""
 "Asignar perfiles de WP personalizados de forma suplementaria para un tipo "
 "de contenido específico <em>(Pro)</em>"
 
-#: includes/admin.php:2222
+#: includes/admin.php:2240
 msgid "Customize reading permissions per-category or per-post"
 msgstr "Personalizar los permisos de lectura por categoría o por tipo de contenido"
 
-#: includes/admin.php:2223
+#: includes/admin.php:2241
 msgid "Watch the category permissions tutorial"
 msgstr "Ver el tutorial de permisos de categorías"
 
-#: includes/admin.php:2226
+#: includes/admin.php:2244
 msgid "Customize editing permissions per-category or per-post <em>(Pro)</em>"
 msgstr ""
 "Personalizar los permisos de edición por categoría o por tipo de contenido "
 "<em>(Pro)</em>"
 
-#: includes/admin.php:2227
+#: includes/admin.php:2245
 msgid "Watch the page editing permissions tutorial"
 msgstr "Ver el tutorial de permisos de edición de páginas"
 
-#: includes/admin.php:2230
+#: includes/admin.php:2248
 msgid ""
 "Custom Post Visibility statuses, fully implemented throughout wp-admin "
 "<em>(Pro)</em>"
@@ -1209,11 +1245,11 @@ msgstr ""
 "Estados de Custom Post Visibility, totalmente implementados en todo el "
 "escritorio <em>(Pro)</em>"
 
-#: includes/admin.php:2231
+#: includes/admin.php:2249
 msgid "Watch the custom post visibility tutorial"
 msgstr "Ver el tutorial de visibilidad personalizada de entradas"
 
-#: includes/admin.php:2234
+#: includes/admin.php:2252
 msgid ""
 "Custom Moderation statuses for access-controlled, multi-step publishing "
 "workflow <em>(Pro)</em>"
@@ -1221,21 +1257,21 @@ msgstr ""
 "Estados de moderación personalizados para el flujo de trabajo de "
 "publicación multipaso y de acceso controlado <em>(Pro)</em>"
 
-#: includes/admin.php:2235
+#: includes/admin.php:2253
 msgid "Watch the multi-step moderation tutorial"
 msgstr "Ver el tutorial de moderación en varios pasos"
 
-#: includes/admin.php:2238
+#: includes/admin.php:2256
 msgid "Regulate permissions for Edit Flow post statuses <em>(Pro)</em>"
 msgstr ""
 "Regular los permisos de los estados de las entradas de Edit Flow "
 "<em>(Pro)</em>"
 
-#: includes/admin.php:2239
+#: includes/admin.php:2257
 msgid "Watch the Edit Flow integration tutorial"
 msgstr "Ver el tutorial de integración con Edit Flow"
 
-#: includes/admin.php:2242
+#: includes/admin.php:2260
 msgid ""
 "Customize the moderated editing of published content with Revisionary or "
 "Post Forking <em>(Pro)</em>"
@@ -1243,11 +1279,11 @@ msgstr ""
 "Personalizar la edición moderada de los contenidos publicados con "
 "Revisionary o Post Forking <em>(Pro)</em>"
 
-#: includes/admin.php:2243
+#: includes/admin.php:2261
 msgid "Watch the published content revisions tutorial"
 msgstr "Ver el tutorial de revisiones de contenido publicado"
 
-#: includes/admin.php:2246
+#: includes/admin.php:2264
 msgid ""
 "Grant Spectator, Participant or Moderator access to specific bbPress forums "
 "<em>(Pro)</em>"
@@ -1255,47 +1291,47 @@ msgstr ""
 "Otorgar al espectador, participante o moderador acceso a foros específicos "
 "de bbPress <em>(Pro)</em>"
 
-#: includes/admin.php:2250
+#: includes/admin.php:2268
 msgid "Grant supplemental content permissions to a BuddyPress group <em>(Pro)</em>"
 msgstr ""
 "Otorgar permisos de contenido suplementario a un grupo de BuddyPress "
 "<em>(Pro)</em>"
 
-#: includes/admin.php:2251
+#: includes/admin.php:2269
 msgid "Watch the BuddyPress content permissions tutorial"
 msgstr "Ver el tutorial de permisos de contenido de BuddyPress"
 
-#: includes/admin.php:2254
+#: includes/admin.php:2272
 msgid "WPML integration to mirror permissions to translations <em>(Pro)</em>"
 msgstr ""
 "Integración de WPML para replicar los permisos a las traducciones "
 "<em>(Pro)</em>"
 
-#: includes/admin.php:2258
+#: includes/admin.php:2276
 msgid "Member support forum"
 msgstr "Foro de soporte de miembros"
 
-#: includes/admin.php:2265
+#: includes/admin.php:2283
 #, php-format
 msgid "%1$sgrab%2$s %3$s"
 msgstr "%1$sobtener%2$s %3$s"
 
-#: includes/admin.php:2265
+#: includes/admin.php:2283
 #, php-format
 msgid "%s (free install)"
 msgstr "%s (instalación gratuita)"
 
-#: includes/admin.php:2267
+#: includes/admin.php:2285
 #, php-format
 msgid "%1$sbuy%2$s %3$s"
 msgstr "%1$scomprar%2$s %3$s"
 
-#: includes/admin.php:2267
+#: includes/admin.php:2285
 #, php-format
 msgid "%s info/purchase"
 msgstr "información/compra de %s"
 
-#: includes/admin.php:2300
+#: includes/admin.php:2324
 msgid ""
 "Role level is mostly deprecated. However, it still determines eligibility "
 "for Post Author assignment and limits the application of user editing "
@@ -1305,31 +1341,31 @@ msgstr ""
 "determina la elegibilidad para la asignación del autor de la entrada y "
 "limita la aplicación de las capacidades de edición del usuario."
 
-#: includes/admin.php:2302
+#: includes/admin.php:2326
 msgid "Level:"
 msgstr "Nivel:"
 
-#: includes/admin.php:2346
+#: includes/admin.php:2370
 msgid "Create this role definition in new (future) sites"
 msgstr "Crear esta definición de perfil en nuevos (futuros) sitios"
 
-#: includes/admin.php:2346
+#: includes/admin.php:2370
 msgid "Include in new sites."
 msgstr "Incluir en los nuevos sitios."
 
-#: includes/admin.php:2349
+#: includes/admin.php:2373
 msgid "Copy / update this role definition to all sites now"
 msgstr "Copiar/actualizar esta definición de perfil a todos los sitios ahora"
 
-#: includes/admin.php:2349
+#: includes/admin.php:2373
 msgid "Sync role to all sites."
 msgstr "Sincronizar perfil a todos los sitios."
 
-#: includes/admin.php:2352
+#: includes/admin.php:2376
 msgid "Copy option settings to all sites now"
 msgstr "Copia los ajustes de opciones a todos los sitios ahora"
 
-#: includes/admin.php:2352
+#: includes/admin.php:2376
 msgid "Sync options to all sites."
 msgstr "Sincronizar opciones a todos los sitios."
 
@@ -1348,15 +1384,15 @@ msgstr "Perfiles y capacidades"
 
 #: includes/backup-handler.php:94
 msgid "Submit one backup action at a time."
-msgstr "Envía una acción de copia de seguridad cada vez."
+msgstr "Envía una sola acción de copia de seguridad a la vez."
 
 #: includes/backup-handler.php:99
 msgid "You do not have permission to delete auto-backups."
-msgstr "No tienes permiso para eliminar las copias de seguridad automáticas."
+msgstr "No tienes permisos para borrar copias automáticas."
 
 #: includes/backup-handler.php:113
 msgid "Select an available auto-backup to delete."
-msgstr "Selecciona una copia de seguridad automática disponible para eliminarla."
+msgstr "Selecciona una copia automática disponible para borrar."
 
 #: includes/backup-handler.php:137
 #. translators: %d: number of auto-backups deleted.
@@ -1368,11 +1404,11 @@ msgstr[1] "%d copias de seguridad automáticas eliminadas."
 
 #: includes/backup-handler.php:139
 msgid "Auto-backup deleted."
-msgstr "Copia de seguridad automática eliminada."
+msgstr "Copia automática borrada."
 
 #: includes/backup-handler.php:144
 msgid "No additional auto-backups could be deleted."
-msgstr "No se han podido eliminar más copias de seguridad automáticas."
+msgstr "No se ha podido borrar ninguna copia automática adicional."
 
 #: includes/backup-handler.php:153
 msgid "New backup saved."
@@ -1388,12 +1424,14 @@ msgstr "Ha fallado la restauración. No se ha encontrado ninguna copia de seguri
 #: includes/backup-handler.php:177
 msgid "Restore failed. No valid role backup found."
 msgstr ""
-"Error al restaurar. No se ha encontrado ninguna copia de seguridad de rol "
-"válida."
+"No se ha podido restaurar. No se ha encontrado ninguna copia de seguridad "
+"de perfil válida."
 
 #: includes/backup-handler.php:181
 msgid "You do not have permission to restore protected role capabilities."
-msgstr "No tienes permiso para restaurar las capacidades protegidas del rol."
+msgstr ""
+"No tienes permisos para restaurar las capacidades protegidas de los "
+"perfiles."
 
 #: includes/backup-handler.php:189
 msgid "Roles and Capabilities restored from initial backup."
@@ -1403,13 +1441,11 @@ msgstr ""
 
 #: includes/backup-handler.php:203
 msgid "You do not have permission to restore Admin Menus settings."
-msgstr ""
-"No tienes permiso para restaurar la configuración de los menús de "
-"administración."
+msgstr "No tienes permisos para restaurar los ajustes de Menús de administración."
 
 #: includes/backup-handler.php:204
 msgid "You do not have permission to restore these feature settings."
-msgstr "No tienes permiso para restaurar la configuración de estas funciones."
+msgstr "No tienes permisos para restaurar estos ajustes de función."
 
 #: includes/backup-handler.php:230
 #, php-format
@@ -1443,13 +1479,11 @@ msgstr ""
 
 #: includes/backup-handler.php:317
 msgid "You do not have permission to import Admin Menus settings."
-msgstr ""
-"No tienes permiso para importar la configuración de los menús de "
-"administración."
+msgstr "No tienes permisos para importar los ajustes de Menús de administración."
 
 #: includes/backup-handler.php:318
 msgid "You do not have permission to import these feature settings."
-msgstr "No tienes permiso para importar la configuración de estas funciones."
+msgstr "No tienes permisos para importar estos ajustes de función."
 
 #: includes/backup-handler.php:366
 #, php-format
@@ -1579,13 +1613,11 @@ msgstr "Restaurar los perfiles seleccionados"
 
 #: includes/backup.php:168
 msgid "Delete Selected Backup"
-msgstr "Eliminar la copia de seguridad seleccionada"
+msgstr "Borrar la copia de seguridad seleccionada"
 
 #: includes/backup.php:172
 msgid "Delete this auto-backup? This can't be undone."
-msgstr ""
-"¿Eliminar esta copia de seguridad automática? Esta acción no se puede "
-"deshacer."
+msgstr "¿Borrar esta copia automática? No se puede deshacer."
 
 #: includes/backup.php:174
 #: includes/backup.php:198
@@ -1600,14 +1632,14 @@ msgstr "Borrar"
 #: includes/features/admin-menus/admin-menus.php:502
 #: includes/features/admin-menus/admin-menus.php:642
 #: includes/features/admin-menus/admin-menus.php:659
-#: includes/features/admin-styles/admin-styles-ui.php:474
-#: includes/features/admin-styles/admin-styles-ui.php:489
+#: includes/features/admin-styles/admin-styles-ui.php:491
+#: includes/features/admin-styles/admin-styles-ui.php:507
 msgid "Cancel"
 msgstr "Cancelar"
 
 #: includes/backup.php:189
 msgid "Delete All Auto-backups"
-msgstr "Eliminar todas las copias de seguridad automáticas"
+msgstr "Borrar todas las copias automáticas"
 
 #: includes/backup.php:195
 #. translators: %d: number of available auto-backups.
@@ -1616,8 +1648,8 @@ msgid ""
 "Delete all %d auto-backups? The initial backup and the manual backup are "
 "kept."
 msgstr ""
-"¿Eliminar las %d copias de seguridad automáticas? Se conservan la copia de "
-"seguridad inicial y la manual."
+"¿Borrar todas las %d copias automáticas? Se conservan la copia inicial y la "
+"manual."
 
 #: includes/backup.php:217
 msgid "Show changes from current roles only"
@@ -1653,7 +1685,7 @@ msgstr "(se añadirá)"
 
 #: includes/backup.php:320
 msgid "(will be removed)"
-msgstr "(se eliminará)"
+msgstr "(se quitará)"
 
 #: includes/backup.php:321
 msgid "(will be denied)"
@@ -1669,7 +1701,7 @@ msgstr "Restaurar a los valores por defecto de WordPress"
 
 #: includes/backup.php:351
 #: includes/backup.php:432
-#: includes/features/profile-features.php:246
+#: includes/features/profile-features.php:269
 msgid "Warning:"
 msgstr "Advertencia:"
 
@@ -1782,9 +1814,15 @@ msgstr ""
 msgid "Admin Feature Restrictions"
 msgstr "Restricciones de características de administración"
 
-#: includes/features/admin-features.php:176
+#: includes/features/admin-features.php:96
+msgid "Admin Feature sections"
+msgstr "Secciones de funciones de admin"
+
+#: includes/features/admin-features.php:190
 #: includes/features/admin-menus/admin-menus.php:264
 #: includes/features/admin-menus/admin-menus.php:287
+#: includes/features/frontend-features/frontend-features.php:171
+#: includes/features/frontend-features/frontend-features.php:188
 #: includes/features/nav-menus.php:128
 #: includes/features/nav-menus.php:148
 #: includes/features/profile-features.php:111
@@ -1792,25 +1830,33 @@ msgstr "Restricciones de características de administración"
 msgid "Toggle all"
 msgstr "Alternar todos"
 
-#: includes/features/admin-features.php:251
+#: includes/features/admin-features.php:265
 msgid "Wildcard enabled"
 msgstr "Comodín activado"
 
-#: includes/features/admin-features.php:253
+#: includes/features/admin-features.php:267
 msgid "URL targeted"
 msgstr "URL de destino"
 
-#: includes/features/admin-features.php:255
+#: includes/features/admin-features.php:269
 msgid "URL wildcard"
 msgstr "Comodín de URL"
 
-#: includes/features/admin-features.php:278
-#: includes/features/editor-features-classic.php:123
-#: includes/features/editor-features-gutenberg.php:120
+#: includes/features/admin-features.php:292
+#: includes/features/editor-features-classic.php:124
+#: includes/features/editor-features-gutenberg.php:121
 msgid "Edit"
 msgstr "Editar"
 
-#: includes/features/admin-features.php:346
+#: includes/features/admin-features.php:296
+#: includes/features/editor-features-classic.php:128
+#: includes/features/editor-features-gutenberg.php:125
+#: includes/features/frontend-features/frontend-features-ui.php:275
+#, php-format
+msgid "Delete %s"
+msgstr "Eliminar %s"
+
+#: includes/features/admin-features.php:361
 #: includes/functions-admin.php:438
 msgid ""
 "Admin Features allows you to remove elements from the admin area and "
@@ -1819,55 +1865,55 @@ msgstr ""
 "Las características de administración te permiten eliminar elementos del "
 "área de administración y de la barra de herramientas."
 
-#: includes/features/admin-features.php:349
+#: includes/features/admin-features.php:364
 #: includes/features/admin-menus/admin-menus.php:751
-#: includes/features/editor-features.php:244
+#: includes/features/editor-features.php:253
 #: includes/features/frontend-features/frontend-features.php:253
-#: includes/features/nav-menus.php:305
-#: includes/features/profile-features.php:257
+#: includes/features/nav-menus.php:317
+#: includes/features/profile-features.php:280
 msgid "No change"
 msgstr "Sin cambios"
 
-#: includes/features/admin-features.php:351
+#: includes/features/admin-features.php:366
 #: includes/features/admin-menus/admin-menus.php:753
-#: includes/features/editor-features.php:246
-#: includes/features/nav-menus.php:307
-#: includes/features/profile-features.php:259
+#: includes/features/editor-features.php:255
+#: includes/features/nav-menus.php:319
+#: includes/features/profile-features.php:282
 msgid "This feature is denied"
 msgstr "Esta característica está denegada"
 
-#: includes/features/admin-features.php:354
+#: includes/features/admin-features.php:369
 msgid "How to use Admin Features"
 msgstr "Cómo utilizar las características de administración"
 
-#: includes/features/admin-features.php:358
+#: includes/features/admin-features.php:373
 msgid "Admin Features Settings"
 msgstr "Ajustes de las características de administración"
 
-#: includes/features/admin-features.php:360
-#: includes/features/admin-features.php:361
+#: includes/features/admin-features.php:375
+#: includes/features/admin-features.php:376
 #: includes/features/admin-menus/admin-menus.php:762
 msgid "Hide Submenus"
 msgstr "Ocultar los submenús"
 
-#: includes/features/admin-menus/admin-menus-controller.php:80
-#: includes/features/admin-menus/admin-menus-controller.php:124
+#: includes/features/admin-menus/admin-menus-controller.php:109
+#: includes/features/admin-menus/admin-menus-controller.php:153
 msgid "You do not have permission to manage menu restrictions."
 msgstr "No tienes permisos para gestionar las restricciones del menú"
 
-#: includes/features/admin-menus/admin-menus-controller.php:85
+#: includes/features/admin-menus/admin-menus-controller.php:114
 msgid "You do not have permission to manage menu restrictions for this role."
-msgstr "No tienes permiso para gestionar las restricciones de menú de este perfil."
+msgstr "No tienes permisos para gestionar las restricciones de menú de este perfil."
 
-#: includes/features/admin-menus/admin-menus-controller.php:130
+#: includes/features/admin-menus/admin-menus-controller.php:159
 msgid "You do not have permission to manage menu restrictions for any role."
-msgstr "No tienes permiso para gestionar las restricciones de menú de ningún perfil."
+msgstr "No tienes permisos para gestionar restricciones de menú de ningún perfil."
 
-#: includes/features/admin-menus/admin-menus-controller.php:197
+#: includes/features/admin-menus/admin-menus-controller.php:228
 msgid "Settings updated for all editable roles."
-msgstr "Se han actualizado los ajustes de todos los perfiles editables."
+msgstr "Ajustes actualizados para todos los perfiles editables."
 
-#: includes/features/admin-menus/admin-menus-controller.php:203
+#: includes/features/admin-menus/admin-menus-controller.php:234
 #: includes/manager.php:721
 #: includes/manager.php:774
 #: includes/manager.php:870
@@ -1878,39 +1924,39 @@ msgstr "Se han actualizado los ajustes de todos los perfiles editables."
 msgid "Settings updated."
 msgstr "Ajustes actualizados."
 
-#: includes/features/admin-menus/admin-menus-controller.php:222
+#: includes/features/admin-menus/admin-menus-controller.php:253
 msgid "Saving Menu Order..."
 msgstr "Guardando el orden del menú..."
 
-#: includes/features/admin-menus/admin-menus-controller.php:223
+#: includes/features/admin-menus/admin-menus-controller.php:254
 msgid "Saving Menu Name..."
 msgstr "Guardar el nombre del menú..."
 
-#: includes/features/admin-menus/admin-menus-controller.php:224
+#: includes/features/admin-menus/admin-menus-controller.php:255
 msgid "Menu Name can not be empty."
 msgstr "El nombre del menú no puede estar vacío."
 
-#: includes/features/admin-menus/admin-menus-controller.php:225
+#: includes/features/admin-menus/admin-menus-controller.php:256
 msgid "Change Icon"
 msgstr "Cambiar ícono"
 
-#: includes/features/admin-menus/admin-menus-controller.php:226
+#: includes/features/admin-menus/admin-menus-controller.php:257
 msgid "Search icons..."
 msgstr "Buscar iconos…"
 
-#: includes/features/admin-menus/admin-menus-controller.php:227
+#: includes/features/admin-menus/admin-menus-controller.php:258
 msgid "Menu icon updated"
 msgstr "Icono de menú actualizado"
 
-#: includes/features/admin-menus/admin-menus-controller.php:228
+#: includes/features/admin-menus/admin-menus-controller.php:259
 msgid "Error updating menu icon"
 msgstr "Error actualizando el icono del menú"
 
-#: includes/features/admin-menus/admin-menus-controller.php:229
+#: includes/features/admin-menus/admin-menus-controller.php:261
 msgid "Duplicate menu with this Menu URL already exists"
 msgstr "Ya existe un menú duplicado con esta URL de menú"
 
-#: includes/features/admin-menus/admin-menus-controller.php:230
+#: includes/features/admin-menus/admin-menus-controller.php:262
 msgid "Duplicate submenu with the menu url already exist"
 msgstr "Ya existe un submenú duplicado con la URL de menú indicada"
 
@@ -1936,34 +1982,34 @@ msgstr ""
 msgid "Admin Menu reset successfully. Reloading page..."
 msgstr "Menú de administración restablecido correctamente. Recargando página..."
 
-#: includes/features/admin-menus/admin-menus-filters.php:639
+#: includes/features/admin-menus/admin-menus-filters.php:635
 msgid "Menu deleted successfully."
 msgstr "Menú borrado correctamente."
 
-#: includes/features/admin-menus/admin-menus-filters.php:667
-#: includes/features/admin-menus/admin-menus-filters.php:716
+#: includes/features/admin-menus/admin-menus-filters.php:663
+#: includes/features/admin-menus/admin-menus-filters.php:712
 msgid "Invalid data"
 msgstr "Datos no válidos"
 
-#: includes/features/admin-menus/admin-menus-filters.php:672
+#: includes/features/admin-menus/admin-menus-filters.php:668
 msgid "You do not have permission to rename menus for the selected roles."
 msgstr ""
-"No tienes permiso para cambiar el nombre de los menús de los perfiles "
+"No tienes permisos para cambiar el nombre de los menús de los perfiles "
 "seleccionados."
 
-#: includes/features/admin-menus/admin-menus-filters.php:688
+#: includes/features/admin-menus/admin-menus-filters.php:684
 msgid "Menu Name Updated for all editable roles."
-msgstr "Se ha actualizado el nombre del menú de todos los perfiles editables."
+msgstr "Nombre del menú actualizado para todos los perfiles editables."
 
-#: includes/features/admin-menus/admin-menus-filters.php:689
+#: includes/features/admin-menus/admin-menus-filters.php:685
 msgid "Menu Name Updated."
 msgstr "Actualizado el nombre del menú."
 
-#: includes/features/admin-menus/admin-menus-filters.php:720
+#: includes/features/admin-menus/admin-menus-filters.php:716
 msgid "Menu Order Updated."
 msgstr "Actualizado el orden del menú."
 
-#: includes/features/admin-menus/admin-menus-functions.php:65
+#: includes/features/admin-menus/admin-menus-functions.php:138
 #: includes/functions.php:805
 msgid "You do not have permission to access this page."
 msgstr "No tienes permiso para acceder a esta página."
@@ -2048,7 +2094,7 @@ msgid "Empty Space"
 msgstr "Espacio vacío"
 
 #: includes/features/admin-menus/admin-menus.php:196
-#: includes/features/admin-styles/admin-styles-ui.php:397
+#: includes/features/admin-styles/admin-styles-ui.php:409
 msgid "Text"
 msgstr "Texto"
 
@@ -2215,7 +2261,7 @@ msgstr "Restablecer menú en caché"
 
 #: includes/features/admin-menus/admin-menus.php:778
 msgid "Reset Menu Names and Icons"
-msgstr "Restablecer los nombres y los iconos de los menús"
+msgstr "Restablecer nombres e iconos de los menús"
 
 #: includes/features/admin-menus/admin-menus.php:780
 msgid "Reset Selected Option"
@@ -2227,13 +2273,11 @@ msgstr "No puedes cambiar los estilos de este perfil."
 
 #: includes/features/admin-styles/admin-styles-api.php:38
 msgid "You cannot change admin styles."
-msgstr "No puedes cambiar los estilos de administración."
+msgstr "No puedes cambiar estilos de administración."
 
 #: includes/features/admin-styles/admin-styles-api.php:43
 msgid "Custom style slugs must start with ppc-custom-style-."
-msgstr ""
-"Los identificadores de los estilos personalizados deben empezar por "
-"ppc-custom-style-."
+msgstr "Los slugs de estilo personalizado deben empezar por ppc-custom-style-."
 
 #: includes/features/admin-styles/admin-styles-api.php:46
 msgid "The Free edition supports one custom admin style."
@@ -2241,21 +2285,21 @@ msgstr "La edición gratuita admite un estilo de administración personalizado."
 
 #: includes/features/admin-styles/admin-styles-api.php:52
 msgid "A style name is required."
-msgstr "El nombre del estilo es obligatorio."
+msgstr "Se necesita un nombre de estilo."
 
 #: includes/features/admin-styles/admin-styles-api.php:73
 msgid "You cannot delete admin styles."
-msgstr "No puedes eliminar los estilos de administración."
+msgstr "No puedes borrar estilos de administración."
 
 #: includes/features/admin-styles/admin-styles-api.php:78
 msgid "Custom style not found."
 msgstr "No se ha encontrado el estilo personalizado."
 
 #: includes/features/admin-styles/admin-styles-ui.php:55
-#: includes/features/admin-styles/admin-styles-ui.php:654
-#: includes/features/admin-styles/admin-styles-ui.php:655
-#: includes/features/admin-styles/admin-styles-ui.php:741
-#: includes/features/admin-styles/admin-styles-ui.php:742
+#: includes/features/admin-styles/admin-styles-ui.php:672
+#: includes/features/admin-styles/admin-styles-ui.php:673
+#: includes/features/admin-styles/admin-styles-ui.php:759
+#: includes/features/admin-styles/admin-styles-ui.php:760
 #: includes/features/admin-styles/admin-styles.php:2378
 #: includes/features/admin-styles/admin-styles.php:2616
 msgid "Default"
@@ -2295,6 +2339,7 @@ msgid "Value"
 msgstr "Valor"
 
 #: includes/features/admin-styles/admin-styles-ui.php:216
+#: includes/features/admin-styles/admin-styles-ui.php:245
 msgid "Admin Color Scheme"
 msgstr "Combinación de colores de la administración"
 
@@ -2315,19 +2360,19 @@ msgstr "Empezar por la plantilla"
 msgid "Blank Template"
 msgstr "Plantilla en blanco"
 
-#: includes/features/admin-styles/admin-styles-ui.php:237
+#: includes/features/admin-styles/admin-styles-ui.php:239
 msgid "Add Custom Style"
 msgstr "Añadir estilo personalizado"
 
-#: includes/features/admin-styles/admin-styles-ui.php:267
+#: includes/features/admin-styles/admin-styles-ui.php:270
 msgid "Edit custom style"
 msgstr "Editar estilo personalizado"
 
-#: includes/features/admin-styles/admin-styles-ui.php:315
+#: includes/features/admin-styles/admin-styles-ui.php:318
 msgid "Edit Color Style"
 msgstr "Editar estilo de color"
 
-#: includes/features/admin-styles/admin-styles-ui.php:318
+#: includes/features/admin-styles/admin-styles-ui.php:321
 msgid ""
 "Customize colors for different admin elements. Changes are previewed "
 "instantly."
@@ -2335,7 +2380,15 @@ msgstr ""
 "Personaliza los colores para los diferentes elementos de administración. "
 "Los cambios se previsualizan al instante."
 
-#: includes/features/admin-styles/admin-styles-ui.php:349
+#: includes/features/admin-styles/admin-styles-ui.php:324
+msgid "Fields marked * are required."
+msgstr "Los campos marcados con * son obligatorios."
+
+#: includes/features/admin-styles/admin-styles-ui.php:332
+msgid "Color style sections"
+msgstr "Secciones de estilos de color"
+
+#: includes/features/admin-styles/admin-styles-ui.php:359
 msgid ""
 "Add more than one custom admin styles. This feature is available in "
 "PublishPress Capabilities Pro."
@@ -2343,7 +2396,7 @@ msgstr ""
 "Añadir más de un estilo de administración personalizado. Esta "
 "característica está disponible en PublishPress Capabilities Pro."
 
-#: includes/features/admin-styles/admin-styles-ui.php:373
+#: includes/features/admin-styles/admin-styles-ui.php:385
 msgid ""
 "Add CSS selectors (class or ID), choose a style variation, and set a brand "
 "color."
@@ -2351,75 +2404,75 @@ msgstr ""
 "Añade selectores CSS (clase o ID), elige una variación de estilo y "
 "establece un color de marca."
 
-#: includes/features/admin-styles/admin-styles-ui.php:379
+#: includes/features/admin-styles/admin-styles-ui.php:391
 msgid "Add New Element"
 msgstr "Añadir nuevo elemento"
 
-#: includes/features/admin-styles/admin-styles-ui.php:385
-#: includes/features/admin-styles/admin-styles-ui.php:387, fuzzy
+#: includes/features/admin-styles/admin-styles-ui.php:397
+#: includes/features/admin-styles/admin-styles-ui.php:399, fuzzy
 msgid "Selector"
 msgstr "Selector"
 
-#: includes/features/admin-styles/admin-styles-ui.php:390
+#: includes/features/admin-styles/admin-styles-ui.php:402
 msgid "e.g. .publishpress-wrap h1, #my-plugin-header"
 msgstr "e.j. .publishpress-wrap h1, #my-plugin-header"
 
-#: includes/features/admin-styles/admin-styles-ui.php:393
-#: includes/features/admin-styles/admin-styles-ui.php:394
+#: includes/features/admin-styles/admin-styles-ui.php:405
+#: includes/features/admin-styles/admin-styles-ui.php:406
 msgid "Variation"
 msgstr "Variación"
 
-#: includes/features/admin-styles/admin-styles-ui.php:396
+#: includes/features/admin-styles/admin-styles-ui.php:408
 msgid "Background"
 msgstr "Fondo"
 
-#: includes/features/admin-styles/admin-styles-ui.php:398
+#: includes/features/admin-styles/admin-styles-ui.php:410
 msgid "Border"
 msgstr "Borde"
 
-#: includes/features/admin-styles/admin-styles-ui.php:402
-#: includes/features/admin-styles/admin-styles-ui.php:404
+#: includes/features/admin-styles/admin-styles-ui.php:414
+#: includes/features/admin-styles/admin-styles-ui.php:416
 msgid "Brand Color"
 msgstr "Color de marca"
 
-#: includes/features/admin-styles/admin-styles-ui.php:413
-#: includes/features/admin-styles/admin-styles-ui.php:551
-#: includes/features/admin-styles/admin-styles-ui.php:587
+#: includes/features/admin-styles/admin-styles-ui.php:425
+#: includes/features/admin-styles/admin-styles-ui.php:569
+#: includes/features/admin-styles/admin-styles-ui.php:605
 msgid "Remove"
 msgstr "Eliminar"
 
-#: includes/features/admin-styles/admin-styles-ui.php:429
+#: includes/features/admin-styles/admin-styles-ui.php:441
 #: includes/features/admin-styles/admin-styles.php:1222
 msgid "Custom Style Name"
 msgstr "Nombre del estilo personalizado"
 
-#: includes/features/admin-styles/admin-styles-ui.php:437
+#: includes/features/admin-styles/admin-styles-ui.php:450
 msgid "e.g., Company Branding, Dark Mode"
 msgstr "p. ej., marca de la empresa, modo oscuro"
 
-#: includes/features/admin-styles/admin-styles-ui.php:480
-#: includes/features/admin-styles/admin-styles-ui.php:488
+#: includes/features/admin-styles/admin-styles-ui.php:498
+#: includes/features/admin-styles/admin-styles-ui.php:506
 msgid "Delete Custom Style"
 msgstr "Borrar estilo personalizado"
 
-#: includes/features/admin-styles/admin-styles-ui.php:486
+#: includes/features/admin-styles/admin-styles-ui.php:504
 #, php-format
 msgid "Are you sure you want to delete this %1s? %2s %3s"
 msgstr "¿Seguro que quieres borrar este %1s? %2s %3s"
 
-#: includes/features/admin-styles/admin-styles-ui.php:487
+#: includes/features/admin-styles/admin-styles-ui.php:505
 msgid "Custom Style"
 msgstr "Estilo personalizado"
 
-#: includes/features/admin-styles/admin-styles-ui.php:512
+#: includes/features/admin-styles/admin-styles-ui.php:530
 msgid "Save Custom Style"
 msgstr "Guardar estilo personalizado"
 
-#: includes/features/admin-styles/admin-styles-ui.php:526
+#: includes/features/admin-styles/admin-styles-ui.php:544
 msgid "Custom Admin Logo"
 msgstr "Logotypo personalizado de la administración"
 
-#: includes/features/admin-styles/admin-styles-ui.php:529
+#: includes/features/admin-styles/admin-styles-ui.php:547
 msgid ""
 "Upload a custom logo to replace the WordPress icon in the admin bar. "
 "Recommended: 20px by 20px in SVG or PNG format."
@@ -2428,22 +2481,22 @@ msgstr ""
 "barra de administración. Recomendado: 20 píxeles por 20 píxeles en formato "
 "SVG o PNG."
 
-#: includes/features/admin-styles/admin-styles-ui.php:540
+#: includes/features/admin-styles/admin-styles-ui.php:558
 #: includes/features/admin-styles/admin-styles.php:1206
 msgid "Admin logo preview"
 msgstr "Vista previa del logo del administrador"
 
-#: includes/features/admin-styles/admin-styles-ui.php:546
-#: includes/features/admin-styles/admin-styles-ui.php:582
+#: includes/features/admin-styles/admin-styles-ui.php:564
+#: includes/features/admin-styles/admin-styles-ui.php:600
 #: includes/features/admin-styles/admin-styles.php:1200
 msgid "Select Image"
 msgstr "Seleccionar imagen"
 
-#: includes/features/admin-styles/admin-styles-ui.php:561
+#: includes/features/admin-styles/admin-styles-ui.php:579
 msgid "Custom Favicon"
 msgstr "Favicon personalizado"
 
-#: includes/features/admin-styles/admin-styles-ui.php:564
+#: includes/features/admin-styles/admin-styles-ui.php:582
 msgid ""
 "Upload a custom favicon for the admin area. Recommended: 16px by 16px or "
 "32px by 32px in SVG or PNG format."
@@ -2451,42 +2504,42 @@ msgstr ""
 "Sube un favicon personalizado para el área de administración. Recomendado: "
 "16 píxeles por 16 píxeles o 32 píxeles por 32 píxeles en formato SVG o PNG."
 
-#: includes/features/admin-styles/admin-styles-ui.php:575
+#: includes/features/admin-styles/admin-styles-ui.php:593
 #: includes/features/admin-styles/admin-styles.php:1207
 msgid "Admin favicon preview"
 msgstr "Vista previa del favicon de administrador"
 
-#: includes/features/admin-styles/admin-styles-ui.php:596
+#: includes/features/admin-styles/admin-styles-ui.php:614
 msgid "Admin Font Family"
 msgstr "Familia de fuentes del administración"
 
-#: includes/features/admin-styles/admin-styles-ui.php:599
+#: includes/features/admin-styles/admin-styles-ui.php:617
 msgid "Set a font stack for the admin area, for example \"Segoe UI\", sans-serif."
 msgstr ""
 "Establece una paleta de fuentes para el área de administración, por "
 "ejemplo, «Segoe UI», sans-serif."
 
-#: includes/features/admin-styles/admin-styles-ui.php:606
+#: includes/features/admin-styles/admin-styles-ui.php:624
 msgid "Preset Fonts"
 msgstr "Fuentes predefinidas"
 
-#: includes/features/admin-styles/admin-styles-ui.php:607
+#: includes/features/admin-styles/admin-styles-ui.php:625
 msgid "Custom Value"
 msgstr "Valor personalizado"
 
-#: includes/features/admin-styles/admin-styles-ui.php:611
+#: includes/features/admin-styles/admin-styles-ui.php:629
 msgid "Admin font family preset"
 msgstr "Preajuste de familia de fuentes personalizadas"
 
-#: includes/features/admin-styles/admin-styles-ui.php:622
+#: includes/features/admin-styles/admin-styles-ui.php:640
 msgid "Custom admin font family"
 msgstr "Administración de familia de fuentes personalizadas"
 
-#: includes/features/admin-styles/admin-styles-ui.php:634
+#: includes/features/admin-styles/admin-styles-ui.php:652
 msgid "Admin Font Size"
 msgstr "Tamaño de fuentes del administración"
 
-#: includes/features/admin-styles/admin-styles-ui.php:637
+#: includes/features/admin-styles/admin-styles-ui.php:655
 msgid ""
 "Set a base font size for the admin area. Leave empty to use the default "
 "WordPress size."
@@ -2494,101 +2547,101 @@ msgstr ""
 "Establece un tamaño de fuente de base para el área de administración. "
 "Déjalo en blanco para utilizar el tamaño por defecto de WordPress."
 
-#: includes/features/admin-styles/admin-styles-ui.php:657
-#: includes/features/admin-styles/admin-styles-ui.php:744
+#: includes/features/admin-styles/admin-styles-ui.php:675
+#: includes/features/admin-styles/admin-styles-ui.php:762
 msgid "Named Sizes"
 msgstr "Tamaños denominados"
 
-#: includes/features/admin-styles/admin-styles-ui.php:663
-#: includes/features/admin-styles/admin-styles-ui.php:750
+#: includes/features/admin-styles/admin-styles-ui.php:681
+#: includes/features/admin-styles/admin-styles-ui.php:768
 msgid "Pixel Sizes"
 msgstr "Tamaños en píxeles"
 
-#: includes/features/admin-styles/admin-styles-ui.php:676
+#: includes/features/admin-styles/admin-styles-ui.php:694
 msgid "Typography Overrides"
 msgstr "Anulaciónes de tipografía"
 
-#: includes/features/admin-styles/admin-styles-ui.php:678
+#: includes/features/admin-styles/admin-styles-ui.php:696
 msgid "Optional target-specific typography rules for common admin elements."
 msgstr ""
 "Reglas tipográficas opcionales específicas para elementos comunes de "
 "administración."
 
-#: includes/features/admin-styles/admin-styles-ui.php:684
+#: includes/features/admin-styles/admin-styles-ui.php:702
 msgid "Body Text"
 msgstr "Texto del cuerpo"
 
-#: includes/features/admin-styles/admin-styles-ui.php:685
+#: includes/features/admin-styles/admin-styles-ui.php:703
 #: includes/features/admin-styles/admin-styles.php:2119
 msgid "Links"
 msgstr "Enlaces"
 
-#: includes/features/admin-styles/admin-styles-ui.php:686
+#: includes/features/admin-styles/admin-styles-ui.php:704
 msgid "Headings"
 msgstr "Encabezados"
 
-#: includes/features/admin-styles/admin-styles-ui.php:687
+#: includes/features/admin-styles/admin-styles-ui.php:705
 #: includes/features/admin-styles/admin-styles.php:2243
 #: includes/functions-admin.php:270
 #: includes/settings-ui.php:53
 msgid "Admin Menu"
 msgstr "Menú de administración"
 
-#: includes/features/admin-styles/admin-styles-ui.php:688
+#: includes/features/admin-styles/admin-styles-ui.php:706
 #: includes/features/admin-styles/admin-styles.php:2285
 msgid "Admin Bar"
 msgstr "Barra de administración"
 
-#: includes/features/admin-styles/admin-styles-ui.php:689
+#: includes/features/admin-styles/admin-styles-ui.php:707
 msgid "Form Fields"
 msgstr "Campos del formulario"
 
-#: includes/features/admin-styles/admin-styles-ui.php:690
+#: includes/features/admin-styles/admin-styles-ui.php:708
 #: includes/features/admin-styles/admin-styles.php:2213
 msgid "Buttons"
 msgstr "Botones"
 
-#: includes/features/admin-styles/admin-styles-ui.php:696
+#: includes/features/admin-styles/admin-styles-ui.php:714
 msgid "Target"
 msgstr "Destino"
 
-#: includes/features/admin-styles/admin-styles-ui.php:697
+#: includes/features/admin-styles/admin-styles-ui.php:715
 msgid "Font Family"
 msgstr "Familia de fuentes"
 
-#: includes/features/admin-styles/admin-styles-ui.php:698
+#: includes/features/admin-styles/admin-styles-ui.php:716
 msgid "Font Size"
 msgstr "Tamaño de fuentes"
 
-#: includes/features/admin-styles/admin-styles-ui.php:717
+#: includes/features/admin-styles/admin-styles-ui.php:735
 msgid "Preset"
 msgstr "Preajuste"
 
-#: includes/features/admin-styles/admin-styles-ui.php:718
+#: includes/features/admin-styles/admin-styles-ui.php:736
 #: includes/roles/class/class-pp-roles-list-table.php:425
 msgid "Custom"
 msgstr "Personalizado"
 
-#: includes/features/admin-styles/admin-styles-ui.php:722
+#: includes/features/admin-styles/admin-styles-ui.php:740
 #, php-format
 msgid "Font family for %s"
 msgstr "Familia de fuentes para %s"
 
-#: includes/features/admin-styles/admin-styles-ui.php:732
+#: includes/features/admin-styles/admin-styles-ui.php:750
 #, php-format
 msgid "Custom font family for %s"
 msgstr "Familia de fuentes personalizadas para %s"
 
-#: includes/features/admin-styles/admin-styles-ui.php:740
+#: includes/features/admin-styles/admin-styles-ui.php:758
 #, php-format
 msgid "Font size for %s"
 msgstr "Tamaño de fuente para %s"
 
-#: includes/features/admin-styles/admin-styles-ui.php:767
+#: includes/features/admin-styles/admin-styles-ui.php:785
 msgid "Admin Footer Text"
 msgstr "Texto del pié de página de la administración"
 
-#: includes/features/admin-styles/admin-styles-ui.php:770
+#: includes/features/admin-styles/admin-styles-ui.php:788
 msgid ""
 "Replace the default \"Thanks for creating with WordPress\" message in the "
 "admin footer."
@@ -2596,29 +2649,29 @@ msgstr ""
 "Reemplazar el mensaje por defecto «Gracias por crear con WordPress» en el "
 "pie de página del administrador."
 
-#: includes/features/admin-styles/admin-styles-ui.php:784
+#: includes/features/admin-styles/admin-styles-ui.php:802
 msgid "Replace \"Howdy\""
 msgstr "Reemplazar «Hola»"
 
-#: includes/features/admin-styles/admin-styles-ui.php:787
+#: includes/features/admin-styles/admin-styles-ui.php:805
 msgid "Replace \"Howdy\" in the admin bar."
 msgstr "Reemplazar «Hola» en la barra de administración."
 
-#: includes/features/admin-styles/admin-styles-ui.php:800
+#: includes/features/admin-styles/admin-styles-ui.php:818
 msgid "Control Settings"
 msgstr "Ajustes de control"
 
-#: includes/features/admin-styles/admin-styles-ui.php:802
+#: includes/features/admin-styles/admin-styles-ui.php:820
 msgid "Control how admin styles are applied to users."
 msgstr "Controla como los estilos de la administración se aplican a los usuarios."
 
-#: includes/features/admin-styles/admin-styles-ui.php:811
+#: includes/features/admin-styles/admin-styles-ui.php:829
 msgid "Hide Admin Color Scheme settings in user profile"
 msgstr ""
 "Ocultarlos ajustes de la combinación de colores de la administración en el "
 "perfil de usuario"
 
-#: includes/features/admin-styles/admin-styles-ui.php:813
+#: includes/features/admin-styles/admin-styles-ui.php:831
 msgid ""
 "When enabled, users cannot see or change color scheme settings in their "
 "profile. Role-based settings will be applied."
@@ -2627,11 +2680,11 @@ msgstr ""
 "combinación de colores en su perfil. Se aplicarán los ajustes basados en el "
 "perfil."
 
-#: includes/features/admin-styles/admin-styles-ui.php:821
+#: includes/features/admin-styles/admin-styles-ui.php:839
 msgid "Force role settings (override user selection)"
 msgstr "Forzar los ajustes de perfil (anular la selección del usuario)"
 
-#: includes/features/admin-styles/admin-styles-ui.php:823
+#: includes/features/admin-styles/admin-styles-ui.php:841
 msgid ""
 "When enabled, role settings will always apply, overriding any user "
 "selection even if the color scheme UI is visible to them."
@@ -2640,7 +2693,7 @@ msgstr ""
 "cualquier selección del usuario, incluso si la IU de la combinación de "
 "colores es visible para ellos."
 
-#: includes/features/admin-styles/admin-styles-ui.php:861
+#: includes/features/admin-styles/admin-styles-ui.php:879
 msgid ""
 "Admin Styles allows you to customize the WordPress admin area with your own "
 "branding."
@@ -2648,23 +2701,23 @@ msgstr ""
 "Los «Estilos de la administración» te permiten personalizar el área de la "
 "administración de WordPress con tu propia marca."
 
-#: includes/features/admin-styles/admin-styles-ui.php:865
+#: includes/features/admin-styles/admin-styles-ui.php:883
 msgid "Custom admin color schemes"
 msgstr "Combinación de colores de la administración personalizada"
 
-#: includes/features/admin-styles/admin-styles-ui.php:866
+#: includes/features/admin-styles/admin-styles-ui.php:884
 msgid "Replace the WordPress logo and favicon"
 msgstr "Reemplazar el logotipo y el favicon de WordPress"
 
-#: includes/features/admin-styles/admin-styles-ui.php:867
+#: includes/features/admin-styles/admin-styles-ui.php:885
 msgid "Custom footer text"
 msgstr "Texto personalizado del pie de página"
 
-#: includes/features/admin-styles/admin-styles-ui.php:868
+#: includes/features/admin-styles/admin-styles-ui.php:886
 msgid "Replace \"Howdy\" text"
 msgstr "Reemplazar el texto «Hola»"
 
-#: includes/features/admin-styles/admin-styles-ui.php:871
+#: includes/features/admin-styles/admin-styles-ui.php:889
 msgid "How to use Admin Styles"
 msgstr "Cómo utilizar los estilos de la administración"
 
@@ -3154,8 +3207,8 @@ msgstr "Restricciones %s del editor clásico"
 msgid "Select all %s editor restrictions"
 msgstr "Seleccionar todas las restricciones del editor %s"
 
-#: includes/features/editor-features-classic.php:162
-#: includes/features/editor-features-gutenberg.php:158
+#: includes/features/editor-features-classic.php:165
+#: includes/features/editor-features-gutenberg.php:161
 #, php-format
 msgid ""
 "No metaboxes found for %1s. %2s Click here %3s to visit the %4s screen and "
@@ -3175,14 +3228,14 @@ msgid "Editor Feature Restrictions"
 msgstr "Editor de las restricciones de las características"
 
 #: includes/features/editor-features.php:116
-#: includes/features/editor-features.php:222
+#: includes/features/editor-features.php:231
 msgid "Save for all Post Types"
 msgstr "Guardar para todos los tipos de contenido"
 
 #: includes/features/editor-features.php:120
 #: includes/features/editor-features.php:122
-#: includes/features/editor-features.php:226
-#: includes/features/editor-features.php:228
+#: includes/features/editor-features.php:235
+#: includes/features/editor-features.php:237
 #, php-format
 msgid "Save %s Restrictions"
 msgstr "Guardar las restricciones %s"
@@ -3199,14 +3252,14 @@ msgstr "Clásico"
 msgid "show Classic Editor controls"
 msgstr "muestra los controles del editor clásico"
 
-#: includes/features/editor-features.php:241
+#: includes/features/editor-features.php:250
 #: includes/functions-admin.php:433
 msgid "Editor Features allows you to remove elements from the post editing screen."
 msgstr ""
 "El editor de características te permite eliminar elementos de la pantalla "
 "de edición de entradas."
 
-#: includes/features/editor-features.php:249
+#: includes/features/editor-features.php:258
 msgid "How to use Editor Features"
 msgstr "Cómo utilizar el editor de características"
 
@@ -3217,7 +3270,7 @@ msgid "You do not have permission to manage frontend features."
 msgstr "No tienes permisos para gestionar las características de la vista pública."
 
 #: includes/features/frontend-features/frontend-features-action.php:58
-#: includes/features/frontend-features/frontend-features-ui.php:151
+#: includes/features/frontend-features/frontend-features-ui.php:153
 msgid "All fields are required."
 msgstr "Todos los campos son obligatorios."
 
@@ -3307,23 +3360,23 @@ msgstr "Esto solo se mostrará aquí en el área de administración de WordPress
 msgid "Features:"
 msgstr "Características:"
 
-#: includes/features/frontend-features/frontend-features-ui.php:73
+#: includes/features/frontend-features/frontend-features-ui.php:74
 msgid "Hide IDs or Classes"
 msgstr "Oculta ID o clases"
 
-#: includes/features/frontend-features/frontend-features-ui.php:74
+#: includes/features/frontend-features/frontend-features-ui.php:75
 msgid "Add Custom CSS"
 msgstr "Añadir CSS personalizado"
 
-#: includes/features/frontend-features/frontend-features-ui.php:75
+#: includes/features/frontend-features/frontend-features-ui.php:76
 msgid "Add Body Class"
 msgstr "Añadir clase de cuerpo"
 
-#: includes/features/frontend-features/frontend-features-ui.php:79
+#: includes/features/frontend-features/frontend-features-ui.php:80
 msgid "IDs or classes to hide"
 msgstr "IDs o clases a ocultar"
 
-#: includes/features/frontend-features/frontend-features-ui.php:81
+#: includes/features/frontend-features/frontend-features-ui.php:82
 msgid ""
 "Enter IDs or classes to hide. Separate multiple values with a comma "
 "(.custom-item-one, .custom-item-two, #new-item-id)."
@@ -3331,12 +3384,12 @@ msgstr ""
 "Introduce los IDs o clases a ocultar. Separa los valores múltiples con una "
 "coma (.custom-item-one, .custom-item-two, #new-item-id)."
 
-#: includes/features/frontend-features/frontend-features-ui.php:87
-#: includes/features/frontend-features/frontend-features-ui.php:231
+#: includes/features/frontend-features/frontend-features-ui.php:88
+#: includes/features/frontend-features/frontend-features-ui.php:233
 msgid "Custom CSS"
 msgstr "CSS personalizado"
 
-#: includes/features/frontend-features/frontend-features-ui.php:92
+#: includes/features/frontend-features/frontend-features-ui.php:93
 msgid ""
 "Enter custom CSS to be added to frontend pages. Examples: .custom-style-1 { "
 "color: red; } #custom-header { background: red; } "
@@ -3345,29 +3398,29 @@ msgstr ""
 "pública. Ejemplos: .custom-style-1 { color: red; } #custom-header { "
 "background: red; } "
 
-#: includes/features/frontend-features/frontend-features-ui.php:96
+#: includes/features/frontend-features/frontend-features-ui.php:97
 msgid "Body classes"
 msgstr "Clases de body"
 
-#: includes/features/frontend-features/frontend-features-ui.php:98
+#: includes/features/frontend-features/frontend-features-ui.php:99
 msgid "Enter classes to add the body HTML. Do not include the . before the HTML."
 msgstr ""
 "Introduce las clases para añadir el body HTML. No incluye el «.» antes del "
 "HTML."
 
-#: includes/features/frontend-features/frontend-features-ui.php:99
+#: includes/features/frontend-features/frontend-features-ui.php:100
 msgid "Separate multiple values with a space (custom-style-one custom-style-two)."
 msgstr ""
 "Separa los valores múltiples con un espacio (estilo-personalizado-uno "
 "estilo-personalizado-dos)."
 
-#: includes/features/frontend-features/frontend-features-ui.php:100
+#: includes/features/frontend-features/frontend-features-ui.php:101
 msgid "You can add the CSS for your classes by clicking \"Add Custom CSS\"."
 msgstr ""
 "Puedes añadir el CSS para tus clases haciendo clic en «Añadir CSS "
 "personalizado»."
 
-#: includes/features/frontend-features/frontend-features-ui.php:101
+#: includes/features/frontend-features/frontend-features-ui.php:102
 msgid ""
 "Enter classes that should be added to the body HTML. Separate multiple "
 "values with a space (custom-item-one custom-item-two)."
@@ -3376,50 +3429,56 @@ msgstr ""
 "múltiples con un espacio ( elemento-personalizado-uno "
 "elemento-personalizado-dos)."
 
-#: includes/features/frontend-features/frontend-features-ui.php:109
+#: includes/features/frontend-features/frontend-features-ui.php:110
 msgid "Load on page types:"
 msgstr "Subir los tipos de página:"
 
-#: includes/features/frontend-features/frontend-features-ui.php:116
+#: includes/features/frontend-features/frontend-features-ui.php:118
 msgid "Whole Site"
 msgstr "Sitio completo"
 
-#: includes/features/frontend-features/frontend-features-ui.php:117
+#: includes/features/frontend-features/frontend-features-ui.php:119
 msgid "Selected Pages"
 msgstr "Páginas seleccionadas"
 
-#: includes/features/frontend-features/frontend-features-ui.php:125
+#: includes/features/frontend-features/frontend-features-ui.php:127
 msgid "This feature will be added to all pages."
 msgstr "Esta característica se añadirá a todas las páginas."
 
-#: includes/features/frontend-features/frontend-features-ui.php:133
+#: includes/features/frontend-features/frontend-features-ui.php:135
 msgid "Add post metabox:"
 msgstr "Añadir caja meta de entrada:"
 
-#: includes/features/frontend-features/frontend-features-ui.php:148
+#: includes/features/frontend-features/frontend-features-ui.php:150
 msgid "Cancel Edit"
 msgstr "Cancelar edición"
 
-#: includes/features/frontend-features/frontend-features-ui.php:152
-#: includes/features/frontend-features/frontend-features-ui.php:155
+#: includes/features/frontend-features/frontend-features-ui.php:154
+#: includes/features/frontend-features/frontend-features-ui.php:157
 #: includes/features/restrict-editor-features.php:47
 #: includes/roles/roles.php:10
 msgid "Add New"
 msgstr "Añadir nuevo"
 
-#: includes/features/frontend-features/frontend-features-ui.php:153
+#: includes/features/frontend-features/frontend-features-ui.php:155
 msgid "Save Edit"
 msgstr "Guardar edición"
 
-#: includes/features/frontend-features/frontend-features-ui.php:221
+#: includes/features/frontend-features/frontend-features-ui.php:160
+#. translators: %s: frontend feature title
+#, php-format
+msgid "%s deleted."
+msgstr "%s eliminado."
+
+#: includes/features/frontend-features/frontend-features-ui.php:223
 msgid "Hidden IDs or Classes"
 msgstr "ID o clases ocultas"
 
-#: includes/features/frontend-features/frontend-features-ui.php:226
+#: includes/features/frontend-features/frontend-features-ui.php:228
 msgid "Body Class"
 msgstr "Clase de cuerpo"
 
-#: includes/features/frontend-features/frontend-features-ui.php:248
+#: includes/features/frontend-features/frontend-features-ui.php:250
 msgid "Post Type Metabox"
 msgstr "Caja meta de tipo de contenido"
 
@@ -3449,7 +3508,12 @@ msgstr "Cómo utilizar las características de la vista pública"
 msgid "Navigation Menu Restrictions"
 msgstr "Restricciones del menú de navegación"
 
-#: includes/features/nav-menus.php:276
+#: includes/features/nav-menus.php:257
+#, php-format
+msgid "Toggle %s submenu"
+msgstr "Mostrar u ocultar el submenú %s"
+
+#: includes/features/nav-menus.php:288
 msgid ""
 "There are no frontend menu links. To control access to navigation menus, "
 "please add menu links."
@@ -3457,14 +3521,14 @@ msgstr ""
 "No hay enlaces de menú en la vista pública. Para controlar el acceso a los "
 "menús de navegación, añade enlaces al menú."
 
-#: includes/features/nav-menus.php:302
+#: includes/features/nav-menus.php:314
 #: includes/functions-admin.php:469
 msgid "Navigation Menus allows you to block access to frontend menu links."
 msgstr ""
 "Los menús de navegación te permiten bloquear el acceso a enlaces del menú "
 "en la vista pública."
 
-#: includes/features/nav-menus.php:310
+#: includes/features/nav-menus.php:322
 msgid "How to use Navigation Menus"
 msgstr "Cómo usar los menús de navigación"
 
@@ -3484,40 +3548,54 @@ msgstr ""
 "No hay usuarios con este perfil. Por favor, elige un perfil que tenga "
 "usuarios y que pueda acceder a la pantalla de «Perfil»."
 
-#: includes/features/profile-features.php:244
+#: includes/features/profile-features.php:188
+#: includes/features/profile-features.php:222
+#. translators: %s: profile item name
+#, php-format
+msgid "Move %s up"
+msgstr "Subir %s"
+
+#: includes/features/profile-features.php:192
+#: includes/features/profile-features.php:226
+#. translators: %s: profile item name
+#, php-format
+msgid "Move %s down"
+msgstr "Bajar %s"
+
+#: includes/features/profile-features.php:267
 msgid "Allow PublishPress to find profile items for this role."
 msgstr "Permite a PublishPress encontrar elementos de perfil para este perfil."
 
-#: includes/features/profile-features.php:245
+#: includes/features/profile-features.php:268
 msgid "Find profile items for this role"
 msgstr "Buscar elementos de perfil para este perfil"
 
-#: includes/features/profile-features.php:246
+#: includes/features/profile-features.php:269
 #, php-format
 msgid "The %s role is not enabled for editing. The Find button is disabled."
 msgstr ""
 "El perfil %s no está activado para la edición. El botón «Buscar» está "
 "desactivado."
 
-#: includes/features/profile-features.php:247
+#: includes/features/profile-features.php:270
 #, php-format
 msgid "This feature will test the \"Profile\" screen as a user in the %s role."
 msgstr ""
 "Esta característica probará la pantalla «Perfil» como usuario con el perfil "
 "%s."
 
-#: includes/features/profile-features.php:249
+#: includes/features/profile-features.php:272
 msgid "Refresh Profile Features"
 msgstr "Actualiza las características del perfil"
 
-#: includes/features/profile-features.php:254
+#: includes/features/profile-features.php:277
 #: includes/functions-admin.php:454
 msgid "Profile Features allows you to remove elements from the Profile screen."
 msgstr ""
 "Las características del perfil te permiten eliminar elementos de la "
 "pantalla del perfil."
 
-#: includes/features/profile-features.php:262
+#: includes/features/profile-features.php:285
 msgid "How to use Profile Features"
 msgstr "Cómo usar las características del perfil"
 
@@ -3892,7 +3970,7 @@ msgstr "El perfil seleccionado no es editable."
 
 #: includes/handler.php:108
 msgid "You do not have permission to grant this capability."
-msgstr "No tienes permiso para conceder esta capacidad."
+msgstr "No tienes permisos para conceder esta capacidad."
 
 #: includes/handler.php:130
 msgid "Incorrect capability name."
@@ -3927,6 +4005,70 @@ msgstr ""
 #: includes/handler.php:381
 msgid "Choose an existing role and a synchronization operation."
 msgstr "Elige un perfil existente y una operación de sincronización."
+
+#: includes/hub-usage.php:78
+#. translators: %d: Number of roles.
+#, php-format
+msgid "%d registered role"
+msgid_plural "%d registered roles"
+msgstr[0] "%d rol registrado"
+msgstr[1] "%d roles registrados"
+
+#: includes/hub-usage.php:84
+#. translators: %d: Number of editor restrictions.
+#, php-format
+msgid "%d editor restriction configuration"
+msgid_plural "%d editor restriction configurations"
+msgstr[0] "%d configuración de restricciones del editor"
+msgstr[1] "%d configuraciones de restricciones del editor"
+
+#: includes/hub-usage.php:90
+#. translators: %d: Number of admin features.
+#, php-format
+msgid "%d role with admin feature restrictions"
+msgid_plural "%d roles with admin feature restrictions"
+msgstr[0] "%d rol con restricciones de funciones de admin"
+msgstr[1] "%d roles con restricciones de funciones de admin"
+
+#: includes/hub-usage.php:96
+#. translators: %d: Number of frontend features.
+#, php-format
+msgid "%d role with frontend feature restrictions"
+msgid_plural "%d roles with frontend feature restrictions"
+msgstr[0] "%d rol con restricciones de funciones de la interfaz"
+msgstr[1] "%d roles con restricciones de funciones de la interfaz"
+
+#: includes/hub-usage.php:102
+#. translators: %d: Number of profile features.
+#, php-format
+msgid "%d role with profile feature restrictions"
+msgid_plural "%d roles with profile feature restrictions"
+msgstr[0] "%d rol con restricciones de funciones del perfil"
+msgstr[1] "%d roles con restricciones de funciones del perfil"
+
+#: includes/hub-usage.php:108
+#. translators: %d: Number of admin menus.
+#, php-format
+msgid "%d role with admin menu restrictions"
+msgid_plural "%d roles with admin menu restrictions"
+msgstr[0] "%d rol con restricciones del menú de admin"
+msgstr[1] "%d roles con restricciones del menú de admin"
+
+#: includes/hub-usage.php:114
+#. translators: %d: Number of nav menus.
+#, php-format
+msgid "%d role with navigation menu restrictions"
+msgid_plural "%d roles with navigation menu restrictions"
+msgstr[0] "%d rol con restricciones del menú de navegación"
+msgstr[1] "%d roles con restricciones del menú de navegación"
+
+#: includes/hub-usage.php:120
+#. translators: %d: Number of redirects.
+#, php-format
+msgid "%d role with redirect settings"
+msgid_plural "%d roles with redirect settings"
+msgstr[0] "%d rol con ajustes de redirección"
+msgstr[1] "%d roles con ajustes de redirección"
 
 #: includes/manager.php:251
 msgid "This capability is explicitly negated. Click to add/remove normally."
@@ -4026,7 +4168,7 @@ msgstr "No tienes permisos para gestionar el editor de características."
 
 #: includes/manager.php:663
 msgid "You do not have permission to manage editor features for this role."
-msgstr "No tienes permiso para gestionar las funciones del editor de este perfil."
+msgstr "No tienes permisos para gestionar las funciones del editor de este perfil."
 
 #: includes/manager.php:736
 #: includes/manager.php:758
@@ -4037,11 +4179,11 @@ msgstr "No tienes permisos para gestionar características de administración."
 
 #: includes/manager.php:817
 msgid "You do not have permission to save these settings."
-msgstr "No tienes permiso para guardar estos ajustes."
+msgstr "No tienes permisos para guardar estos ajustes."
 
 #: includes/manager.php:823
 msgid "You do not have permission to save settings for this role."
-msgstr "No tienes permiso para guardar los ajustes de este perfil."
+msgstr "No tienes permisos para guardar los ajustes de este perfil."
 
 #: includes/manager.php:1021
 #: includes/manager.php:1039
@@ -4050,7 +4192,7 @@ msgstr "No tienes permiso para gestionar las características del perfil."
 
 #: includes/manager.php:1026
 msgid "You do not have permission to manage profile features for this role."
-msgstr "No tienes permiso para gestionar las funciones del perfil de este rol."
+msgstr "No tienes permisos para gestionar las funciones de perfil de este perfil."
 
 #: includes/manager.php:1104
 msgid "You do not have permission to manage redirect."
@@ -4113,9 +4255,9 @@ msgid ""
 "Profile items could not be detected because users in this role are blocked "
 "from the admin area by the Block Dashboard Access option."
 msgstr ""
-"No se han podido detectar los elementos del perfil porque los usuarios de "
-"este rol tienen bloqueado el acceso al área de admin mediante la opción "
-"«Bloquear acceso al dashboard»."
+"No se han podido detectar los elementos de perfil porque los usuarios de "
+"este perfil tienen bloqueada el área de administración por la opción "
+"Bloquear el acceso al escritorio."
 
 #: includes/manager.php:1853
 #, php-format
@@ -4124,7 +4266,7 @@ msgstr "Si te gusta %s, por favor déjanos una valoración de %s. ¡Gracias!"
 
 #: includes/manager.php:1855
 msgid "five-star"
-msgstr "cinco estrellas"
+msgstr "de cinco estrellas"
 
 #: includes/manager.php:1864
 msgid "About PublishPress Capabilities"
@@ -4152,7 +4294,7 @@ msgstr "Contacto"
 
 #: includes/mcp/ability-registry.php:41
 msgid "Use the exact input types shown in discovery."
-msgstr "Usa los tipos de entrada exactos que se muestran en el descubrimiento."
+msgstr "Usa los tipos de entrada exactos que muestra la detección."
 
 #: includes/mcp/ability-registry.php:77
 msgid "List capabilities"
@@ -4163,21 +4305,20 @@ msgid ""
 "List known role, post-type and taxonomy capabilities, optionally filtered "
 "by name."
 msgstr ""
-"Lista las capacidades conocidas de roles, tipos de contenido y taxonomías, "
-"con la opción de filtrarlas por nombre."
+"Lista las capacidades conocidas de perfiles, tipos de contenido y "
+"taxonomías, opcionalmente filtradas por nombre."
 
 #: includes/mcp/ability-registry.php:86
 msgid "Compare roles"
-msgstr "Comparar roles"
+msgstr "Comparar perfiles"
 
 #: includes/mcp/ability-registry.php:87
 msgid ""
 "Compare stored role grants and denials. Null means a capability is absent, "
 "false means explicitly denied."
 msgstr ""
-"Compara las concesiones y denegaciones de roles almacenadas. Null significa "
-"que una capacidad no está presente; false significa que se ha denegado "
-"explícitamente."
+"Compara las concesiones y denegaciones guardadas de los perfiles. Null "
+"significa que la capacidad no está; false, que está denegada explícitamente."
 
 #: includes/mcp/ability-registry.php:95
 msgid "Create role"
@@ -4189,9 +4330,9 @@ msgid ""
 "overwrite an existing role. Use update-role-capabilities for grants. MCP "
 "refuses copying administrator-level capabilities."
 msgstr ""
-"Crea un rol vacío o copia las capacidades de source_role. No sobrescribe un "
-"rol existente. Usa update-role-capabilities para conceder capacidades. MCP "
-"impide copiar capacidades de nivel de administrador."
+"Crea un perfil vacío o copia las capacidades de source_role. No sobrescribe "
+"un perfil existente. Usa update-role-capabilities para las concesiones. MCP "
+"rechaza copiar capacidades de nivel administrador."
 
 #: includes/mcp/ability-registry.php:106
 msgid "Rename role"
@@ -4202,8 +4343,8 @@ msgid ""
 "Change a role display name while retaining its slug, users, settings and "
 "capabilities."
 msgstr ""
-"Cambia el nombre visible de un rol y conserva su slug, usuarios, ajustes y "
-"capacidades."
+"Cambia el nombre visible de un perfil conservando su slug, sus usuarios, "
+"ajustes y capacidades."
 
 #: includes/mcp/ability-registry.php:116
 #: includes/roles/class/class-pp-roles-admin.php:259
@@ -4215,13 +4356,13 @@ msgid ""
 "Delete a custom editable role. Existing users with no remaining role move "
 "to the site default. System/default/own roles are protected."
 msgstr ""
-"Elimina un rol personalizado editable. Los usuarios existentes que se "
-"queden sin ningún rol pasarán al rol predeterminado del sitio. Los roles "
-"del sistema, predeterminados y propios están protegidos."
+"Borra un perfil personalizado editable. Los usuarios existentes sin ningún "
+"otro perfil pasan al perfil por defecto del sitio. Los perfiles del "
+"sistema, el perfil por defecto y tu propio perfil están protegidos."
 
 #: includes/mcp/ability-registry.php:127
 msgid "Update role capabilities"
-msgstr "Actualizar capacidades del rol"
+msgstr "Actualizar capacidades de perfil"
 
 #: includes/mcp/ability-registry.php:128
 msgid ""
@@ -4230,36 +4371,36 @@ msgid ""
 "saving. Changes are validated before writes. MCP refuses new "
 "administrator-level grants, including in dry runs."
 msgstr ""
-"Aplica cambios a las capacidades: grant=true las concede, deny=false las "
-"deniega y remove las elimina. Las capacidades no mencionadas permanecen sin "
-"cambios. Usa dry_run para revisar el antes y el después sin guardar. Los "
-"cambios se validan antes de aplicarse. MCP impide nuevas concesiones de "
-"nivel de administrador, incluso en ejecuciones de prueba."
+"Actualiza capacidades: grant=true, deny=false, remove=unset. Las "
+"capacidades no mencionadas no cambian. Usa dry_run para revisar el antes y "
+"el después sin guardar. Los cambios se validan antes de escribir. MCP "
+"rechaza nuevas concesiones de nivel administrador, también en las "
+"simulaciones."
 
 #: includes/mcp/ability-registry.php:146
 msgid "Get role options"
-msgstr "Obtener opciones del rol"
+msgstr "Obtener opciones de perfil"
 
 #: includes/mcp/ability-registry.php:147
 msgid ""
 "Read role editor preference, login/dashboard access and assignment "
 "disabling settings."
 msgstr ""
-"Consulta las preferencias del editor de roles, el acceso al inicio de "
-"sesión y al dashboard, y los ajustes para desactivar la asignación."
+"Lee la preferencia de editor del perfil, el acceso al escritorio y los "
+"ajustes de desactivación de asignación de perfiles."
 
 #: includes/mcp/ability-registry.php:155
 msgid "Update role options"
-msgstr "Actualizar opciones del rol"
+msgstr "Actualizar opciones de perfil"
 
 #: includes/mcp/ability-registry.php:156
 msgid ""
 "Patch role options without changing capabilities. "
 "Administrator/default/own-role lockout protections apply."
 msgstr ""
-"Aplica cambios a las opciones del rol sin modificar sus capacidades. Se "
-"aplican protecciones contra el bloqueo del administrador, del rol "
-"predeterminado y del rol propio."
+"Actualiza las opciones de perfil sin cambiar capacidades. Se aplican las "
+"protecciones contra bloqueo del administrador, del perfil por defecto y del "
+"propio perfil."
 
 #: includes/mcp/ability-registry.php:189
 msgid "List features"
@@ -4270,24 +4411,24 @@ msgid ""
 "Discover all Capabilities menus, enabled states, permission names and "
 "supported configuration fields."
 msgstr ""
-"Descubre todos los menús de Capabilities, los estados de activación, los "
+"Detecta todos los menús de Capacidades, sus estados de activación, los "
 "nombres de permisos y los campos de configuración compatibles."
 
 #: includes/mcp/ability-registry.php:198
 msgid "Set feature enabled"
-msgstr "Activar función"
+msgstr "Establecer función activada"
 
 #: includes/mcp/ability-registry.php:199
 msgid ""
 "Enable or disable a Capabilities dashboard feature on this site. Disabled "
 "features reject their configuration actions."
 msgstr ""
-"Activa o desactiva una función del dashboard de Capabilities en este sitio. "
-"Las funciones desactivadas rechazan las acciones de configuración."
+"Activa o desactiva una función del escritorio de Capacidades en este sitio. "
+"Las funciones desactivadas rechazan sus acciones de configuración."
 
 #: includes/mcp/ability-registry.php:208
 msgid "Get feature choices"
-msgstr "Obtener opciones de la función"
+msgstr "Obtener opciones de función"
 
 #: includes/mcp/ability-registry.php:209
 msgid ""
@@ -4295,15 +4436,15 @@ msgid ""
 "elements, menu snapshots with exact restriction_value identifiers, "
 "navigation items or admin style templates. Does not capture new browser UI."
 msgstr ""
-"Descubre los elementos existentes del editor y del admin, los elementos "
-"capturados del perfil y del frontend, las instantáneas de menús con "
-"identificadores restriction_value exactos, los elementos de navegación o "
-"las plantillas de estilo del admin. No captura elementos nuevos de la "
+"Detecta los elementos existentes del editor o de administración, los "
+"elementos de perfil o de la vista pública capturados, las instantáneas de "
+"menús con sus identificadores restriction_value exactos, los elementos de "
+"navegación o las plantillas de estilo de administración. No captura nueva "
 "interfaz del navegador."
 
 #: includes/mcp/ability-registry.php:217
 msgid "Get feature settings"
-msgstr "Obtener ajustes de la función"
+msgstr "Obtener ajustes de función"
 
 #: includes/mcp/ability-registry.php:218
 msgid ""
@@ -4312,12 +4453,12 @@ msgid ""
 "ppc_users."
 msgstr ""
 "Lee los ajustes de un perfil para una función activada. Las restricciones "
-"del editor son específicas de post_type y editor. La navegación también "
-"admite ppc_guest y ppc_users."
+"del editor son específicas de post_type y editor. Navegación también admite "
+"ppc_guest y ppc_users."
 
 #: includes/mcp/ability-registry.php:232
 msgid "Update feature settings"
-msgstr "Actualizar ajustes de la función"
+msgstr "Actualizar ajustes de función"
 
 #: includes/mcp/ability-registry.php:233
 msgid ""
@@ -4327,24 +4468,24 @@ msgid ""
 "For admin-menus, first get-feature-choices and use discovery "
 "restriction_value identifiers. New unknown menu identifiers are rejected."
 msgstr ""
-"Aplica un parche a los ajustes de una función para un perfil. Los campos de "
-"lista sustituyen sus listas; los campos no mencionados y los demás perfiles "
-"no se modifican. dry_run valida y devuelve los valores propuestos sin "
-"guardarlos. Descubre los campos con list-features. Para admin-menus, "
-"primero usa get-feature-choices y los identificadores restriction_value "
-"detectados. Se rechazan los identificadores de menú nuevos y desconocidos."
+"Actualiza los ajustes de función de un perfil. Los campos de lista "
+"sustituyen sus listas; los campos no mencionados y los demás perfiles no "
+"cambian. dry_run valida y devuelve los valores propuestos sin guardar. "
+"Descubre los campos con list-features. Para admin-menus, usa primero "
+"get-feature-choices y los identificadores restriction_value de la "
+"detección. Los identificadores de menú desconocidos se rechazan."
 
 #: includes/mcp/ability-registry.php:246
 msgid "Bulk update feature settings"
-msgstr "Actualizar ajustes de funciones en bloque"
+msgstr "Actualizar en lote los ajustes de función"
 
 #: includes/mcp/ability-registry.php:247
 msgid ""
 "Apply the same feature settings to multiple roles, validating all targets "
 "before writing. dry_run returns proposed settings only."
 msgstr ""
-"Aplica los mismos ajustes de función a varios perfiles y valida todos los "
-"destinos antes de escribir. dry_run solo devuelve los ajustes propuestos."
+"Aplica los mismos ajustes de función a varios perfiles, validando todos los "
+"destinos antes de escribir. dry_run devuelve solo los ajustes propuestos."
 
 #: includes/mcp/ability-registry.php:256
 msgid "Get plugin settings"
@@ -4357,10 +4498,11 @@ msgid ""
 "Editor Features > Show private post types, Capabilities visibility, User "
 "Testing, Admin Menus and Pro settings."
 msgstr ""
-"Lee Capabilities > Settings y las descripciones de los ajustes compatibles. "
-"Incluye Roles > Multiples roles en Add New User y User Edit (Edit User), "
-"Editor Features > Show private post types, la visibilidad de Capabilities, "
-"User Testing, Admin Menus y los ajustes Pro."
+"Lee Capacidades > Ajustes y las descripciones de los ajustes compatibles. "
+"Incluye Perfiles > Varios perfiles en Añadir nuevo usuario y en Editar "
+"usuario, Funciones del editor > Mostrar tipos de contenido privados, la "
+"visibilidad de Capacidades, Pruebas de usuario, Menús de administración y "
+"los ajustes de Pro."
 
 #: includes/mcp/ability-registry.php:265
 msgid "Update plugin settings"
@@ -4375,24 +4517,24 @@ msgid ""
 "the requested field. This saves individual settings, unlike "
 "set-feature-enabled which toggles whole screens."
 msgstr ""
-"Activa, desactiva o actualiza las opciones de Capabilities > Settings. "
-"Admite varios perfiles en Add New User o User Edit (Edit User), Show "
-"private post types en Editor Features o Capabilities, User Testing y los "
-"ajustes de Admin Menus. Lee get-plugin-settings para identificar el campo "
-"exacto. Cambia solo el campo solicitado. Esto guarda ajustes individuales, "
-"a diferencia de set-feature-enabled, que activa o desactiva pantallas "
-"completas."
+"Activa, desactiva o actualiza las opciones de Capacidades > Ajustes. Admite "
+"varios perfiles en Añadir nuevo usuario o en Editar usuario, Mostrar tipos "
+"de contenido privados en Funciones del editor o en Capacidades, y los "
+"ajustes de Pruebas de usuario y Menús de administración. Lee "
+"get-plugin-settings para identificar el campo exacto. Cambia solo el campo "
+"solicitado. Esto guarda ajustes individuales, a diferencia de "
+"set-feature-enabled, que activa o desactiva pantallas completas."
 
 #: includes/mcp/ability-registry.php:283
 msgid "List backups"
-msgstr "Mostrar copias de seguridad"
+msgstr "Listar copias de seguridad"
 
 #: includes/mcp/ability-registry.php:284
 msgid ""
 "List saved manual, initial and automatic Capabilities role backups. Returns "
 "identifiers for restore-backup."
 msgstr ""
-"Muestra las copias de seguridad guardadas de los perfiles de Capabilities: "
+"Lista las copias de seguridad guardadas de perfiles de Capacidades: "
 "manuales, iniciales y automáticas. Devuelve los identificadores para "
 "restore-backup."
 
@@ -4405,9 +4547,8 @@ msgid ""
 "Save the current roles and plugin feature settings using the existing "
 "manual backup format. Replaces the last manual backup."
 msgstr ""
-"Guarda los perfiles actuales y los ajustes de funciones del plugin con el "
-"formato de copia de seguridad manual existente. Sustituye la última copia "
-"de seguridad manual."
+"Guarda los perfiles actuales y los ajustes de función del plugin con el "
+"formato de copia manual existente. Sustituye la última copia manual."
 
 #: includes/mcp/ability-registry.php:303
 msgid "Restore backup"
@@ -4418,10 +4559,9 @@ msgid ""
 "Restore a listed backup. Manual backups include feature settings; "
 "initial/automatic backups restore roles. Use dry_run before applying."
 msgstr ""
-"Restaurar una copia de seguridad de la lista. Las copias de seguridad "
-"manuales incluyen los ajustes de las funciones; las copias "
-"iniciales/automáticas restauran los roles. Usa dry_run antes de aplicar los "
-"cambios."
+"Restaura una copia de seguridad de la lista. Las copias manuales incluyen "
+"los ajustes de función; las iniciales o automáticas restauran perfiles. Usa "
+"dry_run antes de aplicar."
 
 #: includes/mcp/ability-registry.php:313
 msgid "Export configuration"
@@ -4434,11 +4574,11 @@ msgid ""
 "optionally filters user_roles by role slug. Contains permission "
 "configuration, not password secrets."
 msgstr ""
-"Exportar la configuración propiedad del plugin en el mismo formato de lista "
-"permitida que se usa en la pantalla Copia de seguridad. Devuelve "
-"available_sections para permitir una exportación selectiva y, "
-"opcionalmente, filtra user_roles por slug de rol. Incluye la configuración "
-"de permisos, no las contraseñas."
+"Exporta la configuración propia del plugin en el mismo formato de lista "
+"blanca que usa la pantalla de Copia de seguridad. Devuelve "
+"available_sections para la exportación selectiva y, opcionalmente, filtra "
+"user_roles por slug de perfil. Contiene la configuración de permisos, no "
+"secretos de contraseñas."
 
 #: includes/mcp/ability-registry.php:323
 msgid "Import configuration"
@@ -4450,14 +4590,14 @@ msgid ""
 "validators. Reject unsupported entries before writing; dry_run validates "
 "without saving. MCP rejects new administrator-level grants."
 msgstr ""
-"Validar e importar una exportación de configuración usando los validadores "
-"de copias de seguridad existentes. Rechaza las entradas no compatibles "
-"antes de escribir; dry_run valida sin guardar. MCP rechaza las nuevas "
-"concesiones de permisos de nivel de administrador."
+"Valida e importa una exportación de configuración con los validadores de "
+"copias de seguridad existentes. Rechaza los elementos no compatibles antes "
+"de escribir; dry_run valida sin guardar. MCP rechaza las nuevas concesiones "
+"de nivel administrador."
 
 #: includes/mcp/ability-registry.php:344
 msgid "Save interface element"
-msgstr "Guardar elemento de interfaz"
+msgstr "Guardar elemento de la interfaz"
 
 #: includes/mcp/ability-registry.php:345
 msgid ""
@@ -4465,35 +4605,34 @@ msgid ""
 "element. Does not enable it for a role; use update-feature-settings "
 "afterwards."
 msgstr ""
-"Crear o actualizar un selector de perfiles o un elemento de "
-"selector/CSS/clase del body del frontend. No lo activa para ningún rol; usa "
-"update-feature-settings después."
+"Crea o actualiza un selector de perfil o un elemento de selector, CSS o "
+"clase de body de la vista pública. No lo activa para un perfil; después usa "
+"update-feature-settings."
 
 #: includes/mcp/ability-registry.php:363
 msgid "Delete interface element"
-msgstr "Eliminar elemento de interfaz"
+msgstr "Borrar elemento de la interfaz"
 
 #: includes/mcp/ability-registry.php:364
 msgid ""
 "Delete a profile/frontend element and remove its saved restriction "
 "references."
 msgstr ""
-"Eliminar un elemento de perfil/frontend y quitar las referencias guardadas "
-"a sus restricciones."
+"Borra un elemento de perfil o de la vista pública y quita sus referencias "
+"de restricción guardadas."
 
 #: includes/mcp/ability-registry.php:374
 msgid "Update admin menu presentation"
-msgstr "Actualizar la presentación del menú de administración"
+msgstr "Actualizar presentación de los menús de administración"
 
 #: includes/mcp/ability-registry.php:375
 msgid ""
 "Rename menus for a role, set global menu/submenu ordering, update menu UI "
 "settings, or reset custom presentation. This does not change capabilities."
 msgstr ""
-"Cambiar el nombre de los menús para un rol, establecer el orden global de "
-"los menús/submenús, actualizar los ajustes de la interfaz de usuario de los "
-"menús o restablecer la presentación personalizada. Esto no cambia las "
-"capacidades."
+"Cambia el nombre de los menús de un perfil, establece el orden global de "
+"menús y submenús, actualiza los ajustes de la interfaz de menús o "
+"restablece la presentación personalizada. No cambia las capacidades."
 
 #: includes/mcp/ability-registry.php:394
 msgid "Save admin style"
@@ -4504,25 +4643,25 @@ msgid ""
 "Create/update a named custom admin color style using existing sanitizers "
 "and CSS generation. Free supports one custom style; Pro supports multiple."
 msgstr ""
-"Crear/actualizar un estilo de color de administración personalizado con "
-"nombre usando los sanitizadores y la generación de CSS existentes. La "
-"versión gratuita admite un estilo personalizado; Pro admite varios."
+"Crea o actualiza un estilo de color de administración personalizado con "
+"nombre, usando los sanitizadores y la generación de CSS existentes. La "
+"versión gratuita admite un estilo personalizado; Pro, varios."
 
 #: includes/mcp/ability-registry.php:409
 msgid "Delete admin style"
-msgstr "Eliminar estilo de administración"
+msgstr "Borrar estilo de administración"
 
 #: includes/mcp/ability-registry.php:410
 msgid ""
 "Delete a custom admin style and its generated CSS. Roles using it return to "
 "the default color scheme."
 msgstr ""
-"Eliminar un estilo de administración personalizado y su CSS generado. Los "
-"roles que lo usen volverán a la combinación de colores predeterminada."
+"Borra un estilo de administración personalizado y su CSS generado. Los "
+"perfiles que lo usan vuelven al esquema de color por defecto."
 
 #: includes/mcp/ability-registry.php:424
 msgid "List application password scopes"
-msgstr "Listar ámbitos de contraseñas de aplicación"
+msgstr "Listar alcances de contraseñas de aplicación"
 
 #: includes/mcp/ability-registry.php:425
 msgid ""
@@ -4530,14 +4669,14 @@ msgid ""
 "no plaintext passwords or hashes. Requires the application-password "
 "capabilities feature to be enabled."
 msgstr ""
-"Listar los nombres de las contraseñas de aplicación que se pueden gestionar "
-"y las capacidades denegadas. No devuelve contraseñas en texto sin formato "
-"ni hashes. Requiere que la función de capacidades de contraseñas de "
-"aplicación esté activada."
+"Lista los nombres de contraseñas de aplicación gestionables y sus "
+"capacidades denegadas. No devuelve contraseñas en texto plano ni hashes. "
+"Requiere tener activada la función de capacidades de contraseñas de "
+"aplicación."
 
 #: includes/mcp/ability-registry.php:435
 msgid "Update application password scope"
-msgstr "Actualizar ámbito de contraseña de aplicación"
+msgstr "Actualizar alcance de la contraseña de aplicación"
 
 #: includes/mcp/ability-registry.php:436
 msgid ""
@@ -4545,13 +4684,13 @@ msgid ""
 "Restrictions only reduce its user's capabilities; they do not grant "
 "privileges."
 msgstr ""
-"Sustituir la lista de capacidades denegadas de una contraseña de "
+"Sustituye la lista de capacidades denegadas de una contraseña de "
 "aplicación. Las restricciones solo reducen las capacidades de su usuario; "
 "no conceden privilegios."
 
 #: includes/mcp/ability-registry.php:452
 msgid "Update user roles"
-msgstr "Actualizar roles de usuario"
+msgstr "Actualizar perfiles de usuario"
 
 #: includes/mcp/ability-registry.php:453
 msgid ""
@@ -4560,27 +4699,27 @@ msgid ""
 "and supports dry_run. Newly assigned administrator-level roles are refused "
 "by MCP."
 msgstr ""
-"Sustituye los roles asignados a un usuario existente del sitio según las "
-"reglas del formulario de perfil. Requiere que esté habilitada la edición de "
-"varios roles, conserva los roles del foro y admite dry_run. MCP rechaza los "
-"roles de nivel de administrador que se asignen."
+"Sustituye los perfiles asignados a un usuario existente del sitio siguiendo "
+"las reglas del formulario de perfil. Requiere tener activada la edición de "
+"varios perfiles, conserva los perfiles de foro y admite dry_run. MCP "
+"rechaza los perfiles de nivel administrador recién asignados."
 
 #: includes/mcp/ability-registry.php:478
 msgid "Get user capabilities"
-msgstr "Obtener las capacidades del usuario"
+msgstr "Obtener capacidades de usuario"
 
 #: includes/mcp/ability-registry.php:479
 msgid ""
 "Inspect a site member's roles and effective capability values, as on the "
 "User Capabilities screen. No identity switching or user changes."
 msgstr ""
-"Consulta los roles y los valores efectivos de las capacidades de un miembro "
-"del sitio, como en la pantalla «Capacidades del usuario». No cambia la "
-"identidad ni modifica al usuario."
+"Inspecciona los perfiles y los valores efectivos de capacidades de un "
+"miembro del sitio, como en la pantalla Capacidades de usuario. No cambia de "
+"identidad ni modifica usuarios."
 
 #: includes/mcp/ability-registry.php:487
 msgid "Check user capability"
-msgstr "Comprobar la capacidad del usuario"
+msgstr "Comprobar capacidad de usuario"
 
 #: includes/mcp/ability-registry.php:488
 msgid ""
@@ -4588,45 +4727,45 @@ msgid ""
 "WordPress permission filters without impersonating that user or changing "
 "the MCP session."
 msgstr ""
-"Comprueba el permiso efectivo de un usuario, opcionalmente para un ID de "
-"objeto. Aplica los filtros de permisos de WordPress sin suplantar al "
-"usuario ni modificar la sesión de MCP."
+"Prueba el permiso efectivo de un usuario, opcionalmente para un ID de "
+"objeto. Aplica los filtros de permisos de WordPress sin suplantar a ese "
+"usuario ni cambiar la sesión de MCP."
 
 #: includes/mcp/advanced-operations.php:29
 msgid "Choose an editable role for profile capture."
-msgstr "Elige un rol editable para capturar el perfil."
+msgstr "Elige un perfil editable para la captura de perfil."
 
 #: includes/mcp/advanced-operations.php:74
 msgid "A post type or taxonomy does not exist."
-msgstr "El post type o la taxonomy no existen."
+msgstr "No existe el tipo de contenido ni la taxonomía."
 
-#: includes/mcp/advanced-operations.php:130
+#: includes/mcp/advanced-operations.php:123
 msgid "Post not found."
 msgstr "No se ha encontrado la entrada."
 
-#: includes/mcp/advanced-operations.php:136
+#: includes/mcp/advanced-operations.php:129
 msgid "A frontend element does not exist."
-msgstr "El elemento de la interfaz de usuario no existe."
+msgstr "No existe el elemento de la vista pública."
 
-#: includes/mcp/advanced-operations.php:153
+#: includes/mcp/advanced-operations.php:146
 msgid "Invalid menu slug."
-msgstr "Slug del menú no válido."
+msgstr "Slug de menú no válido."
 
-#: includes/mcp/advanced-operations.php:157
+#: includes/mcp/advanced-operations.php:150
 msgid "Custom menu not found."
 msgstr "No se ha encontrado el menú personalizado."
 
-#: includes/mcp/advanced-operations.php:162
+#: includes/mcp/advanced-operations.php:155
 msgid "Title, capability and submenu parent are required."
-msgstr "Se requieren el título, la capacidad y el elemento principal del submenú."
+msgstr "Se necesitan el título, la capacidad y el menú padre del submenú."
 
-#: includes/mcp/advanced-operations.php:165
+#: includes/mcp/advanced-operations.php:158
 msgid "Unsupported menu URL."
 msgstr "URL de menú no compatible."
 
 #: includes/mcp/advanced-registry.php:33
 msgid "Prepare profile capture"
-msgstr "Preparar la captura del perfil"
+msgstr "Preparar captura de perfil"
 
 #: includes/mcp/advanced-registry.php:34
 msgid ""
@@ -4634,38 +4773,38 @@ msgid ""
 "the admin page to visit. Actual DOM capture runs in the browser with its "
 "own authenticated session."
 msgstr ""
-"Activa o desactiva la ventana de captura de perfil existente, de cinco "
-"minutos, y devuelve la página de admin que se debe visitar. La captura real "
-"del DOM se realiza en el navegador con su propia sesión autenticada."
+"Activa o desactiva la ventana de captura de perfil de cinco minutos "
+"existente y devuelve la página de administración que visitar. La captura "
+"real del DOM se ejecuta en el navegador, con su propia sesión de acceso."
 
 #: includes/mcp/advanced-registry.php:46
 msgid "Update admin feature UI settings"
-msgstr "Actualizar la configuración de la interfaz de funciones de admin"
+msgstr "Actualizar ajustes de la interfaz de Funciones de administración"
 
 #: includes/mcp/advanced-registry.php:47
 msgid ""
 "Set the Admin Features hide-submenu preference. This is a global "
 "presentation preference, not a role access rule."
 msgstr ""
-"Establece la preferencia para ocultar submenús en Funciones de admin. Es "
-"una preferencia global de presentación, no una regla de acceso basada en "
-"roles."
+"Establece la preferencia de ocultar submenús de Funciones de "
+"administración. Es una preferencia global de presentación, no una regla de "
+"acceso de perfil."
 
 #: includes/mcp/advanced-registry.php:58
 msgid "Get type capability settings"
-msgstr "Obtener la configuración de capacidades por tipo"
+msgstr "Obtener ajustes de capacidades por tipo"
 
 #: includes/mcp/advanced-registry.php:59
 msgid ""
 "Read type-specific post/taxonomy capability mappings and discover "
 "registered types."
 msgstr ""
-"Lee las asignaciones de capacidades específicas de los post type y las "
-"taxonomy, y descubre los tipos registrados."
+"Lee las asignaciones de capacidades de contenidos y taxonomías por tipo, y "
+"detecta los tipos registrados."
 
 #: includes/mcp/advanced-registry.php:67
 msgid "Update type capability settings"
-msgstr "Actualizar la configuración de capacidades por tipo"
+msgstr "Actualizar ajustes de capacidades por tipo"
 
 #: includes/mcp/advanced-registry.php:68
 msgid ""
@@ -4673,99 +4812,86 @@ msgid ""
 "taxonomies also enable type-specific capabilities. Takes effect on the next "
 "request."
 msgstr ""
-"Aplicar capacidades específicas del tipo y asignaciones detalladas de "
-"taxonomías. Las taxonomías detalladas también habilitan capacidades "
-"específicas del tipo. Los cambios se aplican en la siguiente solicitud."
+"Actualiza las capacidades específicas de cada tipo y la asignación "
+"detallada de taxonomías. Las taxonomías detalladas también activan las "
+"capacidades específicas de cada tipo. Surte efecto en la siguiente petición."
 
 #: includes/mcp/advanced-registry.php:77
 msgid "Set role level"
-msgstr "Establecer el nivel del perfil"
+msgstr "Establecer nivel de perfil"
 
 #: includes/mcp/advanced-registry.php:78
 msgid ""
 "Set a legacy WordPress role level from 0 to 10. Administrator stays at "
 "level 10. dry_run previews capability changes."
 msgstr ""
-"Establece un nivel de perfil heredado de WordPress del 0 al 10. El "
+"Establece un nivel heredado de perfil de WordPress de 0 a 10. El "
 "administrador se mantiene en el nivel 10. dry_run muestra una vista previa "
-"de los cambios en las capacidades."
+"de los cambios de capacidades."
 
 #: includes/mcp/advanced-registry.php:87
-msgid "Reset roles"
-msgstr "Restablecer perfiles"
+msgid "Test user access"
+msgstr "Probar acceso de usuario"
 
 #: includes/mcp/advanced-registry.php:88
-msgid ""
-"Role reset requires the native Backup screen. MCP refuses recovery hooks "
-"that could introduce administrator-level grants."
-msgstr ""
-"Para restablecer perfiles, se necesita la pantalla de copias de seguridad "
-"nativa. MCP rechaza los ganchos de recuperación que podrían conceder "
-"permisos de nivel de administrador."
-
-#: includes/mcp/advanced-registry.php:98
-msgid "Test user access"
-msgstr "Probar el acceso de un usuario"
-
-#: includes/mcp/advanced-registry.php:99
 msgid ""
 "Test an eligible user’s permission through the User Testing access rules "
 "without switching cookies or the MCP identity."
 msgstr ""
-"Prueba los permisos de un usuario apto mediante las reglas de acceso de "
-"User Testing, sin cambiar las cookies ni la identidad de MCP."
+"Prueba el permiso de un usuario elegible según las reglas de acceso de "
+"Pruebas de usuario, sin cambiar cookies ni la identidad de MCP."
 
-#: includes/mcp/advanced-registry.php:113
+#: includes/mcp/advanced-registry.php:102
 msgid "Sync role network"
 msgstr "Sincronizar perfiles en la red"
 
-#: includes/mcp/advanced-registry.php:114
+#: includes/mcp/advanced-registry.php:103
 msgid ""
 "Queue the existing role/capability and option synchronization across "
 "network sites. Requires a main-site network administrator. MCP refuses "
 "synchronization of roles with administrator-level capabilities."
 msgstr ""
-"Encola la sincronización existente de perfiles, capacidades y opciones en "
-"los sitios de la red. Requiere un administrador de red del sitio principal. "
-"MCP rechaza la sincronización de perfiles con capacidades de nivel de "
-"administrador."
+"Pone en cola la sincronización existente de perfiles, capacidades y "
+"opciones entre los sitios de la red. Requiere un administrador de red del "
+"sitio principal. MCP rechaza la sincronización de perfiles con capacidades "
+"de nivel administrador."
 
-#: includes/mcp/advanced-registry.php:135
+#: includes/mcp/advanced-registry.php:124
 msgid "Get post frontend elements"
-msgstr "Obtener los elementos de la interfaz pública de una entrada"
+msgstr "Obtener elementos de la vista pública de la entrada"
 
-#: includes/mcp/advanced-registry.php:136
+#: includes/mcp/advanced-registry.php:125
 msgid ""
 "Read a post’s frontend element overrides (Pro), respecting edit_post "
 "permission."
 msgstr ""
-"Lee las personalizaciones de los elementos de la interfaz pública de una "
-"entrada (Pro), respetando el permiso edit_post."
+"Lee las anulaciones de elementos de la vista pública de una entrada (Pro), "
+"respetando el permiso edit_post."
 
-#: includes/mcp/advanced-registry.php:144
+#: includes/mcp/advanced-registry.php:133
 msgid "Set post frontend elements"
-msgstr "Establecer los elementos de la interfaz pública de una entrada"
+msgstr "Establecer elementos de la vista pública de la entrada"
 
-#: includes/mcp/advanced-registry.php:145
+#: includes/mcp/advanced-registry.php:134
 msgid ""
 "Replace a post’s enabled frontend element overrides (Pro). Empty list "
 "clears them."
 msgstr ""
-"Sustituye las personalizaciones activadas de los elementos de la interfaz "
-"pública de una entrada (Pro). Una lista vacía las elimina."
+"Sustituye las anulaciones de elementos de la vista pública activadas de una "
+"entrada (Pro). Una lista vacía las borra."
 
-#: includes/mcp/advanced-registry.php:154
+#: includes/mcp/advanced-registry.php:143
 msgid "Manage custom admin menu"
-msgstr "Gestionar el menú personalizado de admin"
+msgstr "Gestionar menú de administración personalizado"
 
-#: includes/mcp/advanced-registry.php:155
+#: includes/mcp/advanced-registry.php:144
 msgid ""
 "Create/update/delete a custom admin menu or separator (Pro). Menu data "
 "contains no executable callbacks. Refreshes menu snapshots."
 msgstr ""
-"Crea, actualiza o elimina un menú personalizado de admin o un separador "
-"(Pro). Los datos del menú no contienen funciones de devolución de llamada "
-"ejecutables. Actualiza las instantáneas del menú."
+"Crea, actualiza o borra un menú de administración personalizado o un "
+"separador (Pro). Los datos del menú no contienen callbacks ejecutables. "
+"Actualiza las instantáneas de menús."
 
 #: includes/mcp/backup-operations.php:36
 msgid "Choose section identifiers returned by export discovery."
@@ -4775,15 +4901,15 @@ msgstr ""
 
 #: includes/mcp/backup-operations.php:39
 msgid "Role selection requires the user_roles export section."
-msgstr "Para seleccionar perfiles, se necesita la sección de exportación user_roles."
+msgstr "La selección de perfiles requiere la sección de exportación user_roles."
 
 #: includes/mcp/backup-operations.php:47
 msgid "An export role does not exist."
-msgstr "El perfil de exportación no existe."
+msgstr "No existe el perfil para exportar."
 
 #: includes/mcp/backup-operations.php:97
 msgid "Choose a backup returned by list-backups."
-msgstr "Elige una copia de seguridad devuelta por list-backups."
+msgstr "Elige una copia de seguridad que devuelva list-backups."
 
 #: includes/mcp/backup-operations.php:118
 msgid "Configuration contains an unsupported setting."
@@ -4792,26 +4918,26 @@ msgstr "La configuración contiene un ajuste no compatible."
 #: includes/mcp/backup-operations.php:122
 msgid "You do not have permission to restore or import Admin Menus settings."
 msgstr ""
-"No tienes permiso para restaurar ni importar la configuración de los menús "
-"de admin."
+"No tienes permisos para restaurar ni importar los ajustes de Menús de "
+"administración."
 
 #: includes/mcp/backup-operations.php:124
 msgid "You do not have permission to restore or import these feature settings."
-msgstr ""
-"No tienes permiso para restaurar ni importar la configuración de estas "
-"funciones."
+msgstr "No tienes permisos para restaurar ni importar estos ajustes de función."
 
 #: includes/mcp/backup-operations.php:130
 msgid "Invalid role definitions."
-msgstr "Definiciones de roles no válidas."
+msgstr "Definiciones de perfil no válidas."
 
 #: includes/mcp/backup-operations.php:147
 msgid "The administrator role must retain access to WordPress and Capabilities."
-msgstr "El rol de administrador debe conservar el acceso a WordPress y Capabilities."
+msgstr ""
+"El perfil de administrador debe conservar el acceso a WordPress y a "
+"Capacidades."
 
 #: includes/mcp/backup-operations.php:150
 msgid "Imported roles must include the default role."
-msgstr "Los roles importados deben incluir el rol predeterminado."
+msgstr "Los perfiles importados deben incluir el perfil por defecto."
 
 #: includes/mcp/backup-operations.php:155
 msgid "Invalid configuration value."
@@ -4827,7 +4953,7 @@ msgstr "Acciones proporcionadas por los plugins de PublishPress."
 
 #: includes/mcp/custom-rule-operations.php:57
 msgid "A label and selector or URL are required."
-msgstr "Se necesita una etiqueta y un selector o una URL."
+msgstr "Se necesitan una etiqueta y un selector o una URL."
 
 #: includes/mcp/custom-rule-operations.php:79
 msgid "Custom rule not found."
@@ -4842,9 +4968,9 @@ msgid ""
 "List Pro custom editor selectors, hidden admin elements or blocked URLs, "
 "including the exact restriction values used by feature settings."
 msgstr ""
-"Lista de selectores personalizados del editor Pro, elementos de admin "
-"ocultos o URL bloqueadas, incluidos los valores de restricción exactos que "
-"utilizan los ajustes de las funciones."
+"Lista los selectores de editor personalizados de Pro, los elementos ocultos "
+"del administrador o las URL bloqueadas, con los valores de restricción "
+"exactos que usan los ajustes de función."
 
 #: includes/mcp/custom-rule-operations.php:119
 msgid "Save custom rule"
@@ -4856,19 +4982,19 @@ msgid ""
 "blocked-URL rule. Save its restriction_value in the role feature settings "
 "to enable it."
 msgstr ""
-"Crear o actualizar un selector personalizado del editor Pro, una regla para "
-"ocultar CSS de admin o una regla de URL bloqueada. Guarda su "
-"restriction_value en los ajustes de las funciones del rol para activarla."
+"Crea o actualiza un selector de editor personalizado de Pro, una regla para "
+"ocultar CSS del administrador o una regla de URL bloqueada. Guarda su "
+"restriction_value en los ajustes de función del perfil para activarla."
 
 #: includes/mcp/custom-rule-operations.php:131
 msgid "Delete custom rule"
-msgstr "Eliminar regla personalizada"
+msgstr "Borrar regla personalizada"
 
 #: includes/mcp/custom-rule-operations.php:132
 msgid "Delete a Pro custom restriction rule and its role restriction references."
 msgstr ""
-"Eliminar una regla de restricción personalizada Pro y sus referencias a "
-"restricciones de rol."
+"Borra una regla de restricción personalizada de Pro y sus referencias de "
+"restricción de perfil."
 
 #: includes/mcp/feature-operations.php:82
 msgid "Unknown feature."
@@ -4876,14 +5002,14 @@ msgstr "Función desconocida."
 
 #: includes/mcp/feature-operations.php:90
 msgid "This post type is not available in Editor Features."
-msgstr "Este post type no está disponible en las funciones del editor."
+msgstr "Este tipo de contenido no está disponible en Funciones del editor."
 
 #: includes/mcp/feature-operations.php:104
 #: includes/mcp/role-operations.php:118
 #: includes/mcp/role-operations.php:293
 #: includes/mcp/role-read-abilities.php:121
 msgid "Role not found."
-msgstr "No se ha encontrado el rol."
+msgstr "No se ha encontrado el perfil."
 
 #: includes/mcp/feature-operations.php:145
 #: includes/mcp/interface-operations.php:36
@@ -4893,11 +5019,11 @@ msgstr "No se ha encontrado el rol."
 #: includes/mcp/role-operations.php:218
 #: includes/mcp/role-operations.php:310
 msgid "The role is not editable."
-msgstr "El rol no se puede editar."
+msgstr "El perfil no es editable."
 
 #: includes/mcp/feature-operations.php:157
 msgid "A profile element in the order does not exist."
-msgstr "No existe un elemento de perfil en el orden."
+msgstr "No existe un elemento de perfil en el orden indicado."
 
 #: includes/mcp/feature-operations.php:168
 msgid "Redirects must be valid URLs on this site."
@@ -4906,7 +5032,7 @@ msgstr "Las redirecciones deben ser URL válidas de este sitio."
 #: includes/mcp/feature-operations.php:270
 msgid "Network synchronization requires the main-site network administrator."
 msgstr ""
-"La sincronización de red requiere al administrador de la red del sitio "
+"La sincronización de red requiere el administrador de red del sitio "
 "principal."
 
 #: includes/mcp/feature-operations.php:275
@@ -4923,20 +5049,20 @@ msgstr "Cabecera y pie de página"
 
 #: includes/mcp/feature-operations.php:310
 msgid "Dashboard widgets"
-msgstr "Widgets del dashboard"
+msgstr "Widgets del escritorio"
 
 #: includes/mcp/feature-operations.php:317
 msgid "Choose an existing role to discover Profile Features."
-msgstr "Elige un rol existente para descubrir las funciones del perfil."
+msgstr "Elige un perfil existente para detectar las funciones de perfil."
 
 #: includes/mcp/feature-operations.php:397
 msgid ""
 "Use restriction_value from the selected editor layout. Custom selectors and "
 "metaboxes require Pro and previously saved or captured data."
 msgstr ""
-"Usa restriction_value del diseño del editor seleccionado. Los selectores "
-"personalizados y las metaboxes requieren Pro y datos guardados o capturados "
-"previamente."
+"Usa el restriction_value de la estructura del editor seleccionada. Los "
+"selectores y las cajas meta personalizados requieren Pro y datos guardados "
+"o capturados previamente."
 
 #: includes/mcp/feature-operations.php:398
 msgid ""
@@ -4944,10 +5070,10 @@ msgid ""
 "the WordPress dashboard as an authorized administrator to refresh captured "
 "widgets and toolbar nodes."
 msgstr ""
-"Usa restriction_value para los elementos de la barra de herramientas, la "
-"cabecera y el pie de página, y el dashboard. Visita el dashboard de "
-"WordPress como administrador autorizado para actualizar los widgets y nodos "
-"de la barra de herramientas capturados."
+"Usa restriction_value en los elementos de la barra de herramientas, de "
+"cabecera y pie, y del escritorio. Visita el escritorio de WordPress como "
+"administrador autorizado para actualizar los widgets y nodos de la barra de "
+"herramientas capturados."
 
 #: includes/mcp/feature-operations.php:399
 msgid ""
@@ -4955,10 +5081,10 @@ msgid ""
 "prepare-profile-capture for that role and complete capture in the browser. "
 "Use each element restriction_value when saving disabled items."
 msgstr ""
-"Las opciones del perfil corresponden al rol seleccionado. Si están vacías o "
-"incompletas, usa prepare-profile-capture para ese rol y completa la captura "
-"en el navegador. Al guardar elementos desactivados, usa el "
-"restriction_value de cada elemento."
+"Las opciones de perfil pertenecen al perfil seleccionado. Si están vacías o "
+"incompletas, usa prepare-profile-capture para ese perfil y completa la "
+"captura en el navegador. Usa el restriction_value de cada elemento al "
+"guardar los elementos desactivados."
 
 #: includes/mcp/feature-operations.php:400
 msgid ""
@@ -4967,11 +5093,10 @@ msgid ""
 "save-interface-element to create a missing element. Reading choices does "
 "not install demo elements."
 msgstr ""
-"Estos son selectores de interfaz del frontend, estilos y elementos de clase "
-"del body guardados, junto con sus ámbitos de página y tipo de contenido. "
-"Usa restriction_value para seleccionarlos. Usa save-interface-element para "
-"crear un elemento que falte. Consultar las opciones no instala elementos de "
-"demostración."
+"Estos son los selectores, estilos y elementos de clase de body de la vista "
+"pública guardados, con sus ámbitos de página y tipo de contenido. Usa "
+"restriction_value para elegirlos. Usa save-interface-element para crear un "
+"elemento que falte. Leer las opciones no instala elementos de demostración."
 
 #: includes/mcp/feature-operations.php:401
 msgid ""
@@ -4979,7 +5104,7 @@ msgid ""
 "actual per-role settings with get-feature-settings."
 msgstr ""
 "Los tipos de aviso y el acceso a la barra de herramientas se configuran con "
-"los campos siguientes. Consulta la configuración real por rol con "
+"los campos siguientes. Lee los ajustes reales de cada perfil con "
 "get-feature-settings."
 
 #: includes/mcp/feature-operations.php:402
@@ -4988,17 +5113,17 @@ msgid ""
 "WordPress content lookup to resolve a destination rather than guessing a "
 "post ID."
 msgstr ""
-"Consulta los destinos de redirección reales por rol con "
+"Lee los destinos de redirección reales de cada perfil con "
 "get-feature-settings. Usa la búsqueda de contenido de WordPress para "
-"resolver un destino en lugar de adivinar el ID de una entrada."
+"localizar un destino en lugar de adivinar un ID de entrada."
 
 #: includes/mcp/feature-operations.php:403
 msgid ""
 "These are existing navigation menus and their items. Use their actual "
 "menu-item IDs when saving restrictions."
 msgstr ""
-"Estos son los menús de navegación existentes y sus elementos. Al guardar "
-"restricciones, usa los ID reales de los elementos del menú."
+"Estos son los menús de navegación existentes y sus elementos. Usa sus ID de "
+"elemento de menú reales al guardar restricciones."
 
 #: includes/mcp/feature-operations.php:404
 msgid ""
@@ -5006,14 +5131,14 @@ msgid ""
 "actual per-role style settings with get-feature-settings."
 msgstr ""
 "Estas son las plantillas disponibles, los estilos personalizados guardados "
-"y las combinaciones de colores. Consulta la configuración real de estilos "
-"por rol con get-feature-settings."
+"y los esquemas de color. Lee los ajustes de estilo reales de cada perfil "
+"con get-feature-settings."
 
 #: includes/mcp/feature-operations.php:409
 msgid "Use the menu discovery restriction values and refresh instructions."
 msgstr ""
-"Usa los valores de restricción del descubrimiento de menús y las "
-"instrucciones para actualizarlos."
+"Usa los valores de restricción de la detección de menús y las instrucciones "
+"para actualizarla."
 
 #: includes/mcp/feature-operations.php:447
 msgid ""
@@ -5022,16 +5147,16 @@ msgid ""
 "setting."
 msgstr ""
 "Funciones del editor > Mostrar tipos de contenido privados. Muestra los "
-"tipos de contenido no públicos en Funciones del editor. Esto no cambia la "
-"configuración de visibilidad de la pantalla Capacidades."
+"tipos de contenido no públicos en Funciones del editor. No cambia el ajuste "
+"de visibilidad de la pantalla Capacidades."
 
 #: includes/mcp/feature-operations.php:448
 msgid ""
 "Capabilities > Show private taxonomies. Include non-public taxonomies when "
 "editing role capabilities."
 msgstr ""
-"Capacidades > Mostrar taxonomies privadas. Incluye taxonomies no públicas "
-"al editar las capacidades de los roles."
+"Capacidades > Mostrar taxonomías privadas. Incluye las taxonomías no "
+"públicas al editar las capacidades de los perfiles."
 
 #: includes/mcp/feature-operations.php:449
 msgid ""
@@ -5039,15 +5164,15 @@ msgid ""
 "editing role capabilities, not the Editor Features setting."
 msgstr ""
 "Capacidades > Mostrar tipos de contenido privados. Incluye los tipos de "
-"contenido no públicos al editar las capacidades de los roles, no la "
-"configuración de Funciones del editor."
+"contenido no públicos al editar las capacidades de los perfiles, no el "
+"ajuste de Funciones del editor."
 
 #: includes/mcp/feature-operations.php:450
 msgid ""
 "Capabilities > Application password capabilities. Enable "
 "per-application-password capability restrictions."
 msgstr ""
-"Capacidades > Capacidades de las contraseñas de aplicación. Activa las "
+"Capacidades > Capacidades de contraseñas de aplicación. Activa las "
 "restricciones de capacidades por contraseña de aplicación."
 
 #: includes/mcp/feature-operations.php:451
@@ -5056,9 +5181,9 @@ msgid ""
 "multiple roles when creating a new user. This is separate from editing "
 "existing users."
 msgstr ""
-"Perfiles > Varios perfiles en la pantalla «Añadir usuario nuevo». Permite "
-"asignar varios perfiles al crear un usuario nuevo. Esto es independiente de "
-"la edición de usuarios existentes."
+"Perfiles > Varios perfiles en la pantalla «Añadir nuevo usuario». Permite "
+"asignar varios perfiles al crear un usuario nuevo. Es independiente de "
+"editar usuarios existentes."
 
 #: includes/mcp/feature-operations.php:452
 msgid ""
@@ -5066,22 +5191,22 @@ msgid ""
 "editing for existing users on Edit User. This is separate from Add New User."
 msgstr ""
 "Perfiles > Varios perfiles en la pantalla «Editar usuario». Activa la "
-"edición de varios perfiles para usuarios existentes en «Editar usuario». "
-"Esto es independiente de «Añadir usuario nuevo»."
+"edición de varios perfiles para los usuarios existentes en Editar usuario. "
+"Es independiente de Añadir nuevo usuario."
 
 #: includes/mcp/feature-operations.php:453
 msgid ""
 "Editor Features > Classic Editor tab. Show controls for Classic Editor "
 "restrictions."
 msgstr ""
-"Funciones del editor > Pestaña del editor clásico. Muestra los controles "
-"para las restricciones del editor clásico."
+"Funciones del editor > Pestaña Editor Clásico. Muestra los controles de las "
+"restricciones del Editor Clásico."
 
 #: includes/mcp/feature-operations.php:454
 msgid "User Testing > Admin Bar. Add the user-testing link to the admin toolbar."
 msgstr ""
-"Pruebas de usuario > Barra de administración. Añade el enlace para probar "
-"usuarios a la barra de administración."
+"Pruebas de usuario > Barra de administración. Añade el enlace de pruebas de "
+"usuario a la barra de herramientas."
 
 #: includes/mcp/feature-operations.php:455
 msgid ""
@@ -5089,31 +5214,31 @@ msgid ""
 "the toolbar."
 msgstr ""
 "Pruebas de usuario > Búsqueda en la barra de administración. Permite buscar "
-"en la barra de administración un usuario para probar."
+"un usuario que probar desde la barra de herramientas."
 
 #: includes/mcp/feature-operations.php:456
 msgid ""
 "User Testing > Front End footer notice. Show a return link while testing a "
 "user."
 msgstr ""
-"Pruebas de usuario > Aviso en el pie de página de la portada. Muestra un "
-"enlace para volver mientras se prueba un usuario."
+"Pruebas de usuario > Aviso en el pie de la vista pública. Muestra un enlace "
+"para volver mientras pruebas a un usuario."
 
 #: includes/mcp/feature-operations.php:457
 msgid ""
 "Admin Menus > Treatment of multiple roles. True selects most restrictive, "
 "false selects most permissive."
 msgstr ""
-"Menús de administración > Tratamiento de varios perfiles. «True» selecciona "
-"el más restrictivo y «false», el más permisivo."
+"Menús de administración > Tratamiento de varios perfiles. Verdadero aplica "
+"la opción más restrictiva; falso, la más permisiva."
 
 #: includes/mcp/feature-operations.php:458
 msgid ""
 "Profile Features > Automatic redirection. Control automatic redirection "
 "during profile feature capture."
 msgstr ""
-"Funciones del perfil > Redirección automática. Controla la redirección "
-"automática durante la captura de funciones del perfil."
+"Funciones de perfil > Redirección automática. Controla la redirección "
+"automática durante la captura de funciones de perfil."
 
 #: includes/mcp/feature-operations.php:459
 msgid ""
@@ -5121,15 +5246,15 @@ msgid ""
 "applicable login redirects."
 msgstr ""
 "Redirecciones > Volver a la misma página. Registra la última página "
-"visitada para las redirecciones de inicio de sesión aplicables."
+"visitada para las redirecciones de acceso que correspondan."
 
 #: includes/mcp/feature-operations.php:460
 msgid ""
 "User Testing > Exclude role from User Testing. List role slugs whose users "
 "cannot be tested."
 msgstr ""
-"Pruebas de usuario > Excluir un perfil de las pruebas de usuario. Indica "
-"los slugs de los perfiles cuyos usuarios no se pueden probar."
+"Pruebas de usuario > Excluir perfil de Pruebas de usuario. Lista los slugs "
+"de perfil cuyos usuarios no se pueden probar."
 
 #: includes/mcp/feature-operations.php:461
 msgid "Pro > Display PublishPress branding. Show or hide plugin branding."
@@ -5142,8 +5267,8 @@ msgid ""
 "Pro > Custom status control. Enable supported custom status capability "
 "handling when the status integration is available."
 msgstr ""
-"Pro > Control de estados personalizados. Activa la gestión de capacidades "
-"de estados personalizados compatibles cuando la integración de estados esté "
+"Pro > Control de estados personalizados. Activa la gestión compatible de "
+"capacidades de estados personalizados cuando la integración de estados esté "
 "disponible."
 
 #: includes/mcp/feature-operations.php:463
@@ -5151,8 +5276,8 @@ msgid ""
 "Pro > Custom status post permissions. Enable post-specific status "
 "capabilities. Requires custom status control."
 msgstr ""
-"Pro > Permisos de entradas para estados personalizados. Activa las "
-"capacidades de estado específicas de cada entrada. Requiere el control de "
+"Pro > Permisos de contenido por estado personalizado. Activa las "
+"capacidades de estado específicas de cada contenido. Requiere el control de "
 "estados personalizados."
 
 #: includes/mcp/feature-operations.php:464
@@ -5161,59 +5286,59 @@ msgid ""
 "dependencies are available."
 msgstr ""
 "Pro > Estados de privacidad. Activa la integración de estados de privacidad "
-"cuando sus dependencias estén disponibles."
+"cuando estén disponibles sus dependencias."
 
 #: includes/mcp/feature-operations.php:465
 msgid ""
 "Pro > Custom privacy editing capabilities. Use the available privacy "
 "integration editing rules."
 msgstr ""
-"Pro > Capacidades de edición de privacidad personalizadas. Utiliza las "
-"reglas de edición disponibles de la integración de privacidad."
+"Pro > Capacidades de edición de privacidad personalizadas. Usa las reglas "
+"de edición de la integración de privacidad disponible."
 
 #: includes/mcp/feature-operations.php:478
 msgid ""
 "Use the exact setting types shown in discovery. Lists must contain values "
 "of the declared type."
 msgstr ""
-"Usa los tipos de ajustes exactos que se muestran en el descubrimiento. Las "
-"listas deben contener valores del tipo declarado."
+"Usa los tipos de ajuste exactos que muestra la detección. Las listas deben "
+"contener valores del tipo declarado."
 
 #: includes/mcp/feature-operations.php:505
 msgid "An excluded role does not exist."
-msgstr "El perfil excluido no existe."
+msgstr "No existe el perfil excluido."
 
 #: includes/mcp/grant-policy.php:68
 msgid ""
 "MCP tools cannot grant administrator-level access. Use the WordPress admin "
 "screens for this change."
 msgstr ""
-"Las herramientas MCP no pueden conceder acceso de nivel de administrador. "
-"Usa las pantallas de administración de WordPress para realizar este cambio."
+"Las herramientas de MCP no pueden conceder acceso de administrador. Para "
+"este cambio, usa las pantallas de administración de WordPress."
 
 #: includes/mcp/interface-operations.php:28
 msgid "Use the element identifier returned by discovery."
-msgstr "Usa el identificador del elemento devuelto por el descubrimiento."
+msgstr "Usa el identificador del elemento que devuelve la detección."
 
 #: includes/mcp/interface-operations.php:32
 msgid "An element label is required."
-msgstr "Se requiere una etiqueta de elemento."
+msgstr "Se necesita una etiqueta para el elemento."
 
 #: includes/mcp/interface-operations.php:39
 msgid "A selector is required."
-msgstr "Se requiere un selector."
+msgstr "Se necesita un selector."
 
 #: includes/mcp/interface-operations.php:47
 msgid "A selector, stylesheet, or body class is required."
-msgstr "Se requiere un selector, una hoja de estilos o una clase para el cuerpo."
+msgstr "Se necesita un selector, una hoja de estilos o una clase de body."
 
 #: includes/mcp/interface-operations.php:50
 msgid "Specify page types or post types."
-msgstr "Especifica los tipos de página o los post type."
+msgstr "Indica tipos de página o tipos de contenido."
 
 #: includes/mcp/interface-operations.php:54
 msgid "A post type does not exist."
-msgstr "No existe un post type."
+msgstr "No existe el tipo de contenido."
 
 #: includes/mcp/interface-operations.php:79
 msgid "Element not found."
@@ -5221,11 +5346,11 @@ msgstr "No se ha encontrado el elemento."
 
 #: includes/mcp/interface-operations.php:111
 msgid "The menu action is missing required fields."
-msgstr "Faltan campos obligatorios en la acción del menú."
+msgstr "A la acción de menú le faltan campos obligatorios."
 
 #: includes/mcp/interface-operations.php:144
 msgid "Unsupported menu action."
-msgstr "La acción del menú no es compatible."
+msgstr "Acción de menú no compatible."
 
 #: includes/mcp/interface-operations.php:166
 msgid "You cannot manage this application password."
@@ -5242,11 +5367,10 @@ msgid ""
 "request choices again. Do not invent identifiers or infer which menus a "
 "role can access from this snapshot."
 msgstr ""
-"Usa restriction_value exactamente como se devuelve. Si el descubrimiento "
-"está vacío o falta un menú, abre la página Menús de admin como "
-"administrador autorizado y vuelve a solicitar las opciones. No inventes "
-"identificadores ni deduzcas a qué menús puede acceder un perfil a partir de "
-"esta instantánea."
+"Usa restriction_value tal como se devuelve. Si la detección está vacía o "
+"falta un menú, abre la página Menús de administración como administrador "
+"autorizado y pide las opciones de nuevo. No inventes identificadores ni "
+"deduzcas a qué menús puede acceder un perfil a partir de esta instantánea."
 
 #: includes/mcp/menu-discovery.php:76
 msgid ""
@@ -5254,47 +5378,49 @@ msgid ""
 "get-feature-choices for admin-menus and use its restriction_value. If "
 "missing, open the Admin Menus page and try again."
 msgstr ""
-"No se ha encontrado una nueva restricción de menú en el descubrimiento. "
-"Solicita get-feature-choices para admin-menus y usa su restriction_value. "
-"Si falta, abre la página Menús de admin e inténtalo de nuevo."
+"No se ha encontrado una restricción de menú nueva en la detección. Pide "
+"get-feature-choices para admin-menus y usa su restriction_value. Si falta, "
+"abre la página Menús de administración e inténtalo de nuevo."
 
 #: includes/mcp/pro-settings-operations.php:69
 msgid "The Pro settings integration is not available."
-msgstr "La integración de ajustes Pro no está disponible."
+msgstr "La integración de ajustes de Pro no está disponible."
 
 #: includes/mcp/pro-settings-operations.php:74
 msgid ""
 "Custom status settings are unavailable or controlled by the active status "
 "integration."
 msgstr ""
-"Los ajustes de estados personalizados no están disponibles o están "
-"controlados por la integración de estados activa."
+"Los ajustes de estados personalizados no están disponibles o los controla "
+"la integración de estados activa."
 
 #: includes/mcp/pro-settings-operations.php:79
 msgid ""
 "Enable supported custom status control before status-specific editing "
 "capabilities."
 msgstr ""
-"Activa el control de estados personalizados compatible antes de usar las "
-"funciones de edición específicas de estados."
+"Activa el control de estados personalizados compatible antes que las "
+"capacidades de edición específicas de cada estado."
 
 #: includes/mcp/pro-settings-operations.php:85
 msgid "Privacy settings require the active Permissions Pro status integration."
 msgstr ""
-"Los ajustes de privacidad requieren la integración de estados activa de "
-"Permissions Pro."
+"Los ajustes de privacidad requieren la integración de estados de "
+"Permissions Pro activa."
 
 #: includes/mcp/pro-settings-operations.php:91
 msgid "A requested privacy setting is locked by site configuration."
-msgstr "La configuración del sitio bloquea un ajuste de privacidad solicitado."
+msgstr ""
+"Un ajuste de privacidad solicitado está bloqueado por la configuración del "
+"sitio."
 
 #: includes/mcp/role-operations.php:139
 msgid ""
 "Use an unused role slug, 2–40 lowercase letters, numbers or underscores, "
 "starting with a letter."
 msgstr ""
-"Usa un slug de perfil que no esté en uso, de 2 a 40 letras minúsculas, "
-"números o guiones bajos, y que empiece por una letra."
+"Usa un slug de perfil sin usar, de 2 a 40 letras minúsculas, números o "
+"guiones bajos, que empiece por una letra."
 
 #: includes/mcp/role-operations.php:142
 msgid "A capability already uses this name."
@@ -5302,16 +5428,16 @@ msgstr "Ya hay una capacidad con este nombre."
 
 #: includes/mcp/role-operations.php:147
 msgid "The source role is not editable."
-msgstr "El perfil de origen no se puede editar."
+msgstr "El perfil de origen no es editable."
 
 #: includes/mcp/role-operations.php:162
 #: includes/mcp/role-operations.php:202
 msgid "A role name is required."
-msgstr "Se requiere un nombre de rol."
+msgstr "Es necesario un nombre de perfil."
 
 #: includes/mcp/role-operations.php:167
 msgid "The role could not be created."
-msgstr "No se ha podido crear el rol."
+msgstr "No se ha podido crear el perfil."
 
 #: includes/mcp/role-operations.php:226
 msgid "You cannot change that capability."
@@ -5325,21 +5451,21 @@ msgstr ""
 
 #: includes/mcp/role-operations.php:241
 msgid "The default role must retain read access."
-msgstr "El rol predeterminado debe conservar el acceso de lectura."
+msgstr "El perfil por defecto debe conservar el acceso de lectura."
 
 #: includes/mcp/role-operations.php:246
 msgid "This role must retain read access to avoid dashboard lockout."
 msgstr ""
-"Este rol debe conservar el acceso de lectura para evitar quedarse sin "
-"acceso al dashboard."
+"Este perfil debe conservar el acceso de lectura para no quedar bloqueado "
+"fuera del escritorio."
 
 #: includes/mcp/role-operations.php:274
 msgid "System, default and uneditable roles cannot be deleted."
-msgstr "Los roles del sistema, predeterminados y no editables no se pueden eliminar."
+msgstr "Los perfiles del sistema, por defecto y no editables no se pueden borrar."
 
 #: includes/mcp/role-operations.php:277
 msgid "You cannot delete your own role."
-msgstr "No puedes eliminar tu propio rol."
+msgstr "No puedes borrar tu propio perfil."
 
 #: includes/mcp/role-operations.php:282
 #: includes/roles/class/class-pp-roles-actions.php:648
@@ -5353,12 +5479,12 @@ msgstr "PublishPress Permissions no está activo."
 #: includes/mcp/role-operations.php:317
 msgid "Only the main-site network administrator can configure new-site roles."
 msgstr ""
-"Solo el administrador de red del sitio principal puede configurar los roles "
-"de los sitios nuevos."
+"Solo el administrador de red del sitio principal puede configurar los "
+"perfiles de los sitios nuevos."
 
 #: includes/mcp/role-operations.php:320
 msgid "Classic Editor is not installed."
-msgstr "Classic Editor no está instalado."
+msgstr "El plugin Editor Clásico no está instalado."
 
 #: includes/mcp/role-operations.php:323
 msgid "WooCommerce is not active."
@@ -5366,50 +5492,50 @@ msgstr "WooCommerce no está activo."
 
 #: includes/mcp/role-operations.php:327
 msgid "You cannot lock out administrators or your own role."
-msgstr "No puedes bloquear el acceso a los administradores ni a tu propio rol."
+msgstr "No puedes bloquear a los administradores ni tu propio perfil."
 
 #: includes/mcp/role-operations.php:331
 msgid "The default role cannot be disabled."
-msgstr "No se puede desactivar el rol predeterminado."
+msgstr "El perfil por defecto no se puede desactivar."
 
 #: includes/mcp/role-operations.php:367
 msgid "This role level cannot be changed."
-msgstr "No se puede cambiar el nivel de este rol."
+msgstr "Este nivel de perfil no se puede cambiar."
 
 #: includes/mcp/role-read-abilities.php:54
 msgid "List roles"
-msgstr "Listar roles"
+msgstr "Listar perfiles"
 
 #: includes/mcp/role-read-abilities.php:55
 msgid ""
 "List the current site’s registered role slugs and names. Does not change "
 "roles or return users."
 msgstr ""
-"Muestra los slugs y nombres de los roles registrados en el sitio actual. No "
-"cambia los roles ni devuelve usuarios."
+"Lista los slugs y nombres de los perfiles registrados del sitio actual. No "
+"cambia perfiles ni devuelve usuarios."
 
 #: includes/mcp/role-read-abilities.php:73
 msgid "Get role capabilities"
-msgstr "Obtener las capacidades de los roles"
+msgstr "Obtener capacidades del perfil"
 
 #: includes/mcp/role-read-abilities.php:74
 msgid ""
 "Read a registered role’s stored capability grants and denials. These are "
 "role settings, not an individual user’s effective permissions."
 msgstr ""
-"Lee las capacidades concedidas y denegadas almacenadas en un rol "
-"registrado. Estos son ajustes del rol, no los permisos efectivos de un "
-"usuario concreto."
+"Lee las capacidades concedidas y denegadas guardadas de un perfil "
+"registrado. Son ajustes de perfil, no los permisos efectivos de un usuario "
+"individual."
 
 #: includes/mcp/user-operations.php:25
 #: includes/mcp/user-operations.php:39
 #: includes/user-role-assignment.php:41
 msgid "User not found on this site."
-msgstr "No se ha encontrado al usuario en este sitio."
+msgstr "Usuario no encontrado en este sitio."
 
 #: includes/mcp/user-operations.php:57
 msgid "Enable multiple-role editing in the plugin settings first."
-msgstr "Activa primero la edición de varios roles en los ajustes del complemento."
+msgstr "Activa antes la edición de varios perfiles en los ajustes del plugin."
 
 #: includes/plugin-capabilities/publishpress-cart.php:34
 msgid "Products"
@@ -5628,7 +5754,11 @@ msgstr ""
 msgid "Unique Post Type Capabilities"
 msgstr "Capacidades del tipo de contenido único"
 
-#: includes/pp-ui.php:120
+#: includes/pp-ui.php:111
+msgid "Toggle Unique Post Type Capabilities panel"
+msgstr "Mostrar u ocultar el panel de capacidades de post type único"
+
+#: includes/pp-ui.php:121
 #. translators: %1$s and %2$s are link tags for 'Find out more.'
 #, php-format
 msgid ""
@@ -5638,11 +5768,11 @@ msgstr ""
 "Permite que los permisos de tipo de contenido sean controlados por separado "
 "de otras áreas de WordPress. %1$sMás información.%2$s"
 
-#: includes/pp-ui.php:191
+#: includes/pp-ui.php:192
 msgid "Use the \"Create\" capability for selected post types"
 msgstr "Utilizar la capacidad «Crear» para los tipos de contenido seleccionados"
 
-#: includes/pp-ui.php:192
+#: includes/pp-ui.php:193
 msgid ""
 "This will cause a new capability to be required for creating posts, and "
 "enable a checkbox column here for role assignments. Normally, post creation "
@@ -5653,17 +5783,21 @@ msgstr ""
 "de perfiles. Normalmente, la creación de entradas se controla mediante la "
 "capacidad «Editar»."
 
-#: includes/pp-ui.php:200
-#: includes/pp-ui.php:286
-#: includes/pp-ui.php:365
+#: includes/pp-ui.php:201
+#: includes/pp-ui.php:288
+#: includes/pp-ui.php:368
 msgid "Update"
 msgstr "Actualizar"
 
-#: includes/pp-ui.php:221
+#: includes/pp-ui.php:222
 msgid "Unique Taxonomy Capabilities"
 msgstr "Capacidades de la taxonomía única"
 
-#: includes/pp-ui.php:230
+#: includes/pp-ui.php:225
+msgid "Toggle Unique Taxonomy Capabilities panel"
+msgstr "Mostrar u ocultar el panel de capacidades de taxonomy única"
+
+#: includes/pp-ui.php:232
 msgid ""
 "Allow taxonomy permissions to be controlled separately from other areas of "
 "WordPress."
@@ -5671,11 +5805,15 @@ msgstr ""
 "Permite controlar los permisos de las taxonomías por separado de otras "
 "áreas de WordPress."
 
-#: includes/pp-ui.php:301
+#: includes/pp-ui.php:303
 msgid "Detailed Taxonomy Capabilities"
 msgstr "Capacidades detalladas de la taxonomía"
 
-#: includes/pp-ui.php:311
+#: includes/pp-ui.php:306
+msgid "Toggle Detailed Taxonomy Capabilities panel"
+msgstr "Mostrar u ocultar el panel de capacidades detalladas de taxonomy"
+
+#: includes/pp-ui.php:314
 msgid ""
 "Allow \"Edit\", \"Delete\" and \"Assign\" capabilities separately from the "
 "\"Manage\" capability."
@@ -5786,7 +5924,7 @@ msgstr "Tu enlace caducó, actualiza la página e intentalo de nuevo."
 
 #: includes/roles/class/class-pp-roles-actions.php:191
 msgid "Please try again."
-msgstr "Inténtalo de nuevo."
+msgstr "Por favor, inténtalo de nuevo."
 
 #: includes/roles/class/class-pp-roles-actions.php:211
 #: includes/roles/class/class-pp-roles-actions.php:274
@@ -5822,7 +5960,7 @@ msgstr "El nuevo perfil %s se ha creado correctamente."
 
 #: includes/roles/class/class-pp-roles-actions.php:424
 msgid "You do not have permission to edit this role."
-msgstr "No tienes permiso para editar este rol."
+msgstr "No tienes permisos para editar este perfil."
 
 #: includes/roles/class/class-pp-roles-actions.php:429
 #: includes/roles/class/class-pp-roles-admin.php:244
@@ -6046,16 +6184,16 @@ msgstr "Copiar perfil"
 msgid "Create New Role"
 msgstr "Crear nuevo perfil"
 
-#: includes/roles/class/class-pp-roles-admin.php:682
+#: includes/roles/class/class-pp-roles-admin.php:686
 #, php-format
 msgid "These can be edited on the %1s Capabilities screen %2s"
 msgstr "Se pueden editar en la pantalla de %1s Capacidades %2s"
 
-#: includes/roles/class/class-pp-roles-admin.php:710
+#: includes/roles/class/class-pp-roles-admin.php:716
 msgid "Load More"
 msgstr "Cargar más"
 
-#: includes/roles/class/class-pp-roles-admin.php:713
+#: includes/roles/class/class-pp-roles-admin.php:719
 msgid "Load Less"
 msgstr "Cargar menos"
 
@@ -6143,6 +6281,15 @@ msgstr "Desactivado"
 #: includes/roles/class/class-pp-roles-list-table.php:423
 msgid "WordPress Core"
 msgstr "Núcleo de WordPress"
+
+#: includes/roles/class/class-pp-roles-list-table.php:441
+#: includes/roles/class/class-pp-roles-list-table.php:483
+msgid "Yes"
+msgstr "Sí"
+
+#: includes/roles/class/class-pp-roles-list-table.php:485, fuzzy
+msgid "No"
+msgstr "No"
 
 #: includes/roles/class/class-pp-roles-list-table.php:718
 msgid "Search Roles"
@@ -6367,7 +6514,7 @@ msgstr "Volver a usuarios"
 
 #: includes/user-capabilities-view.php:20
 msgid "You are viewing the capabilities for this specific user."
-msgstr "Estás viendo las capacidades de este usuario en concreto."
+msgstr "Estás viendo las capacidades de este usuario concreto."
 
 #: includes/user-capabilities-view.php:26
 msgid "Username"
@@ -6458,7 +6605,7 @@ msgid ""
 "These are permissions assigned to the user in the PublishPress Permissions "
 "plugin."
 msgstr ""
-"Estos son los permisos asignados al usuario en el complemento PublishPress "
+"Estos son los permisos asignados al usuario en el plugin PublishPress "
 "Permissions."
 
 #: includes/user-capabilities-view.php:179
@@ -6512,7 +6659,7 @@ msgstr ""
 
 #: includes/user-capabilities-view.php:270
 msgid "View Extra Roles"
-msgstr "Ver roles adicionales"
+msgstr "Ver perfiles adicionales"
 
 #: includes/user-capabilities-view.php:275
 msgid "View Specific Permissions"
@@ -6520,35 +6667,41 @@ msgstr "Editar los permisos específicos"
 
 #: includes/user-role-assignment.php:36
 msgid "You cannot change roles for this user."
-msgstr "No puedes cambiar los roles de este usuario."
+msgstr "No puedes cambiar los perfiles de este usuario."
 
 #: includes/user-role-assignment.php:50
 msgid "Choose existing roles that you are allowed to assign."
-msgstr "Elige los roles existentes que tienes permiso para asignar."
+msgstr "Elige perfiles existentes que tengas permiso para asignar."
 
 #: includes/user-role-assignment.php:55
 msgid "A disabled role cannot be assigned."
-msgstr "No se puede asignar un rol desactivado."
+msgstr "No se puede asignar un perfil desactivado."
 
 #: includes/user-role-assignment.php:59
 msgid "You cannot remove your own roles through this action."
-msgstr "No puedes quitarte tus propios roles con esta acción."
+msgstr "No puedes quitar tus propios perfiles con esta acción."
 
-#: common/js/admin.dev.js:1118
+#: common/js/admin.dev.js:885
+#. translators: 1: item name, 2: new position, 3: total number of items
+#, js-format
+msgid "%1$s moved to position %2$d of %3$d"
+msgstr "%1$s se ha movido a la posición %2$d de %3$d"
+
+#: common/js/admin.dev.js:1228
 #: includes/features/admin-menus/assets/js/admin-menus.js:184
 msgid "Updating Settings..."
 msgstr "Actualizando configuraciones..."
 
-#: common/js/admin.dev.js:1154
+#: common/js/admin.dev.js:1264
 msgid "Updating access..."
 msgstr "Actualizando acceso..."
 
-#: common/js/admin.dev.js:1173
-#: common/js/admin.dev.js:1178
+#: common/js/admin.dev.js:1283
+#: common/js/admin.dev.js:1288
 msgid "Error updating access."
 msgstr "Error al actualizar el acceso."
 
-#: common/js/admin.dev.js:1276
+#: common/js/admin.dev.js:1386
 #: includes/features/admin-menus/assets/js/admin-menus.js:723
 msgid " Error: changes can't be saved."
 msgstr " Error: no se pueden guardar los cambios."
@@ -6564,3 +6717,23 @@ msgstr "Debes marcar al menos una opción para restablecer."
 #: includes/features/admin-menus/assets/js/admin-menus.js:220
 msgid "Resetting option..."
 msgstr "Restableciendo opción..."
+
+#: includes/admin-notices/admin-notices.php:88
+msgctxt "admin notice type"
+msgid "success"
+msgstr "éxito"
+
+#: includes/admin-notices/admin-notices.php:89, fuzzy
+msgctxt "admin notice type"
+msgid "error"
+msgstr "error"
+
+#: includes/admin-notices/admin-notices.php:90
+msgctxt "admin notice type"
+msgid "warning"
+msgstr "advertencia"
+
+#: includes/admin-notices/admin-notices.php:91
+msgctxt "admin notice type"
+msgid "info"
+msgstr "información"

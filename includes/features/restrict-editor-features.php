@@ -422,10 +422,10 @@ class PP_Capabilities_Post_Features {
                 'status_visibility' => ['label' => esc_html__('Status & visibility', 'capability-manager-enhanced'),   'elements' => 'post-status'],
                 'template'          => [
                     'label'       => esc_html__('Template'),
-                    'elements'    => '.editor-post-panel__row:has(button[aria-label="Template options"])'
+                    'elements'    => '.editor-post-panel__row:has(button[aria-label="Template options"]), .dataforms-layouts-panel__field-dropdown-anchor:has(button[aria-label="Edit Template"])'
                 ],
                 'revisions'         => ['label' => esc_html__('Revisions'), 'elements' => '.editor-post-last-revision__title'],
-                'permalink' =>         ['label' => esc_html__('Permalink', 'capability-manager-enhanced'), 'elements' => '.editor-post-panel__row:has(.editor-post-url__panel-dropdown)'],
+                'permalink' =>         ['label' => esc_html__('Permalink', 'capability-manager-enhanced'), 'elements' => '.editor-post-panel__row:has(.editor-post-url__panel-dropdown), .dataforms-layouts-panel__field-dropdown-anchor:has(button[aria-label="Edit Slug"])'],
                 'sticky'    =>         ['label' => esc_html__( 'Stick this post to the front page' ) , 'elements' => '.components-panel .components-panel__body.edit-post-post-status .edit-post-post-url + .components-panel__row'],
                 'categories' =>        [
                     'label'        => esc_html__('Categories'), 

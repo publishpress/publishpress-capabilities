@@ -53,6 +53,35 @@ class AdminMenusController
         return array_filter($roles, 'pp_capabilities_is_editable_role', ARRAY_FILTER_USE_KEY);
     }
 
+    private function copyMenuCustomizations(string $source_role, array $editable_roles): void
+    {
+        $names = (array) get_option('ppc_admin_menus_names', []);
+        $source = $names[$source_role] ?? [];
+        if (empty($source['menu']) && empty($source['submenu'])) {
+            return;
+        }
+
+        foreach (['menu', 'submenu'] as $type) {
+            if (empty($source[$type]) || !is_array($source[$type])) {
+                continue;
+            }
+
+            foreach ($editable_roles as $role) {
+                if ($role === $source_role) {
+                    continue;
+                }
+
+                // Keep customizations for items the selected role has never edited.
+                $names[$role][$type] = array_replace(
+                    (array) ($names[$role][$type] ?? []),
+                    $source[$type]
+                );
+            }
+        }
+
+        update_option('ppc_admin_menus_names', $names);
+    }
+
     private function getScreenRoles($capsman)
     {
         $capsman->generateNames();
@@ -162,6 +191,8 @@ class AdminMenusController
                 $requested_admin_child_menus = $this->getSubmittedAdminMenuRestrictions('pp_cababilities_disabled_child_menu');
 
                 if ($save_for_all_roles) {
+                    $this->copyMenuCustomizations($menu_role, $roles);
+
                     foreach ($roles as $role_name) {
                         list($role_admin_menus, $role_admin_child_menus) = $this->normalizeOwnRoleAdminMenuRestrictions(
                             $requested_admin_menus,

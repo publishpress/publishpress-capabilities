@@ -102,4 +102,25 @@ $_POST['current_role'] = 'author';
 try { $shared->ajaxUpdateAdminMenuTitle(); } catch (RuntimeException $error) { $response = json_decode($error->getMessage(), true); }
 check($response['status'] === 'success' && $options['ppc_admin_menus_names']['author']['menu']['edit.php']['title'] === 'Articles', 'Bulk rename updates editable roles');
 check(array_diff_key($options['ppc_admin_menus_names'], ['author' => true]) === array_diff_key($previous_names, ['author' => true]), 'Bulk rename preserves out-of-scope roles');
+
+$names = &$options['ppc_admin_menus_names'];
+$names['author']['menu']['edit.php'] = ['title' => 'Articles', 'icon' => 'dashicons-book'];
+$names['author']['submenu']['edit-tags.php'] = ['title' => 'Topics'];
+$names['writer']['menu']['tools.php'] = ['title' => 'Utilities'];
+$names['administrator'] = ['menu' => ['edit.php' => ['title' => 'Posts']]];
+$protected = $names['administrator'];
+
+$copy = new ReflectionMethod($controller, 'copyMenuCustomizations');
+$copy->setAccessible(true);
+$copy->invoke($controller, 'author', ['author', 'writer', 'editor']);
+foreach (['writer', 'editor'] as $role) {
+    check(
+        $names[$role]['menu']['edit.php'] === $names['author']['menu']['edit.php'],
+        'Bulk save copies menu names and icons to editable roles'
+    );
+    check($names[$role]['submenu']['edit-tags.php']['title'] === 'Topics', 'Bulk save copies submenu names');
+}
+check($names['writer']['menu']['tools.php']['title'] === 'Utilities', 'Unrelated menu edits must survive');
+check($names['administrator'] === $protected, 'Bulk save must preserve protected roles');
+
 echo "Free Admin Menus behavior checks passed.\n";

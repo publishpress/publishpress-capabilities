@@ -105,13 +105,6 @@ class AdvancedOperations
     }
 
     /** @since 2.54.0 */
-    public static function resetRoles(array $input)
-    {
-        // Recovery hooks can grant capabilities while rebuilding roles; keep that workflow in wp-admin.
-        return GrantPolicy::error();
-    }
-
-    /** @since 2.54.0 */
     public static function networkSync(array $input)
     {
         if (($input['sync_roles'] ?? true) && GrantPolicy::restrictedRole($input['role'])) {
