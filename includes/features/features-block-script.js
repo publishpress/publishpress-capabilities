@@ -42,7 +42,9 @@ if(ppc_features.disabled_panel){
                 }
             });
         };
-        new MutationObserver(hideTemplateActionsPanel).observe(document.body, {childList: true, subtree: true});
-        hideTemplateActionsPanel();
+        wp.domReady(function() {
+            new MutationObserver(hideTemplateActionsPanel).observe(document.body, {childList: true, subtree: true});
+            hideTemplateActionsPanel();
+        });
     }
 }

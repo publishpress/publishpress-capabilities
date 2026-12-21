@@ -327,7 +327,7 @@ class PP_Capabilities_Post_Features {
             wp_register_script(
                 'ppc-features-block-script',
                 plugin_dir_url(CME_FILE) . 'includes/features/features-block-script.js',
-                ['wp-blocks', 'wp-edit-post', 'wp-i18n'],
+                ['wp-blocks', 'wp-edit-post', 'wp-i18n', 'wp-dom-ready'],
                 PUBLISHPRESS_CAPS_VERSION
             );
 
