@@ -32,4 +32,19 @@ if(ppc_features.disabled_panel){
     if(disabled_panel.includes("template")){
       wp.data.dispatch( 'core/edit-post').removeEditorPanel( 'template' ) ;// Template
     }
+
+    if(disabled_panel.includes("template-actions-panel")){
+        var templatePanelPrefix = wp.i18n.__('Template: %s').split('%s')[0];
+        var hideTemplateActionsPanel = function() {
+            document.querySelectorAll('.components-panel__body > .components-panel__body-title > .components-panel__body-toggle').forEach(function(toggle) {
+                if (toggle.textContent.trim().indexOf(templatePanelPrefix) === 0) {
+                    toggle.closest('.components-panel__body').style.setProperty('display', 'none', 'important');
+                }
+            });
+        };
+        wp.domReady(function() {
+            new MutationObserver(hideTemplateActionsPanel).observe(document.body, {childList: true, subtree: true});
+            hideTemplateActionsPanel();
+        });
+    }
 }
