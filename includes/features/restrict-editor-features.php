@@ -327,7 +327,7 @@ class PP_Capabilities_Post_Features {
             wp_register_script(
                 'ppc-features-block-script',
                 plugin_dir_url(CME_FILE) . 'includes/features/features-block-script.js',
-                ['wp-blocks', 'wp-edit-post'],
+                ['wp-blocks', 'wp-edit-post', 'wp-i18n'],
                 PUBLISHPRESS_CAPS_VERSION
             );
 
@@ -422,7 +422,7 @@ class PP_Capabilities_Post_Features {
                 'status_visibility' => ['label' => esc_html__('Status & visibility', 'capability-manager-enhanced'),   'elements' => 'post-status'],
                 'template'          => [
                     'label'       => esc_html__('Template'),
-                    'elements'    => '.editor-post-panel__row:has(button[aria-label="Template options"]), .dataforms-layouts-panel__field-dropdown-anchor:has(button[aria-label="Edit Template"])'
+                    'elements'    => '.editor-post-panel__row:has(button[aria-label="Template options"]), .dataforms-layouts-panel__field-dropdown-anchor:has(button[aria-label="Edit Template"]),template-actions-panel'
                 ],
                 'revisions'         => ['label' => esc_html__('Revisions'), 'elements' => '.editor-post-last-revision__title'],
                 'permalink' =>         ['label' => esc_html__('Permalink', 'capability-manager-enhanced'), 'elements' => '.editor-post-panel__row:has(.editor-post-url__panel-dropdown), .dataforms-layouts-panel__field-dropdown-anchor:has(button[aria-label="Edit Slug"])'],
