@@ -955,7 +955,7 @@ class CapabilityManager
 				foreach (array_keys($all_roles) as $role_key) {
 					$all_notice_options[$role_key] = $submitted_options;
 				}
-			} else {
+			} elseif (isset($all_roles[$notices_role])) {
 				$all_notice_options[$notices_role] = $submitted_options;
 			}
 
