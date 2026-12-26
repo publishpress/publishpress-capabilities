@@ -285,7 +285,13 @@ class Pp_Roles_Actions
         }
 
         if (isset($_REQUEST['role_level'])) {
-            $role_capabilities = array_merge($role_capabilities, ak_level2caps(absint($_REQUEST['role_level'])));
+            // Only merge level capabilities the current user actually holds, matching the
+            // per-capability gating used by the copy branch above and by edit_role().
+            foreach (ak_level2caps(absint($_REQUEST['role_level'])) as $level_cap => $level_grant) {
+                if (current_user_can('administrator') || current_user_can($level_cap)) {
+                    $role_capabilities[$level_cap] = $level_grant;
+                }
+            }
         }
         $result = add_role($role['name'], sanitize_text_field(wp_unslash($_REQUEST['role_name'])), $role_capabilities);
         if (!$result instanceof WP_Role) {
@@ -697,6 +703,11 @@ class Pp_Roles_Actions
             $this->notify($out);
         }
 
+        // Only act on roles within the current user's editable scope.
+        if (function_exists('pp_capabilities_is_editable_role')) {
+            $roles = array_values(array_filter($roles, 'pp_capabilities_is_editable_role'));
+        }
+
         $pp_only = (array) pp_capabilities_get_permissions_option( 'supplemental_role_defs' );
         $pp_only = array_merge($pp_only, (array) $roles);
         pp_capabilities_update_permissions_option('supplemental_role_defs', $pp_only);
@@ -760,6 +771,11 @@ class Pp_Roles_Actions
          */
         if (empty($roles)) {
             $this->notify(esc_html__('Missing parameters, refresh the page and try again.', 'capability-manager-enhanced'));
+        }
+
+        // Only act on roles within the current user's editable scope.
+        if (function_exists('pp_capabilities_is_editable_role')) {
+            $roles = array_values(array_filter($roles, 'pp_capabilities_is_editable_role'));
         }
 
         $pp_only = (array) pp_capabilities_get_permissions_option('supplemental_role_defs');

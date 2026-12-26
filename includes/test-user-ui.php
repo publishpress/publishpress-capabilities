@@ -129,7 +129,7 @@ class PP_Capabilities_Test_User_UI extends PP_Capabilities_Test_User
                             $response_content = '';
                             foreach ($role_users as $role_slug => $user_lists) {
                                 $role_name = !empty($roles[$role_slug]['name']) ? translate_user_role($roles[$role_slug]['name']) : $role_slug;
-                                $response_content .= '<h2>'. $role_name .'</h2>';
+                                $response_content .= '<h2>'. esc_html($role_name) .'</h2>';
                                 foreach ($user_lists as $user) {
                                     $link = add_query_arg(
                                         [
@@ -315,7 +315,7 @@ class PP_Capabilities_Test_User_UI extends PP_Capabilities_Test_User
                 <?php
                 $message = sprintf(
                     esc_html__('Testing as user: %1$s. %2$sReturn to Administrator view%3$s', 'capability-manager-enhanced'),
-                    $user->display_name,
+                    esc_html($user->display_name),
                     sprintf('<a href="%s">', esc_url($this->switchBackLink())),
                     '</a>'
                 );
