@@ -113,7 +113,14 @@ class PP_Capabilities_Test_User
                 $orig_auth_cookie = wp_generate_auth_cookie($current_user->ID, time() + self::AUTH_COOKIE_EXPIRATION, 'logged_in', $token);
 
                 // phpcs:ignore WordPressVIPMinimum.Functions.RestrictedFunctions.cookies_setcookie
-                setcookie(self::$cookie_name, $orig_auth_cookie, time() + self::AUTH_COOKIE_EXPIRATION, COOKIEPATH, COOKIE_DOMAIN, is_ssl(), true);
+                setcookie(self::$cookie_name, $orig_auth_cookie, [
+                    'expires'  => time() + self::AUTH_COOKIE_EXPIRATION,
+                    'path'     => COOKIEPATH,
+                    'domain'   => COOKIE_DOMAIN,
+                    'secure'   => is_ssl(),
+                    'httponly' => true,
+                    'samesite' => 'Strict',
+                ]);
 
                 // Login as the other user
                 wp_set_auth_cookie($request_user_id, false);
@@ -142,7 +149,14 @@ class PP_Capabilities_Test_User
     public function clearTestUserCookie() {
         // Unset the cookie
         // phpcs:ignore WordPressVIPMinimum.Functions.RestrictedFunctions.cookies_setcookie
-        setcookie(self::$cookie_name, 0, time() - self::AUTH_COOKIE_HOUR_IN_SECONDS, COOKIEPATH, COOKIE_DOMAIN, is_ssl(), true);
+        setcookie(self::$cookie_name, 0, [
+            'expires'  => time() - self::AUTH_COOKIE_HOUR_IN_SECONDS,
+            'path'     => COOKIEPATH,
+            'domain'   => COOKIE_DOMAIN,
+            'secure'   => is_ssl(),
+            'httponly' => true,
+            'samesite' => 'Strict',
+        ]);
     }
 
     /**
