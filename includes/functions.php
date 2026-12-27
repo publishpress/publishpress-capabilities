@@ -9,6 +9,30 @@
  */
 
 /**
+ * Unserialize a stored value while blocking PHP object instantiation.
+ *
+ * A hardened drop-in replacement for maybe_unserialize() for data that is only
+ * ever expected to be a scalar or array (role maps, option arrays, saved
+ * element selections). Passing allowed_classes => false prevents PHP object
+ * injection should a serialized object ever reach the stored value, while
+ * non-serialized values (including values already cast to an array) are
+ * returned unchanged, exactly as maybe_unserialize() would.
+ *
+ * @param mixed $value Raw stored value (a string when serialized).
+ * @return mixed Unserialized array/scalar; never an instantiated object.
+ */
+if (!function_exists('pp_capabilities_safe_unserialize')) {
+    function pp_capabilities_safe_unserialize($value)
+    {
+        if (is_serialized($value)) {
+            return @unserialize($value, ['allowed_classes' => false]);
+        }
+
+        return $value;
+    }
+}
+
+/**
  * Sanitizes a string entry
  *
  * Keys are used as internal identifiers. Uppercase or lowercase alphanumeric characters,

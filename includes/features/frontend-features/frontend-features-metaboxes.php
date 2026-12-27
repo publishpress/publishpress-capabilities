@@ -84,7 +84,7 @@ class PP_Capabilities_Frontend_Features_Metaboxes
             $section_slug  = '_ppc_' . strtolower(ppc_remove_non_alphanumeric_space_characters($section_title));
 
             $post_features = isset($post_meta[$section_slug][0])
-                ? (array) maybe_unserialize($post_meta[$section_slug][0])
+                ? (array) pp_capabilities_safe_unserialize($post_meta[$section_slug][0])
                 : array();
             ?>
             <div class="frontend-feature-metabox">

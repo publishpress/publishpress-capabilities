@@ -423,7 +423,7 @@ class PP_Capabilities_Admin_Styles
         $roleSettings = get_option('pp_capabilities_admin_styles_roles', []);
 
         if (is_string($roleSettings)) {
-            $roleSettings = maybe_unserialize($roleSettings);
+            $roleSettings = pp_capabilities_safe_unserialize($roleSettings);
         }
 
         if (!is_array($roleSettings)) {
@@ -2394,7 +2394,7 @@ class PP_Capabilities_Admin_Styles
     {
         $custom_styles = get_option('pp_capabilities_custom_admin_styles', []);
         if (is_string($custom_styles)) {
-            $custom_styles = maybe_unserialize($custom_styles);
+            $custom_styles = pp_capabilities_safe_unserialize($custom_styles);
         }
         if (!is_array($custom_styles)) {
             return [];
