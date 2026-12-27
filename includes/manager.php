@@ -375,7 +375,7 @@ class CapabilityManager
 	function log_db_roles( $legacy_arg = '' ) {
 		global $wpdb;
 
-		$results = (array) maybe_unserialize( $wpdb->get_var("SELECT option_value FROM $wpdb->options WHERE option_name = '{$wpdb->prefix}user_roles' LIMIT 1") );
+		$results = (array) pp_capabilities_safe_unserialize( $wpdb->get_var("SELECT option_value FROM $wpdb->options WHERE option_name = '{$wpdb->prefix}user_roles' LIMIT 1") );
 		foreach( $results as $_role_name => $_role ) {
 			$this->log_db_role_objects[$_role_name] = (object) $_role;
 		}
